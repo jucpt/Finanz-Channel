@@ -31,28 +31,64 @@ def dur_of(path):
     return float(out.strip())
 
 
-def chunks(text, max_words=5, max_chars=34):
-    words = text.split()
-    out, cur = [], []
-    for w in words:
-        cand = ' '.join(cur + [w])
-        if cur and (len(cur) >= max_words or len(cand) > max_chars):
-            out.append(' '.join(cur)); cur = [w]
+WEAK = set('in der die das den dem des ein eine einen einem von zu mit auf für und oder im am vom zum zur bei aus nach als wie an ab bis um je pro diesem dieser dieses deinem deiner deine dein meinem meine sein seine ihr ihre ist sind hat'.split())
+
+
+def chunks(text, max_chars=38):
+    """Untertitel nach Sinn: erst an Satzzeichen trennen, lange Teile ausgewogen an Wortgrenzen teilen,
+    nie mit einem schwachen Wort (Artikel/Praeposition) enden."""
+    clauses = [c.strip() for c in re.split(r'(?<=[.!?:;,–])\s+', text) if c.strip()]
+    out = []
+    for c in clauses:
+        words = c.split()
+        while len(' '.join(words)) > max_chars:
+            n = len(words)
+            best, bi = 1e9, 1
+            for i in range(1, n):
+                l = len(' '.join(words[:i]))
+                if l > max_chars:
+                    break
+                score = abs(l - len(' '.join(words)) / 2) + (40 if words[i - 1].lower() in WEAK else 0)
+                if score < best:
+                    best, bi = score, i
+            out.append(' '.join(words[:bi])); words = words[bi:]
+        if words:
+            out.append(' '.join(words))
+    # sehr kurze Reste an Nachbarn haengen
+    merged = []
+    for c in out:
+        if merged and len(c) <= 8 and len(merged[-1]) + len(c) + 1 <= max_chars + 6:
+            merged[-1] += ' ' + c
         else:
-            cur.append(w)
-        if re.search(r'[.!?:;]$', w) and len(cur) >= 2:
-            out.append(' '.join(cur)); cur = []
-    if cur:
-        out.append(' '.join(cur))
-    return out
+            merged.append(c)
+    return merged
 
 
 def weight(c):
     return len(c) + (6 if re.search(r'[.!?:]$', c) else 3 if c.endswith(',') else 0)
 
 
+def check(ep):
+    """Pflicht-Check: Wasserfall-Summen muessen aufgehen (Start - Minus + Plus = Total)."""
+    for sc in ep['scenes']:
+        v = sc['visual']
+        if v.get('type') == 'waterfall':
+            run = None
+            for it in v['items']:
+                if it['kind'] == 'start':
+                    run = it['value']
+                elif it['kind'] == 'minus':
+                    run -= abs(it['value'])
+                elif it['kind'] == 'plus':
+                    run += it['value']
+                elif it['kind'] == 'total':
+                    assert abs(run - it['value']) < 0.51, f"{ep['id']}/{sc['id']}: Wasserfall geht nicht auf ({run} vs {it['value']})"
+                    run = it['value']
+
+
 def build(path, captions_on=True):
     ep = json.load(open(path))
+    check(ep)
     c = cfg()
     wpm = c.get('wpm_estimate', 150)
     eid = ep['id']

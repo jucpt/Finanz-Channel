@@ -26,7 +26,7 @@ export const BigNum: React.FC<VProps> = ({v, s, series, dur}) => {
     <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 28 * s}}>
       <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 52 * s, color: fg(series), opacity: a, lineHeight: 1.15}}>{v.label}</div>
       <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '115%', fontSize: (v.size ?? 170) * s, color: col, lineHeight: 0.95, whiteSpace: 'nowrap'}}>
-        <Count value={v.value} from={v.from ?? 0} start={4} end={Math.min(dur * 0.55, 50)} decimals={v.decimals ?? 0} prefix={v.prefix ?? ''} suffix={v.suffix ?? ''} />
+        <Count value={v.value} from={v.from ?? 0} start={4} end={Math.min(dur * 0.4, 36)} decimals={v.decimals ?? 0} prefix={v.prefix ?? ''} suffix={v.suffix ?? ''} />
       </div>
       {v.sub && <div style={{fontFamily: F.head, fontWeight: 500, fontSize: 46 * s, color: series === 'mythos' || series === 'wasserfall' ? '#CFCFCF' : C.muted, opacity: useAppear(25), lineHeight: 1.25}}>{v.sub}</div>}
       {v.note && <Note s={s} delay={40}>{v.note}</Note>}
@@ -36,47 +36,52 @@ export const BigNum: React.FC<VProps> = ({v, s, series, dur}) => {
 
 export const Compare: React.FC<VProps> = ({v, s, series, format}) => {
   const a = useAppear(0);
-  const b = useAppear(14);
-  const d = useAppear(32);
-  const col = (side: any) => (
-    <div style={{flex: 1, background: side.dark ? C.ink : C.white, color: side.dark ? C.white : C.ink, padding: 40 * s, border: `${5 * s}px solid ${C.ink}`, boxShadow: `${10 * s}px ${10 * s}px 0 ${C.ink}`}}>
-      <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 42 * s, opacity: 0.85}}>{side.label}</div>
-      <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '112%', fontSize: (side.size ?? 112) * s, lineHeight: 1, marginTop: 18 * s, color: side.tone ? toneColor(side.tone) : undefined, whiteSpace: 'nowrap'}}>
-        <Count value={side.value} start={side === v.left ? 6 : 20} end={side === v.left ? 36 : 50} decimals={side.decimals ?? 0} prefix={side.prefix ?? ''} suffix={side.suffix ?? ''} />
+  const b = useAppear(16);
+  const d = useAppear(34);
+  const tag = (side: any, i: number, t: number) => (
+    <div style={{flex: 1, position: 'relative', opacity: t, transform: `rotate(${i ? 2 : -2.5}deg) translateY(${(1 - t) * -50}px)`, transformOrigin: '50% 0'}}>
+      <div style={{background: side.dark ? C.ink : C.white, color: side.dark ? C.white : C.ink, padding: `${48 * s}px ${36 * s}px ${28 * s}px`, borderRadius: 18 * s, boxShadow: `0 ${12 * s}px 0 rgba(0,0,0,0.25)`, position: 'relative'}}>
+        <div style={{position: 'absolute', top: 18 * s, left: '50%', marginLeft: -14 * s, width: 28 * s, height: 28 * s, borderRadius: '50%', background: C.marker, border: `${4 * s}px solid ${side.dark ? '#555' : '#BBB'}`}} />
+        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 42 * s, opacity: 0.85}}>{side.label}</div>
+        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '112%', fontSize: (side.size ?? 100) * s, lineHeight: 1, marginTop: 10 * s, color: side.tone ? toneColor(side.tone) : undefined, whiteSpace: 'nowrap'}}>
+          <Count value={side.value} start={i ? 18 : 4} end={i ? 40 : 26} decimals={side.decimals ?? 0} prefix={side.prefix ?? ''} suffix={side.suffix ?? ''} />
+        </div>
+        {side.sub && <div style={{fontFamily: F.head, fontWeight: 600, fontSize: 40 * s, marginTop: 12 * s, lineHeight: 1.2}}>{side.sub}</div>}
       </div>
-      {side.sub && <div style={{fontFamily: F.head, fontWeight: 500, fontSize: 38 * s, marginTop: 14 * s, lineHeight: 1.2, opacity: 0.8}}>{side.sub}</div>}
     </div>
   );
   const vertical = format === 'short';
   return (
-    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 40 * s}}>
-      {v.title && <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 60 * s, color: fg(series), lineHeight: 1.1}}>{v.title}</div>}
+    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 34 * s}}>
+      {v.title && <div style={{fontFamily: F.head, fontWeight: 850, fontSize: 58 * s, color: fg(series), lineHeight: 1.1}}>{v.title}</div>}
       <div style={{display: 'flex', flexDirection: vertical ? 'column' : 'row', gap: 40 * s}}>
-        <div style={{opacity: a, transform: `translateX(${(1 - a) * -60}px)`, display: 'flex'}}>{col(v.left)}</div>
-        <div style={{opacity: b, transform: `translateX(${(1 - b) * 60}px)`, display: 'flex'}}>{col(v.right)}</div>
+        {tag(v.left, 0, a)}{tag(v.right, 1, b)}
       </div>
-      {v.delta && <div style={{opacity: d}}><Kicker s={s * 1.2} bg={v.deltaTone === 'plus' ? C.plus : C.minus} color={C.white}>{v.delta}</Kicker></div>}
+      {v.delta && <div style={{opacity: d}}><Kicker s={s * 1.25} bg={v.deltaTone === 'plus' ? C.plus : C.minus} color={C.white}>{v.delta}</Kicker></div>}
+      {v.note && <Note s={s} delay={50}>{v.note}</Note>}
     </div>
   );
 };
 
 export const Myth: React.FC<VProps> = ({v, s}) => {
-  const frame = useCurrentFrame();
   const a = useAppear(0);
-  const stamp = useAppear(26, 10);
-  const f = useAppear(44);
-  const vc = v.verdict === 'STIMMT' ? C.plus : v.verdict === 'JEIN' ? '#E08A00' : C.minus;
+  const stamp = useAppear(22, 10);
+  const f = useAppear(40);
+  const vc = v.verdict === 'STIMMT' ? C.plus : v.verdict === 'JEIN' ? '#B35C00' : C.minus;
   return (
-    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 44 * s}}>
-      <div style={{position: 'relative', background: C.paper, color: C.ink, padding: `${44 * s}px ${44 * s}px`, opacity: a, transform: `rotate(-1deg) translateY(${(1 - a) * 30}px)`}}>
-        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 34 * s, color: C.muted}}>MYTHOS</div>
-        <div style={{fontFamily: F.head, fontWeight: 800, fontSize: (v.mythSize ?? 66) * s, lineHeight: 1.1, marginTop: 12 * s}}>„{v.myth}“</div>
-        <div style={{position: 'absolute', right: -10 * s, bottom: -50 * s, transform: `rotate(-12deg) scale(${interpolate(stamp, [0, 1], [2.2, 1])})`, opacity: stamp,
-          border: `${8 * s}px solid ${vc}`, color: vc, fontFamily: F.head, fontWeight: 900, fontStretch: '120%', fontSize: 84 * s, padding: `${4 * s}px ${24 * s}px`, background: 'rgba(245,242,234,0.85)'}}>{v.verdict}</div>
+    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 56 * s}}>
+      <div style={{position: 'relative', opacity: a, transform: `rotate(-1.2deg) translateY(${(1 - a) * 30}px)`}}>
+        <div style={{display: 'inline-block', background: C.manila, color: C.ink, fontFamily: F.mono, fontWeight: 700, fontSize: 34 * s, padding: `${10 * s}px ${26 * s}px ${6 * s}px`, borderRadius: `${14 * s}px ${14 * s}px 0 0`}}>MYTHOS-AKTE {v.no ?? ''}</div>
+        <div style={{background: C.manila, color: C.ink, padding: `${40 * s}px ${44 * s}px ${56 * s}px`, boxShadow: `0 ${14 * s}px ${30 * s}px rgba(0,0,0,0.35)`}}>
+          <div style={{fontFamily: F.head, fontWeight: 800, fontSize: (v.mythSize ?? 66) * s, lineHeight: 1.12}}>„{v.myth}“</div>
+        </div>
+        <div style={{position: 'absolute', right: 10 * s, bottom: -46 * s, transform: `rotate(-11deg) scale(${interpolate(stamp, [0, 1], [2.2, 1])})`, opacity: stamp,
+          border: `${9 * s}px solid ${vc}`, color: vc, fontFamily: F.head, fontWeight: 900, fontStretch: '120%', fontSize: 92 * s, padding: `${2 * s}px ${26 * s}px`, background: 'rgba(234,217,176,0.92)'}}>{v.verdict}</div>
       </div>
       <div style={{opacity: f, transform: `translateY(${(1 - f) * 30}px)`, color: C.white}}>
-        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 34 * s, color: C.marker}}>FAKT</div>
-        <div style={{fontFamily: F.head, fontWeight: 600, fontSize: (v.factSize ?? 54) * s, lineHeight: 1.2, marginTop: 10 * s}}>{v.fact}</div>
+        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40 * s, color: C.marker}}>FAKT</div>
+        <div style={{fontFamily: F.head, fontWeight: 650, fontSize: (v.factSize ?? 54) * s, lineHeight: 1.2, marginTop: 10 * s}}>{v.fact}</div>
+        {v.note && <div style={{marginTop: 22 * s}}><Note s={s} delay={60} color={C.marker}>{v.note}</Note></div>}
       </div>
     </div>
   );
@@ -157,11 +162,16 @@ export const Chapter: React.FC<VProps> = ({v, s, series}) => {
 export const Cta: React.FC<VProps> = ({v, s, series}) => {
   const a = useAppear(0);
   const b = useAppear(16);
+  const st = useAppear(30, 9);
   const dark = series === 'mythos' || series === 'wasserfall';
   return (
-    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 40 * s}}>
-      <div style={{fontFamily: F.head, fontWeight: 850, fontSize: (v.size ?? 80) * s, lineHeight: 1.08, color: dark ? C.white : C.ink, opacity: a, transform: `translateY(${(1 - a) * 30}px)`}}>{v.question}</div>
+    <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 44 * s}}>
+      <div style={{fontFamily: F.head, fontWeight: 850, fontSize: (v.size ?? 78) * s, lineHeight: 1.08, color: dark ? C.white : C.ink, opacity: a, transform: `translateY(${(1 - a) * 30}px)`}}>{v.question}</div>
       {v.sub && <div style={{opacity: b}}><Kicker s={s}>{v.sub}</Kicker></div>}
+      <div style={{display: 'flex', alignItems: 'center', gap: 24 * s, opacity: st, transform: `scale(${interpolate(st, [0, 1], [1.8, 1])}) rotate(-6deg)`, transformOrigin: '0 50%'}}>
+        <div style={{width: 120 * s, height: 120 * s, background: C.marker, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 110 * s, color: C.ink, lineHeight: 1, border: `${5 * s}px solid ${C.ink}`}}>=</div>
+        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '118%', fontSize: 48 * s, color: dark ? C.white : C.ink}}>NACHGERECHNET.</div>
+      </div>
     </div>
   );
 };

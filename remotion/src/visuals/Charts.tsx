@@ -6,7 +6,7 @@ import {VProps, ease, useAppear, toneColor, Note} from './common';
 const short = (v: number, unit = '€') => {
   const a = Math.abs(v);
   if (a >= 1e6) return `${fmt(v / 1e6, a >= 1e7 ? 0 : 1)} Mio. ${unit}`.trim();
-  if (a >= 1e4) return `${fmt(v / 1e3, 0)}k ${unit}`.trim();
+  if (a >= 1e4) return `${fmt(v / 1e3, 0)}.000 ${unit}`.trim();
   return `${fmt(v, 0)} ${unit}`.trim();
 };
 
@@ -26,17 +26,20 @@ export const LineChart: React.FC<VProps> = ({v, s, box, dur, series}) => {
   const dark = series === 'mythos' || series === 'wasserfall';
   const ink = dark ? C.white : C.ink;
   const titleH = v.title ? 150 * s : 0;
-  const W = box.W, H = box.H - titleH - (v.note ? 120 * s : 0);
-  const padL = 170 * s, padR = 40 * s, padT = 30 * s, padB = 90 * s;
+  const W = box.W, H = Math.min(box.H - titleH - (v.note ? 110 * s : 0) - 110 * s, box.W * 1.1);
+  const padL = 190 * s, padR = 30 * s, padT = 30 * s, padB = 110 * s;
   const all = v.series.flatMap((se: any) => se.points);
   const xMin = Math.min(...all.map((p: number[]) => p[0])), xMax = Math.max(...all.map((p: number[]) => p[0]));
-  const yMax = v.yMax ?? Math.max(...all.map((p: number[]) => p[1])) * 1.08;
+  const rawMax = Math.max(...all.map((p: number[]) => p[1]));
+  const nice = (m: number) => { const e = Math.pow(10, Math.floor(Math.log10(m))); const f = m / e; const st = f <= 2 ? 0.5 : f <= 5 ? 1 : 2; return {step: st * e, max: Math.ceil(m / (st * e)) * st * e}; };
+  const nn = nice(rawMax * 1.04);
+  const yMax = v.yMax ?? nn.max;
   const yMin = v.yMin ?? 0;
   const X = (x: number) => padL + ((x - xMin) / (xMax - xMin)) * (W - padL - padR);
   const Y = (y: number) => padT + (1 - (y - yMin) / (yMax - yMin)) * (H - padT - padB);
   const prog = ease(frame, 6, Math.max(20, dur * (v.drawShare ?? 0.7)));
   const xCut = xMin + (xMax - xMin) * prog;
-  const ticks = v.yTicks ?? [0, 0.25, 0.5, 0.75, 1].map((f) => yMin + (yMax - yMin) * f);
+  const ticks = v.yTicks ?? Array.from({length: Math.round((yMax - yMin) / nn.step) + 1}, (_, i) => yMin + i * nn.step).filter((_, i, arr) => arr.length <= 6 || i % 2 === 0);
   const xt = v.xTicks ?? [xMin, Math.round((xMin + xMax) / 2), xMax];
   const unit = v.unit ?? '€';
   const lbl = (y: number) => (v.yFormat === 'pct' ? `${fmt(y, 0)} %` : v.yFormat === 'plain' ? fmt(y, 0) : short(y, unit));
@@ -47,19 +50,22 @@ export const LineChart: React.FC<VProps> = ({v, s, box, dur, series}) => {
         {ticks.map((t: number, i: number) => (
           <g key={i}>
             <line x1={padL} x2={W - padR} y1={Y(t)} y2={Y(t)} stroke={dark ? '#444' : '#B9C6D8'} strokeWidth={2 * s} />
-            <text x={padL - 16 * s} y={Y(t) + 12 * s} textAnchor="end" fontFamily={F.mono} fontSize={30 * s} fill={dark ? '#BBB' : C.muted}>{lbl(t)}</text>
+            <text x={padL - 16 * s} y={Y(t) + 12 * s} textAnchor="end" fontFamily={F.mono} fontWeight={500} fontSize={38 * s} fill={dark ? '#DDD' : '#333'}>{lbl(t)}</text>
           </g>
         ))}
         {xt.map((x: number, i: number) => (
-          <text key={i} x={X(x)} y={H - padB + 52 * s} textAnchor={i === 0 ? 'start' : i === xt.length - 1 ? 'end' : 'middle'} fontFamily={F.mono} fontSize={30 * s} fill={dark ? '#BBB' : C.muted}>{v.xFormat ? v.xFormat.replace('{x}', String(x)) : x}</text>
+          <text key={i} x={X(x)} y={H - padB + 52 * s} textAnchor={i === 0 ? 'start' : i === xt.length - 1 ? 'end' : 'middle'} fontFamily={F.mono} fontWeight={500} fontSize={38 * s} fill={dark ? '#DDD' : '#333'}>{v.xFormat ? v.xFormat.replace('{x}', String(x)) : x}</text>
         ))}
+        {v.xLabel && (
+          <text x={W - padR} y={H - padB + 86 * s} textAnchor="end" fontFamily={F.mono} fontWeight={500} fontSize={30 * s} fill={dark ? '#DDD' : '#333'}>{v.xLabel}</text>
+        )}
         <line x1={padL} x2={W - padR} y1={Y(yMin)} y2={Y(yMin)} stroke={ink} strokeWidth={4 * s} />
         {v.series.map((se: any, si: number) => {
           const pts = cut(se.points, xCut);
           if (pts.length === 0) return null;
           const last = pts[pts.length - 1];
           const d = pts.map((p: number[], i: number) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' ');
-          const col = se.color === 'plus' ? C.plus : se.color === 'minus' ? C.minus : se.color === 'muted' ? '#8A8A8A' : se.color ?? ink;
+          const col = se.color === 'plus' ? C.plus : se.color === 'minus' ? C.minus : se.color === 'muted' ? (dark ? '#DDD' : '#333') : se.color ?? ink;
           const area = se.fill ? `${d} L${X(last[0])},${Y(yMin)} L${X(pts[0][0])},${Y(yMin)} Z` : null;
           return (
             <g key={si}>
@@ -74,7 +80,7 @@ export const LineChart: React.FC<VProps> = ({v, s, box, dur, series}) => {
         {v.series.map((se: any, si: number) => {
           const pts = cut(se.points, xCut);
           const last = pts.length ? pts[pts.length - 1] : se.points[0];
-          const col = se.color === 'plus' ? C.plus : se.color === 'minus' ? C.minus : se.color === 'muted' ? '#8A8A8A' : se.color ?? ink;
+          const col = se.color === 'plus' ? C.plus : se.color === 'minus' ? C.minus : se.color === 'muted' ? (dark ? '#DDD' : '#333') : se.color ?? ink;
           return (
             <div key={si} style={{fontFamily: F.head, fontWeight: 700, fontSize: 40 * s, color: ink, display: 'flex', gap: 14 * s, alignItems: 'center'}}>
               <span style={{width: 34 * s, height: 12 * s, background: col, display: 'inline-block'}} />
@@ -105,10 +111,11 @@ export const Waterfall: React.FC<VProps> = ({v, s, box, dur, series}) => {
   const unit = v.unit ?? '€';
   const dec = v.decimals ?? 0;
   const rowH = Math.min(118 * s, (box.H - 260 * s) / n);
-  const barW = box.W - 80 * s;
+  const barW = Math.min(box.W, (v.width ?? 800) * s) - 72 * s;
   return (
     <div style={{height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
-      <div style={{background: C.paper, padding: `${36 * s}px ${40 * s}px ${50 * s}px`, position: 'relative'}}>
+      <div style={{transform: 'rotate(-1.2deg)', alignSelf: 'center', width: Math.min(box.W, (v.width ?? 800) * s), boxShadow: '0 20px 40px rgba(0,0,0,0.45)'}}>
+      <div style={{background: C.paper, padding: `${36 * s}px ${36 * s}px ${30 * s}px`, position: 'relative'}}>
         {v.title && <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 38 * s, textAlign: 'center', borderBottom: `${3 * s}px dashed ${C.ink}`, paddingBottom: 14 * s, marginBottom: 14 * s}}>{v.title}</div>}
         {rows.map((r, i) => {
           const t = ease(frame, 4 + i * per, 4 + i * per + 12);
@@ -118,7 +125,7 @@ export const Waterfall: React.FC<VProps> = ({v, s, box, dur, series}) => {
           const total = r.kind === 'total';
           return (
             <div key={i} style={{height: rowH, opacity: t > 0 ? 1 : 0, borderTop: total ? `${4 * s}px solid ${C.ink}` : undefined, paddingTop: total ? 6 * s : 0}}>
-              <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.mono, fontWeight: total ? 700 : 500, fontSize: (v.size ?? 34) * s, color: C.ink}}>
+              <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.mono, fontWeight: total ? 700 : 500, fontSize: (v.size ?? 40) * s, color: C.ink}}>
                 <span>{r.label}</span>
                 <span style={{color: col, whiteSpace: 'nowrap'}}>{r.kind === 'minus' ? '− ' : r.kind === 'plus' ? '+ ' : ''}{fmt(Math.abs(r.value) * t, dec)} {unit}</span>
               </div>
@@ -130,6 +137,7 @@ export const Waterfall: React.FC<VProps> = ({v, s, box, dur, series}) => {
         })}
       </div>
       <div style={{height: 22 * s, background: `linear-gradient(135deg, ${C.paper} 33%, transparent 33%) 0 0 / ${44 * s}px 100%, linear-gradient(225deg, ${C.paper} 33%, transparent 33%) 0 0 / ${44 * s}px 100%`, backgroundRepeat: 'repeat-x'}} />
+      </div>
       {v.note && <div style={{marginTop: 30 * s}}><Note s={s} delay={Math.round(4 + n * per)} color={series === 'wasserfall' ? C.marker : C.minus}>{v.note}</Note></div>}
     </div>
   );
