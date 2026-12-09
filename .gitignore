@@ -1,0 +1,14 @@
+node_modules/
+remotion/node_modules/
+remotion/out/
+remotion/.cache/
+**/chunks/
+**/tmp/
+*.wav.tmp
+audio-cache/
+.venv/
+venv/
+__pycache__/
+.DS_Store
+.dltest/
+*.log
