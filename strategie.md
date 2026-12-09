@@ -155,3 +155,85 @@ Alternativen:
 - **Pflicht-Check vor dem Rendern:** Summen im Code prüfen (`assert`), also Brutto − Abzüge = Netto.
 
 **KI-Kennzeichnung:** standardmäßig auf allen Plattformen setzen (Stimme).
+
+---
+
+## Phase 3 – Content-Plan (14.12.–27.12.2026)
+
+Starttermin (Annahme): **Montag, 14.12.2026**. Maschinenlesbar: `plan.csv`.
+
+| # | Datum | Serie | Thema | Hook | Ziel | YT / TT / IG | Langvideo-Bezug |
+|---|---|---|---|---|---|---|---|
+| S01 | Mo 14.12. | Gehalts-Bon | Brutto-Netto bei 3.000 € (2026, SK I) | Von 3.000 € brutto bleiben dir 2.065 €. | Reichweite + Teaser LV1 | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 |
+| S02 | Di 15.12. | Mythos-Akte | Mythos: Gehaltserhöhung → weniger Netto | Mehr Brutto, weniger Netto? Nachgerechnet. | Kommentare/Diskussion | 17:00 / 18:30 / 19:30 | – |
+| S03 | Mi 16.12. | Damals vs. Heute | Mindestlohn 2015 vs. 2025, nominal vs. real | Mindestlohn plus 51 %? Real ist es weniger. | Teilen/Speichern | 17:00 / 18:30 / 19:30 | – |
+| S04 | Do 17.12. | Zinseszins-Uhr | Start mit 25 vs. 35 (Modell 100 €/Monat bis 67) | Zehn Jahre später starten kostet dich so viel. | Speichern + Abos | 17:00 / 18:30 / 19:30 | Teaser LV2 |
+| S05 | Fr 18.12. | Gehalts-Bon | Arbeitgeberkosten vs. Netto bei 3.000 € | Du kostest deinen Arbeitgeber mehr als dein Brutto. | Reichweite + Teaser LV1 | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 |
+| S06 | Sa 19.12. | Mythos-Akte | Weihnachtsgeld: Wie viel bleibt? (Einmalzahlung 1.500 €) | „Weihnachtsgeld wird fast komplett weggesteuert.“ | Saison-Reichweite | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
+| LV1 | So 20.12. | Gehalts-Bon + Mythos | Brutto-Netto 2026 komplett nachgerechnet (2.000/3.000/4.000 €, Ausblick 2027) | Von deinem Gehalt verschwinden ein Drittel – hier ist jeder Euro. | Wiedergabezeit + Abos | 10:00 / – / – | Hauptvideo Woche 1 |
+| S07 | Mo 21.12. | Zinseszins-Uhr | 100 € im Monat, 40 Jahre (Modell 5 % p. a.) | 100 € im Monat. 40 Jahre. Das Modell. | Teaser LV2 | 19:00 / 20:00 / 20:30 | Verwandtes Video → LV2 |
+| S08 | Di 22.12. | Damals vs. Heute | Kaufkraft 1.000 € von 2020 in Preisen von 2025 | Deine 1.000 € von 2020 sind heute 820 € wert. | Reichweite | 19:00 / 20:00 / 20:30 | – |
+| S09 | Mi 23.12. | Mythos-Akte | Mythos: Sparen lohnt sich erst ab viel Geld | „Mit 25 € im Monat bringt Sparen nichts.“ | Kommentare + Teaser LV2 | 19:00 / 20:00 / 20:30 | Verwandtes Video → LV2 |
+| S10 | Do 24.12. | Gehalts-Bon | Minijob-Grenze 2027: warum genau 633 € | Warum ist die Minijob-Grenze genau 633 €? | Evergreen/Suche | 11:00 / 12:00 / 12:30 | – |
+| S11 | Fr 25.12. | Zinseszins-Uhr | 72er-Regel: Verdopplung und Halbierung der Kaufkraft | Wann ist dein Geld nur noch halb so viel wert? | Speichern | 15:00 / 16:00 / 16:30 | Teaser LV2 |
+| S12 | Sa 26.12. | Gehalts-Bon | Was 2027 auf dem Gehaltszettel ändert: fest vs. geplant | Ab Januar ändert sich dein Gehaltszettel. | Saison-Reichweite | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
+| LV2 | So 27.12. | Zinseszins-Uhr + Damals vs. Heute | 100 € im Monat sparen: Zinseszins, Inflation, Steuern ehrlich nachgerechnet | 100 € im Monat – und was nach Inflation und Steuern wirklich bleibt. | Wiedergabezeit + Abos | 10:00 / – / – | Hauptvideo Woche 2 |
+
+**Rotation:** Keine zwei Shorts derselben Serie hintereinander. Die Hook-Typen wechseln: Zahl (S01, S04, S08), Behauptung (S02, S06, S09), Frage (S10, S11), Vergleich (S03, S05, S07, S12).
+
+### Uhrzeiten = Hypothesen (A/B)
+- **Woche 1** werktags: YouTube 17:00, TikTok 18:30, Instagram 19:30. **Woche 2** (Feiertagswoche) werktags: 19:00 / 20:00 / 20:30. Samstag und Feiertage: Vormittag/Mittag.
+- Langvideo sonntags 10:00 (YouTube). Am Sonntagabend ein Community-Post mit Link zum Langvideo.
+- Auswertung: Aufrufe nach 24 h je Zeitfenster vergleichen. Die Weihnachtswoche verzerrt die Daten, deshalb erst nach Woche 3/4 festlegen.
+
+### Hashtag-Sets (max. 5 pro Post; die Plattformen gewichten wenige, passende Tags höher)
+| Set | TikTok / Instagram | YouTube Shorts |
+|---|---|---|
+| Gehalt | #bruttonetto #gehalt #steuern #berufseinsteiger #nachgerechnet | #shorts #gehalt #bruttonetto |
+| Kaufkraft | #inflation #kaufkraft #geld #preise #nachgerechnet | #shorts #inflation #geld |
+| Zinseszins | #sparen #zinseszins #finanzwissen #geldtipps #nachgerechnet | #shorts #sparen #zinseszins |
+| Mythos | #geldmythen #finanzwissen #faktencheck #sparen #nachgerechnet | #shorts #finanzwissen #faktencheck |
+„#nachgerechnet“ ist der Marken-Tag auf allen Plattformen. Keine Tags wie #reichwerden oder #passiveseinkommen: sie passen nicht zur Marke und ziehen das Risiko-Image eines Finfluencers an.
+
+### Kommentar-Strategie
+- **Angepinnter Kommentar** in jedem Short: (1) vollständiger Rechenweg in 3–5 Zeilen, (2) Quelle(n), (3) Outro-Frage. Beispiel: „Rechenweg: Brutto 3.000 − RV 279 − AV 39 − KV 262,50 − PV 72 − LSt 282,50 = 2.065 € · Annahmen: 2026, SK I, kinderlos, ohne Kirchensteuer, Ø-Zusatzbeitrag 2,9 % · Modellrechnung. Was hättest du geschätzt?“
+- In der ersten Stunde nach dem Upload auf jeden Kommentar antworten. Rechenfragen mit einer Zahl beantworten, nie mit Anlagetipps.
+- Fragen nach individueller Beratung bekommen eine Standardantwort: „Wir rechnen nur Beispiele. Für deinen Fall: BMF-Abgabenrechner oder Lohnsteuerhilfe/Steuerberatung.“
+- Findet jemand einen Fehler: Danke sagen, Korrektur in den angepinnten Kommentar und im Kanal ein „Korrektur“-Community-Post. Das ist Teil der Marke.
+
+### Kennzahlen fürs Wochen-Review (jeden Sonntag, Vorlage in `upload/wochen-review.md`)
+| Kennzahl | Wo | Zielwert Woche 1–2 (Hypothese) |
+|---|---|---|
+| Ø Sehdauer in % (Shorts) | YT Studio / TikTok Analytics | ≥ 70 % |
+| Abbruchsekunde (Bindungskurve) | YT Studio | erster Einbruch nicht vor Sekunde 3 |
+| „Weiterwischen“-Anteil / Angesehen vs. Weggewischt | YT Studio (Shorts) | ≥ 60 % angesehen |
+| Abos pro 1.000 Aufrufe je Short | YT Studio | ≥ 2 |
+| Klicks auf „Verwandtes Video“ → Langvideo | YT Studio (Traffic-Quellen des LV) | messbar > 0, Trend |
+| Langvideo: Ø Wiedergabedauer, CTR | YT Studio | ≥ 35 % / ≥ 4 % |
+| Speichern + Teilen pro Short | TikTok/IG | Vergleich der Serien |
+Auswertung je **Hook-Typ, Serie, Uhrzeit**: Welche Kombination hat die beste Sehdauer und die meisten Abos pro 1.000 Aufrufe?
+
+### Entscheidungsregel nach 2 Wochen
+Vergleich der Abos pro Woche und der Klicks aufs Langvideo, Woche 3 mit 4 Shorts gegen Woche 4 mit 6 Shorts (gleiche Uhrzeiten, ähnliche Themen):
+- Bringen 6 Shorts **weniger als 20 % mehr** Abos und LV-Klicks als 4 Shorts, oder sinkt die Ø Sehdauer pro Short um mehr als 5 Prozentpunkte, geht es auf **4 Shorts/Woche** zurück. Die freie Zeit fließt dann ins Langvideo.
+- Sonst bleibt es bei 6.
+
+### Plan Woche 3–4 (28.12.2026–10.01.2027)
+| Woche | Langvideo (So) | Shorts (Auswahl) | Test |
+|---|---|---|---|
+| 3 (28.12.–03.01.) | **„2027: Was sich bei deinem Geld ändert – nur was fest ist“** (03.01.) | Silvester-Kosten, „Sparvorsatz in Zahlen“, Deutschlandticket 66,80 € pro Jahr, Steuererklärung 2022 Fristende 31.12. [PRÜFEN], Mythos „Steuererklärung lohnt sich nicht“ | **4 Shorts** (Mo, Mi, Fr, Sa) |
+| 4 (04.–10.01.) | **„Erste Gehaltsabrechnung 2027: Warum dein Netto anders ist“** (10.01.) | Vorabpauschale/Basiszins (sobald BMF veröffentlicht) als Rechnung, Jahresinflation 2026 (Destatis-Termin), Midijob-Rechnung, Mythos „Mit Steuerklasse 1 zahlt man am meisten“ | **6 Shorts** |
+
+### Backlog (30 Ideen)
+**8 Langvideo-Themen (nach Suchnachfrage ausgewählt [PRÜFEN: Keyword Planner/YouTube-Suchvorschläge])**
+1. Brutto-Netto komplett erklärt (→ LV1)
+2. 100 € im Monat sparen: was wird daraus (→ LV2)
+3. Steuererklärung als Berufseinsteiger: was bringt sie im Schnitt? (Rechenbeispiele)
+4. Inflation erklärt: Warum alles teurer wird, mit Destatis-Warenkorb
+5. Midijob/Minijob/Werkstudent: was bleibt netto?
+6. Erste eigene Wohnung: was Miete, Nebenkosten und Kaution wirklich kosten (Modell-Budget)
+7. Zinseszins verstehen: Formel, 72er-Regel, Fehler bei Rechnern
+8. Was ändert sich 2027 (nur Feststehendes)
+
+**22 Short-Ideen**
+9. Steuerklasse 1 vs. 4: gleiche Steuer? (Mythos) · 10. Was ist der Grundfreibetrag in € pro Monat? · 11. Grenzsteuersatz vs. Durchschnittssteuersatz · 12. Was kostet ein Jahr Deutschlandticket? · 13. Dispo-Zins: 1.000 € ein Jahr im Minus (Modell, Zinssatz mit Quelle) · 14. Tagesgeld 0,5 % vs. Inflation 2,6 % = realer Verlust · 15. Sparerpauschbetrag: ab wann zahlst du Steuern auf Zinsen? · 16. Rente: Wie viel Prozent vom Brutto gehen in die RV? · 17. Kinderlosenzuschlag Pflege: was kostet er pro Jahr? · 18. Kündigungsrecht beim Zusatzbeitrag: was bringen 0,5 Prozentpunkte? · 19. Raten-Kauf 0 %: was steckt drin (Mythos) · 20. Kaffee-Mythos „Latte-Faktor“: nachgerechnet (JEIN) · 21. Gehaltsverhandlung: 100 € mehr brutto = ? netto · 22. 13. Gehalt vs. 12 Gehälter · 23. Pendlerpauschale: was bringt sie bei 20 km? · 24. Homeoffice-Pauschale in Zahlen · 25. Preise 2020 vs. 2025: Butter, Strom, Miete (Destatis-Teilindizes) · 26. Was ist 1 Mio. € im Jahr 2060 wert? (Modell) · 27. Inflationsrechner: so rechnest du selbst · 28. Mythos „Bargeld ist sicherer als Konto“ (nur Kaufkraft-Aspekt) · 29. Was bedeutet „p. a.“ wirklich: effektiv vs. nominal · 30. Überstunden: wie viel bleibt netto von 10 Überstunden?
