@@ -1,0 +1,11 @@
+{
+  "provider": "piper",
+  "_hinweis": "Anbieter wechseln: provider auf piper | edge | elevenlabs setzen, dann scripts/voice/tts.py --all ausführen und Videos neu rendern (nur Audio + Timing ändern sich). Details: voice-wechsel.md",
+  "piper": {"model": "voices/de_DE-thorsten-medium.onnx", "model_url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx", "length_scale": 1.08, "sentence_silence": 0.25, "noise_scale": 0.5, "noise_w": 0.333, "lizenz": "CC0 (Datensatz Thorsten-Voice; Basismodell rdh CC0)"},
+  "edge": {"voice": "de-DE-ChristophNeural", "rate": "+0%", "lizenz": "GRAUZONE: inoffizielle Nutzung des Microsoft-Vorlesedienstes, keine kommerzielle Lizenz"},
+  "elevenlabs": {"voice_id": "HIER_VOICE_ID_EINTRAGEN", "model_id": "eleven_multilingual_v2", "stability": 0.5, "similarity_boost": 0.75, "max_anteil_guthaben": 0.5, "api_key_env": "ELEVENLABS_API_KEY"},
+  "loudness": {"lufs": -16, "true_peak": -1.5, "sample_rate": 48000},
+  "timing": {"lead_s": 0.15, "tail_s": 0.35},
+  "wpm_estimate": 150,
+  "chars_per_sec": 15
+}

@@ -59,19 +59,21 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "Schätz mal: Was sind 1.000 Euro von 2020 heute noch wert?",
-   "minSec": 3.6,
+   "text": "Schätz mal: Was sind 1.000 Euro von 2020 wert? Gemeint: in Preisen von 2025. Drei Sekunden.",
+   "minSec": 6.2,
+   "tail": 3.0,
    "visual": {
     "type": "title",
     "kicker": "SCHÄTZ MAL",
     "title": "1.000 € von 2020 = ? €",
     "size": 110,
-    "note": "Zahl merken …"
+    "sub": "in Preisen von 2025",
+    "countdown": 3
    }
   },
   {
    "id": "s02",
-   "text": "820 Euro. Stand 2025.",
+   "text": "820 Euro. Fast ein Fünftel weniger Kaufkraft in nur fünf Jahren.",
    "visual": {
     "type": "bignum",
     "label": "Kaufkraft von 1.000 € (2020)",
@@ -155,11 +157,10 @@
   },
   {
    "id": "s05",
-   "text": "Was hast du geschätzt? Schreib deine Zahl in die Kommentare.",
+   "text": "Was hast du geschätzt? Lag deine Zahl drüber oder drunter?",
    "visual": {
     "type": "cta",
-    "question": "Was hast du geschätzt?",
-    "sub": "Deine Zahl in die Kommentare"
+    "question": "Was hast du geschätzt?"
    }
   }
  ],

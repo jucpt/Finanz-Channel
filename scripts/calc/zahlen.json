@@ -919,7 +919,9 @@
   "faktor": 3.09,
   "faktor_100": 3.09,
   "wert_2pct": 18286.11,
-  "wert_real_2pct": 16785.53
+  "wert_real_2pct": 16785.53,
+  "eingezahlt_real_2pct": 8281.6,
+  "real_faktor_5pct": 2.03
  },
  "S10": {
   "mindestlohn": 14.6,
@@ -1551,7 +1553,49 @@
    ]
   ],
   "grenz_bei_zve": 27.0,
-  "monatlich_grundfreibetrag": 1029.0
+  "monatlich_grundfreibetrag": 1029.0,
+  "vsp_teile": {
+   "2000": {
+    "rv": 2232.0,
+    "kv": 2028.0,
+    "pv": 576.0,
+    "kv_pv": 2604.0,
+    "av_voll": 312.0,
+    "av_ansatz": 0.0,
+    "summe": 4836.0
+   },
+   "3000": {
+    "rv": 3348.0,
+    "kv": 3042.0,
+    "pv": 864.0,
+    "kv_pv": 3906.0,
+    "av_voll": 468.0,
+    "av_ansatz": 0.0,
+    "summe": 7254.0
+   }
+  },
+  "grenz_bei_zve_2000": 24.0,
+  "jahresbrutto_2000": 24000,
+  "ueber_gfb_2000": 5550.0,
+  "bbg": {
+   "kv_max_an_2026": 508.59,
+   "rv_max_an_2026": 785.85,
+   "kv_max_an_2027": 557.81,
+   "sv_7000": 1390.09,
+   "sv_quote_7000": 19.86,
+   "sv_quote_3000": 21.75,
+   "kv_plus_2027": 49.22
+  },
+  "entwurf_2027": {
+   "gfb_plus": 216,
+   "gfb_monat": 1047.0,
+   "an_pausch_plus": 200,
+   "pv_zuschlag_plus_3000": 9.0
+  },
+  "pv_kinderlos_zuschlag_3000": 18.0,
+  "netto_3000_mit_kind": 2067.5,
+  "sv_zu_lst_2000": 4.93,
+  "azubi_jahresbrutto": 13200
  },
  "LV2": {
   "3pct": {
@@ -2069,14 +2113,20 @@
    "steuerpflichtig": 69176.72,
    "steuer": 18245.36,
    "nach_steuer": 130007.1,
-   "nach_steuer_real_2pct": 58878.97
+   "nach_steuer_real_2pct": 58878.97,
+   "teilfreistellung": 30075.74,
+   "nach_teilfreistellung": 70176.72,
+   "steuer_anteil_gewinn": 18.2
   },
   "nur_sparen_0pct": {
    "wert": 48000,
    "real_2pct": 21738.74
   },
   "tagesgeld_0_5pct": {
-   "wert": 53111.94
+   "wert": 53111.94,
+   "zinsen": 5111.94,
+   "real_2pct": 24053.89,
+   "max_zinsen_jahr": 261.0
   },
   "verdopplung_5": 14.21,
   "4pct": {
@@ -2417,6 +2467,36 @@
     40,
     67142
    ]
-  ]
+  ],
+  "zinsen_jahr1": 27.26,
+  "zinsen_jahr40": 7028.46,
+  "zuwachs_j31_40": 66714.87,
+  "erstes_jahr_zinsen_ueber_1200": 15,
+  "regel72": {
+   "3": {
+    "regel": 24.0,
+    "exakt": 23.45
+   },
+   "5": {
+    "regel": 14.4,
+    "exakt": 14.21
+   },
+   "7": {
+    "regel": 10.29,
+    "exakt": 10.24
+   }
+  },
+  "sparrate": {
+   "25": 37063.11,
+   "50": 74126.23,
+   "100": 148252.46
+  },
+  "kosten_anteil_endwert": 21.68,
+  "inflation_faktor_40j": 2.21,
+  "monatszins_5pct_pct": 0.407,
+  "zinsen_monat2": 0.41,
+  "wert_monat2": 200.41,
+  "kosten_vs_einzahlung": 66.97,
+  "kaufkraft_1eur_40j": 0.45
  }
 }

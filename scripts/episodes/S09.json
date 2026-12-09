@@ -3,14 +3,14 @@
  "series": "mythos",
  "tag": "Mythos-Akte #3",
  "bauform": "C",
- "hook": "„25 € im Monat bringen nichts.“ Falsch.",
+ "hook": "„25 € im Monat bringen nichts.“ Jein.",
  "hooks": [
   [
-   "„25 € im Monat bringen nichts.“ Falsch.",
+   "„25 € im Monat bringen nichts.“ Jein.",
    8
   ],
   [
-   "25 € im Monat: 37.063 € im Modell.",
+   "25 € im Monat: Was real übrig bleibt.",
    7
   ],
   [
@@ -18,15 +18,15 @@
    7
   ],
   [
-   "Sparen erst ab 100 €? Falsch.",
-   7
-  ],
-  [
-   "Zu wenig Geld zum Sparen?",
+   "Zurücklegen erst ab 100 €?",
    6
   ],
   [
-   "Der Mythos, der dich teuer kommt.",
+   "Zu wenig Geld zum Zurücklegen?",
+   6
+  ],
+  [
+   "Der Mythos mit den 25 €.",
    4
   ],
   [
@@ -34,8 +34,8 @@
    5
   ],
   [
-   "Kleingeld-Sparen nachgerechnet.",
-   4
+   "Kleingeld nachgerechnet.",
+   3
   ],
   [
    "Lohnen sich 25 € überhaupt?",
@@ -46,39 +46,39 @@
    6
   ]
  ],
- "question": "Was hält dich vom Sparen ab?",
+ "question": "Was hält dich vom Zurücklegen ab?",
  "sources": [
   "Eigene Modellrechnung (s. Rechenweg)",
   "Inflationsannahme 2 % = EZB-Zielwert"
  ],
  "rechenweg": [
-  "25 € × 480 Monate = 12.000 € eingezahlt",
-  "Modellwert 2 % p. a., 40 Jahre: 18.286,11 €",
-  "Modellwert 5 % p. a., 40 Jahre: 37.063,11 €",
-  "5 %-Wert in heutiger Kaufkraft (2 % Inflation): 37.063,11 € ÷ 1,02^40 = 16.785,53 €",
+  "25 € × 480 Monate = 12.000 € eingezahlt (nominal)",
+  "Einzahlungen in heutiger Kaufkraft (2 % Inflation): 8.281,60 €",
+  "Modellwert 2 % p. a.: 18.286,11 € → real 8.281,60 € = genau die realen Einzahlungen (Zins = Inflation)",
+  "Modellwert 5 % p. a.: 37.063,11 € → real 16.785,53 € = Faktor 2,03 auf die realen Einzahlungen",
   "Modellrechnung, keine Anlageberatung, keine Garantie"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "„Mit 25 Euro im Monat bringt Sparen nichts.“ Falsch. Im Modell werden daraus über 37.000 Euro.",
+   "text": "„25 Euro im Monat bringen nichts.“ Jein. Es hängt an einer einzigen Zahl.",
    "visual": {
     "type": "myth",
     "no": "#3",
-    "myth": "Mit 25 € im Monat bringt Sparen nichts.",
-    "verdict": "FALSCH",
+    "myth": "Mit 25 € im Monat bringt Zurücklegen nichts.",
+    "verdict": "JEIN",
     "stampFirst": true,
-    "fact": "25 €/Monat × 40 Jahre: 37.063,11 € (Modell, 5 %)",
-    "factSize": 58
+    "fact": "Entscheidend: Zins minus Inflation",
+    "factSize": 64
    }
   },
   {
    "id": "s02",
-   "text": "Eingezahlt sind 12.000 Euro in 40 Jahren. Bei angenommenen 2 Prozent im Jahr werden gut 18.000 daraus, bei 5 Prozent rund 37.000. Keine Garantie.",
+   "text": "Du legst 40 Jahre lang 25 Euro im Monat zurück, zusammen 12.000 Euro. Bei angenommenen 2 Prozent im Jahr werden gut 18.000 daraus, bei 5 Prozent rund 37.000. Keine Garantie.",
    "visual": {
     "type": "steps",
-    "title": "25 € × 40 Jahre",
-    "basis": "Modell: Zins konstant · ohne Kosten & Steuern · keine Garantie",
+    "title": "25 € × 40 Jahre (Modell)",
+    "basis": "Zins konstant · ohne Kosten & Steuern · keine Garantie",
     "lines": [
      {
       "t": "eingezahlt",
@@ -99,23 +99,44 @@
   },
   {
    "id": "s03",
-   "text": "Und nach 2 Prozent Inflation? Die 37.000 entsprechen heute knapp 16.800 Euro. Immer noch mehr, als du eingezahlt hast.",
+   "text": "Jetzt mit 2 Prozent Inflation, alles in heutiger Kaufkraft. Bei 2 Prozent Zins bleibt real genau nichts übrig. Bei 5 Prozent etwa doppelt so viel, wie du real eingezahlt hast.",
    "visual": {
-    "type": "bignum",
-    "label": "5 %-Modellwert in heutiger Kaufkraft",
-    "value": 16785.53,
-    "decimals": 0,
+    "type": "bars",
+    "title": "In heutiger Kaufkraft (2 % Inflation)",
     "suffix": " €",
-    "tone": "plus",
-    "sub": "bei 2 % Inflation p. a. · eingezahlt: 12.000 €"
+    "decimals": 0,
+    "items": [
+     {
+      "label": "eingezahlt (real)",
+      "value": 8281.6
+     },
+     {
+      "label": "Modell 2 %",
+      "value": 8281.6
+     },
+     {
+      "label": "Modell 5 %",
+      "value": 16785.53,
+      "highlight": true
+     }
+    ]
    }
   },
   {
    "id": "s04",
-   "text": "Was hält dich vom Sparen ab? Ehrliche Antworten in die Kommentare.",
+   "text": "Also: Kleine Beträge wirken genauso wie große, prozentual. Ob real etwas übrig bleibt, entscheidet der Zins nach Inflation.",
+   "visual": {
+    "type": "title",
+    "title": "Nicht der Betrag entscheidet. Zins minus Inflation.",
+    "size": 80
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Was hält dich vom Zurücklegen ab? Ehrliche Antworten in die Kommentare.",
    "visual": {
     "type": "cta",
-    "question": "Was hält dich vom Sparen ab?"
+    "question": "Was hält dich vom Zurücklegen ab?"
    }
   }
  ],

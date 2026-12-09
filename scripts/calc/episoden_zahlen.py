@@ -154,7 +154,67 @@ Z['S04']['aufhol_rate_start35'] = r2(50 * Z['S04']['start25_wert'] / Z['S04']['s
 _s9 = _sp(25, 0.02, 40)[-1][2]
 Z['S09']['wert_2pct'] = r2(_s9)
 Z['S09']['wert_real_2pct'] = r2(Z['S09']['wert'] / 1.02 ** 40)
+Z['S09']['eingezahlt_real_2pct'] = r2(Z['S09']['wert_2pct'] / 1.02 ** 40)  # = Barwert der Einzahlungen bei 2 % Inflation
+Z['S09']['real_faktor_5pct'] = r2(Z['S09']['wert_real_2pct'] / Z['S09']['eingezahlt_real_2pct'])
 Z['S12']['minijob_rv_eigenanteil'] = r2(633 * 0.036)
 Z['S12']['minijob_netto_mit_rv'] = r2(633 - 633 * 0.036)
 json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
 print('R2', Z['S07']['zinsen_j1_30'], Z['S07']['zinsen_j31_40'], Z['S04']['aufhol_rate_start35'], Z['S09']['wert_2pct'], Z['S09']['wert_real_2pct'], Z['S12']['minijob_rv_eigenanteil'])
+
+# --- Runde-3-Zusatzwerte (Langvideos LV1/LV2 erweitert) ---
+from finanz import P2026 as _P, sv_an as _sv_an, est_2026 as _est
+def _vsp_teile(brutto_jahr, p=_P, kinderlos=True):
+    """Zerlegung der Vorsorgepauschale wie in finanz.vorsorgepauschale_jahr (AV nur bis KV+PV+AV <= 1.900 €)."""
+    rv = min(brutto_jahr, p['bbg_rv_monat'] * 12) * p['rv'] / 2
+    av = min(brutto_jahr, p['bbg_rv_monat'] * 12) * p['av'] / 2
+    kvb = min(brutto_jahr, p['bbg_kv_monat'] * 12)
+    kv = kvb * (p['kv_erm'] + p['kv_zusatz']) / 2
+    pv = kvb * (p['pv'] / 2 + (p['pv_kinderlos_zuschlag'] if kinderlos else 0))
+    av_ansatz = max(0.0, min(av, 1900 - (kv + pv)))
+    return dict(rv=r2(rv), kv=r2(kv), pv=r2(pv), kv_pv=r2(kv + pv), av_voll=r2(av), av_ansatz=r2(av_ansatz), summe=r2(rv + kv + pv + av_ansatz))
+Z['LV1']['vsp_teile'] = {str(b): _vsp_teile(b * 12) for b in (2000, 3000)}
+assert abs(Z['LV1']['vsp_teile']['2000']['summe'] - Z['LV1']['2000']['vorsorgepauschale']) < 0.01
+assert abs(Z['LV1']['vsp_teile']['3000']['summe'] - Z['LV1']['3000']['vorsorgepauschale']) < 0.01
+Z['LV1']['grenz_bei_zve_2000'] = r2((_est(Z['LV1']['2000']['zve_jahr'] + 100) - _est(Z['LV1']['2000']['zve_jahr'])) / 100 * 100)
+Z['LV1']['jahresbrutto_2000'] = 2000 * 12
+Z['LV1']['ueber_gfb_2000'] = r2(Z['LV1']['2000']['zve_jahr'] - 12348)
+_kv_an_satz = (_P['kv'] + _P['kv_zusatz']) / 2
+_rv_an_satz = _P['rv'] / 2
+Z['LV1']['bbg'] = dict(kv_max_an_2026=r2(_P['bbg_kv_monat'] * _kv_an_satz), rv_max_an_2026=r2(_P['bbg_rv_monat'] * _rv_an_satz),
+                       kv_max_an_2027=r2(P2027_FEST['bbg_kv_monat'] * _kv_an_satz),  # 2027: BBG laut Bericht, Zusatzbeitrag 2,9 % laut Bericht
+                       sv_7000=r2(_sv_an(7000)['summe']), sv_quote_7000=r2(_sv_an(7000)['summe'] / 7000 * 100),
+                       sv_quote_3000=r2(_sv_an(3000)['summe'] / 3000 * 100))
+Z['LV1']['bbg']['kv_plus_2027'] = r2(Z['LV1']['bbg']['kv_max_an_2027'] - Z['LV1']['bbg']['kv_max_an_2026'])
+Z['LV1']['entwurf_2027'] = dict(gfb_plus=P2027_ENTWURF['grundfreibetrag'] - 12348, gfb_monat=r2(P2027_ENTWURF['grundfreibetrag'] / 12),
+                               an_pausch_plus=P2027_ENTWURF['an_pauschbetrag'] - 1230, pv_zuschlag_plus_3000=r2(3000 * (0.009 - 0.006)))
+Z['LV1']['pv_kinderlos_zuschlag_3000'] = r2(3000 * _P['pv_kinderlos_zuschlag'])
+Z['LV1']['netto_3000_mit_kind'] = r2(netto_monat(3000, kinderlos=False)['netto'])
+Z['LV1']['sv_zu_lst_2000'] = r2(Z['LV1']['2000']['sv_summe'] / Z['LV1']['2000']['lohnsteuer'])
+Z['LV1']['azubi_jahresbrutto'] = 1100 * 12
+# LV2
+_k5 = sparplan(100, 0.05, 40); _w5 = {j: w for j, e, w in _k5}
+Z['LV2']['zinsen_jahr1'] = r2(_w5[1] - 1200)
+Z['LV2']['zinsen_jahr40'] = r2(_w5[40] - _w5[39] - 1200)
+Z['LV2']['zuwachs_j31_40'] = r2(_w5[40] - _w5[30])
+Z['LV2']['erstes_jahr_zinsen_ueber_1200'] = next(j for j in range(1, 41) if _w5[j] - _w5[j - 1] - 1200 > 1200)
+Z['LV2']['regel72'] = {str(p): dict(regel=r2(72 / p), exakt=r2(verdopplung_exakt(p / 100))) for p in (3, 5, 7)}
+Z['LV2']['sparrate'] = {str(r): r2(sparplan(r, 0.05, 40)[-1][2]) for r in (25, 50, 100)}
+_tg = sparplan(100, 0.005, 40); _wt = {j: w for j, e, w in _tg}
+Z['LV2']['tagesgeld_0_5pct'].update(zinsen=r2(_wt[40] - 48000), real_2pct=r2(_wt[40] / 1.02 ** 40),
+                                     max_zinsen_jahr=r2(max(_wt[j] - _wt[j - 1] - 1200 for j in range(1, 41))))
+Z['LV2']['kosten_anteil_endwert'] = r2(Z['LV2']['kosten_effekt'] / Z['LV2']['5pct']['wert'] * 100)
+Z['LV2']['inflation_faktor_40j'] = r2(1.02 ** 40)
+_rm = 1.05 ** (1 / 12) - 1  # konformer Monatszins wie in finanz.sparplan
+Z['LV2']['monatszins_5pct_pct'] = round(_rm * 100, 3)
+Z['LV2']['zinsen_monat2'] = r2(100 * _rm)
+Z['LV2']['wert_monat2'] = r2(100 * (1 + _rm) + 100)
+assert abs(sparplan(100, 0.05, 1)[-1][2] - Z['LV2']['ein_jahr_5pct']) < 0.01
+Z['LV2']['kosten_vs_einzahlung'] = r2(Z['LV2']['kosten_effekt'] / 48000 * 100)
+Z['LV2']['kaufkraft_1eur_40j'] = r2(1 / 1.02 ** 40)
+_st = Z['LV2']['steuer_modell_5pct']
+_st['teilfreistellung'] = r2(_st['gewinn'] * 0.3)
+_st['nach_teilfreistellung'] = r2(_st['gewinn'] * 0.7)
+_st['steuer_anteil_gewinn'] = r2(_st['steuer'] / _st['gewinn'] * 100)
+json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
+print('R3', Z['LV1']['vsp_teile'], Z['LV1']['grenz_bei_zve_2000'], Z['LV1']['bbg'], Z['LV1']['entwurf_2027'])
+print('R3', {k: Z['LV2'][k] for k in ('zinsen_jahr1', 'zinsen_jahr40', 'erstes_jahr_zinsen_ueber_1200', 'regel72', 'sparrate', 'tagesgeld_0_5pct', 'kosten_anteil_endwert', 'inflation_faktor_40j', 'kaufkraft_1eur_40j')}, _st)

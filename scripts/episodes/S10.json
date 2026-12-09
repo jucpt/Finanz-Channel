@@ -2,7 +2,7 @@
  "id": "S10",
  "series": "kaufkraft",
  "tag": "Damals vs. Heute",
- "bauform": "B",
+ "bauform": "A",
  "hook": "Oma schenkt immer noch 50 €? Rechne nach.",
  "hooks": [
   [
@@ -10,12 +10,12 @@
    8
   ],
   [
-   "Dein 50-€-Geschenk von 2015 wäre heute 64,50 €.",
+   "Dein 50-€-Geschenk von 2015 wäre 2025 64,50 €.",
    7
   ],
   [
-   "50 € von 2015 = 38,76 € heute.",
-   7
+   "50 € von 2015 = 38,76 € im Jahr 2025.",
+   6
   ],
   [
    "Das Geldgeschenk schrumpft jedes Jahr.",
@@ -42,38 +42,27 @@
    6
   ],
   [
-   "Schätz: Was sind 50 € von 2015 heute?",
-   7
+   "Schätz: Was sind 50 € von 2015 wert?",
+   6
   ]
  ],
- "question": "Was hast du geschätzt?",
+ "question": "Wie viel gibt es bei euch zu Weihnachten?",
  "sources": [
   "Destatis, Verbraucherpreisindex 2020 = 100 (Jahreswerte; 2025 = 121,9)",
   "VPI 2015 = 94,5 (Basis 2020 = 100), Sekundärquelle → docs/recherche-vpi-zinsen.md [PRÜFEN]"
  ],
  "rechenweg": [
   "Gleiche Kaufkraft: 50 € × 121,9 ÷ 94,5 = 64,50 €",
-  "Wert der 50 € heute: 50 € × 94,5 ÷ 121,9 = 38,76 €",
-  "„Heute“ = Jahresdurchschnitt 2025"
+  "Wert der 50 € in Preisen von 2015: 50 € × 94,5 ÷ 121,9 = 38,76 €",
+  "Vergleichsjahr: Jahresdurchschnitt 2025 (letzter vollständiger Wert)"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "Oma schenkt seit 2015 jedes Jahr 50 Euro. Schätz mal: Wie viel müssten es heute sein, für dieselbe Kaufkraft?",
-   "minSec": 4.5,
-   "visual": {
-    "type": "title",
-    "kicker": "SCHÄTZ MAL",
-    "title": "50 € von 2015 = ? € heute",
-    "size": 104,
-    "note": "Stand: Preise 2025"
-   }
-  },
-  {
-   "id": "s02",
-   "text": "64,50 Euro. Denn die Verbraucherpreise sind seit 2015 um 29 Prozent gestiegen.",
+   "text": "Oma schenkt immer noch 50 Euro? Für dieselbe Kaufkraft wie 2015 müssten es 2025 schon 64,50 sein.",
    "visual": {
     "type": "compare",
+    "title": "Gleiche Kaufkraft",
     "left": {
      "label": "2015",
      "value": 50,
@@ -85,7 +74,6 @@
      "value": 64.5,
      "decimals": 2,
      "suffix": " €",
-     "sub": "für dieselbe Kaufkraft",
      "dark": true
     },
     "delta": "+29 % Preise",
@@ -93,11 +81,11 @@
    }
   },
   {
-   "id": "s03",
-   "text": "Andersrum: Die 50 Euro kaufen heute nur noch so viel wie knapp 39 Euro im Jahr 2015.",
+   "id": "s02",
+   "text": "Andersrum: Deine 50 Euro kaufen 2025 nur noch so viel wie knapp 39 Euro im Jahr 2015. Rund 11 Euro sind einfach weg.",
    "visual": {
     "type": "bignum",
-    "label": "50 € heute, in Preisen von 2015",
+    "label": "50 € (2025) in Preisen von 2015",
     "value": 38.76,
     "decimals": 2,
     "suffix": " €",
@@ -106,8 +94,8 @@
    }
   },
   {
-   "id": "s04",
-   "text": "Die Formel für jeden Betrag: Betrag mal Index heute, geteilt durch Index damals.",
+   "id": "s03",
+   "text": "Die Formel für jedes Geschenk: Betrag mal Index neu, geteilt durch Index alt. Die Indexwerte veröffentlicht das Statistische Bundesamt.",
    "visual": {
     "type": "steps",
     "title": "Selbst nachrechnen",
@@ -125,7 +113,7 @@
       "v": "94,5"
      },
      {
-      "t": "= nötig heute",
+      "t": "= nötig 2025",
       "v": "64,50 €",
       "total": true
      }
@@ -133,11 +121,11 @@
    }
   },
   {
-   "id": "s05",
-   "text": "Was hast du geschätzt? Schreib deine Zahl. Und frohe Feiertage.",
+   "id": "s04",
+   "text": "Wie viel gibt es bei euch zu Weihnachten, und seit wann gleich viel? Frohe Feiertage.",
    "visual": {
     "type": "cta",
-    "question": "Was hast du geschätzt?",
+    "question": "Seit wann gibt es gleich viel?",
     "sub": "Frohe Feiertage"
    }
   }

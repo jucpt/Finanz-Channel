@@ -69,27 +69,31 @@
    "title": "Kapitel 1: Zinseszins"
   },
   {
-   "scene": "c07",
-   "title": "Kapitel 2: Drei Szenarien"
+   "scene": "c09",
+   "title": "Kapitel 2: Zeit oder Rate?"
   },
   {
-   "scene": "c11",
-   "title": "Kapitel 3: Inflation"
+   "scene": "c13",
+   "title": "Kapitel 3: Szenarien & Kosten"
   },
   {
-   "scene": "c14",
-   "title": "Kapitel 4: Steuern"
+   "scene": "c19",
+   "title": "Kapitel 4: Inflation"
   },
   {
-   "scene": "c18",
-   "title": "Kapitel 5: Ergebnis"
+   "scene": "c24",
+   "title": "Kapitel 5: Steuern"
   },
   {
-   "scene": "c21",
+   "scene": "c29",
+   "title": "Kapitel 6: Ergebnis"
+  },
+  {
+   "scene": "c32",
    "title": "Grenzen des Modells"
   },
   {
-   "scene": "c23",
+   "scene": "c34",
    "title": "Endscreen"
   }
  ],
@@ -154,7 +158,67 @@
   },
   {
    "id": "c04",
-   "text": "27 Euro, das klingt nach nichts. Aber Zinsen bekommst du im nächsten Jahr auch auf die Zinsen. Nach 10 Jahren sind es 15.436 Euro, nach 30 Jahren 81.538, nach 40 Jahren 148.252 Euro. Eingezahlt hast du 48.000.",
+   "text": "Zum Mitrechnen: 5 Prozent im Jahr heißen nicht einfach ein Zwölftel davon pro Monat. Der passende Monatszins ist 1,05 hoch ein Zwölftel minus eins, rund 0,407 Prozent. Im ersten Monat zahlst du 100 Euro ein, Zinsen gibt es noch keine. Im zweiten Monat bringen diese 100 Euro rund 41 Cent Zinsen. Danach wächst jeder Betrag weiter, auch die Cents.",
+   "visual": {
+    "type": "steps",
+    "title": "Zum Mitrechnen: die ersten Monate",
+    "basis": "Einzahlung jeweils am Monatsende · konformer Monatszins",
+    "lines": [
+     {
+      "t": "Monatszins 1,05^(1/12) − 1",
+      "v": "0,407 %"
+     },
+     {
+      "t": "Ende Monat 1: Einzahlung",
+      "v": "100,00 €"
+     },
+     {
+      "t": "Monat 2: Zinsen auf 100 €",
+      "v": "+0,41 €",
+      "tone": "plus"
+     },
+     {
+      "t": "+ Einzahlung Monat 2",
+      "v": "100,00 €"
+     },
+     {
+      "t": "= Stand nach Monat 2",
+      "v": "200,41 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "text": "Die Zinsen im ersten Jahr: rund 27 Euro. Klingt nach nichts, und das hat einen Grund. Dein Geld kommt ja erst nach und nach dazu. Jetzt spulen wir vor ins Jahr 40. Die Einzahlung ist dieselbe, wieder 1.200 Euro. Aber die Zinsen in diesem einen Jahr: rund 7.028 Euro. Ab Jahr 15 bringen die Zinsen im Modell jedes Jahr mehr, als du selbst einzahlst.",
+   "visual": {
+    "type": "bars",
+    "title": "Zinsen in einem einzigen Jahr (5 %-Modell)",
+    "suffix": " €",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Jahr 1",
+      "value": 27.26
+     },
+     {
+      "label": "Jahr 40",
+      "value": 7028.46,
+      "highlight": true
+     },
+     {
+      "label": "deine Einzahlung pro Jahr",
+      "value": 1200,
+      "tone": "muted"
+     }
+    ],
+    "note": "ab Jahr 15: Zinsen > Einzahlung"
+   }
+  },
+  {
+   "id": "c06",
+   "text": "Zinsen auf Zinsen, Jahr für Jahr. Nach zehn Jahren stehen im Modell 15.436 Euro da. Nach 40 Jahren 148.252 Euro. Eingezahlt hast du davon 48.000.",
    "visual": {
     "type": "line",
     "title": "100 € im Monat, 5 % Modell",
@@ -514,8 +578,8 @@
    }
   },
   {
-   "id": "c05",
-   "text": "Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. Zwischen Jahr 30 und 40 kommen fast 67.000 Euro dazu, davon nur 12.000 Euro eigene Einzahlung.",
+   "id": "c07",
+   "text": "Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. In den letzten zehn Jahren kommen fast 67.000 Euro dazu. Davon sind nur 12.000 Euro deine eigenen Einzahlungen.",
    "visual": {
     "type": "compare",
     "left": {
@@ -534,36 +598,441 @@
    }
   },
   {
-   "id": "c06",
-   "text": "Faustregel dazu: die 72er-Regel. 72 geteilt durch den Zinssatz ergibt die Jahre, bis sich Geld verdoppelt. Bei 5 Prozent rund 14 Jahre.",
+   "id": "c08",
+   "text": "Eine Faustregel zum Kopfrechnen: die 72er-Regel. 72 geteilt durch den Zinssatz ergibt grob die Jahre, bis sich Geld verdoppelt. Bei 3 Prozent sind das 24 Jahre. Bei 5 Prozent gut 14 Jahre. Bei 7 Prozent gut 10. Exakt gerechnet liegt die Regel jeweils nur wenige Monate daneben.",
    "visual": {
     "type": "steps",
-    "title": "72er-Regel",
+    "title": "72er-Regel: Jahre bis zur Verdopplung",
     "lines": [
      {
-      "t": "72 ÷ 5",
-      "v": "14,4 Jahre"
+      "t": "72 ÷ 3 = 24,0 Jahre",
+      "v": "exakt 23,4",
+      "total": false
      },
      {
-      "t": "exakt",
-      "v": "14,2 Jahre",
+      "t": "72 ÷ 5 = 14,4 Jahre",
+      "v": "exakt 14,2",
       "total": true
+     },
+     {
+      "t": "72 ÷ 7 = 10,3 Jahre",
+      "v": "exakt 10,2",
+      "total": false
      }
     ]
    }
   },
   {
-   "id": "c07",
-   "text": "Kapitel zwei: Die Annahme entscheidet alles.",
+   "id": "c09",
+   "text": "Kapitel zwei: Was wirkt stärker, früher anfangen oder mehr einzahlen?",
    "visual": {
     "type": "chapter",
     "no": 2,
+    "title": "Zeit oder Rate?"
+   }
+  },
+  {
+   "id": "c10",
+   "text": "Ein Beispiel mit 50 Euro im Monat, jeweils bis 67. Person A startet mit 25 und zahlt 25.200 Euro ein. Person B startet mit 35 und zahlt 19.200 Euro ein. Im 5-Prozent-Modell hat A am Ende rund 82.982 Euro. B kommt nur auf rund 46.206.",
+   "visual": {
+    "type": "line",
+    "title": "50 € im Monat bis 67: Start mit 25 vs. 35",
+    "xTicks": [
+     0,
+     10,
+     20,
+     30,
+     42
+    ],
+    "xLabel": "Jahre ab Alter 25",
+    "basis": "Modell: 5 % p. a. konstant · ohne Kosten & Steuern · keine Garantie",
+    "series": [
+     {
+      "name": "Start mit 25",
+      "color": "plus",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        614
+       ],
+       [
+        2,
+        1258
+       ],
+       [
+        3,
+        1934
+       ],
+       [
+        4,
+        2645
+       ],
+       [
+        5,
+        3391
+       ],
+       [
+        6,
+        4174
+       ],
+       [
+        7,
+        4996
+       ],
+       [
+        8,
+        5860
+       ],
+       [
+        9,
+        6766
+       ],
+       [
+        10,
+        7718
+       ],
+       [
+        11,
+        8718
+       ],
+       [
+        12,
+        9767
+       ],
+       [
+        13,
+        10869
+       ],
+       [
+        14,
+        12026
+       ],
+       [
+        15,
+        13241
+       ],
+       [
+        16,
+        14517
+       ],
+       [
+        17,
+        15856
+       ],
+       [
+        18,
+        17263
+       ],
+       [
+        19,
+        18740
+       ],
+       [
+        20,
+        20290
+       ],
+       [
+        21,
+        21918
+       ],
+       [
+        22,
+        23628
+       ],
+       [
+        23,
+        25423
+       ],
+       [
+        24,
+        27308
+       ],
+       [
+        25,
+        29287
+       ],
+       [
+        26,
+        31365
+       ],
+       [
+        27,
+        33547
+       ],
+       [
+        28,
+        35838
+       ],
+       [
+        29,
+        38243
+       ],
+       [
+        30,
+        40769
+       ],
+       [
+        31,
+        43421
+       ],
+       [
+        32,
+        46206
+       ],
+       [
+        33,
+        49129
+       ],
+       [
+        34,
+        52200
+       ],
+       [
+        35,
+        55423
+       ],
+       [
+        36,
+        58808
+       ],
+       [
+        37,
+        62362
+       ],
+       [
+        38,
+        66094
+       ],
+       [
+        39,
+        70012
+       ],
+       [
+        40,
+        74126
+       ],
+       [
+        41,
+        78446
+       ],
+       [
+        42,
+        82982
+       ]
+      ]
+     },
+     {
+      "name": "Start mit 35",
+      "color": "minus",
+      "points": [
+       [
+        10,
+        0
+       ],
+       [
+        11,
+        614
+       ],
+       [
+        12,
+        1258
+       ],
+       [
+        13,
+        1934
+       ],
+       [
+        14,
+        2645
+       ],
+       [
+        15,
+        3391
+       ],
+       [
+        16,
+        4174
+       ],
+       [
+        17,
+        4996
+       ],
+       [
+        18,
+        5860
+       ],
+       [
+        19,
+        6766
+       ],
+       [
+        20,
+        7718
+       ],
+       [
+        21,
+        8718
+       ],
+       [
+        22,
+        9767
+       ],
+       [
+        23,
+        10869
+       ],
+       [
+        24,
+        12026
+       ],
+       [
+        25,
+        13241
+       ],
+       [
+        26,
+        14517
+       ],
+       [
+        27,
+        15856
+       ],
+       [
+        28,
+        17263
+       ],
+       [
+        29,
+        18740
+       ],
+       [
+        30,
+        20290
+       ],
+       [
+        31,
+        21918
+       ],
+       [
+        32,
+        23628
+       ],
+       [
+        33,
+        25423
+       ],
+       [
+        34,
+        27308
+       ],
+       [
+        35,
+        29287
+       ],
+       [
+        36,
+        31365
+       ],
+       [
+        37,
+        33547
+       ],
+       [
+        38,
+        35838
+       ],
+       [
+        39,
+        38243
+       ],
+       [
+        40,
+        40769
+       ],
+       [
+        41,
+        43421
+       ],
+       [
+        42,
+        46206
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "text": "Der Unterschied beim Einzahlen: 6.000 Euro. Der Unterschied am Ende: rund 36.777 Euro. Die zehn Jahre Vorsprung arbeiten also kräftig mit. Um gleichzuziehen, bräuchte B knapp 90 Euro im Monat. Fast doppelt so viel.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Start mit 25",
+     "value": 82982.11,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "Start mit 35",
+     "value": 46205.54,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "B bräuchte 89,80 €/Monat statt 50 €",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "c12",
+   "text": "Und die Rate? Die wirkt ganz linear. Doppelte Rate, doppelter Endwert. Aus 25 Euro im Monat werden im Modell rund 37.000 Euro. Aus 50 Euro rund 74.000. Aus 100 Euro rund 148.000. Zeit wirkt also exponentiell, die Rate nur linear. Kleine Raten folgen trotzdem derselben Mathematik.",
+   "visual": {
+    "type": "bars",
+    "title": "40 Jahre, 5 %-Modell: Rate wirkt linear",
+    "suffix": " €",
+    "decimals": 0,
+    "items": [
+     {
+      "label": "25 € im Monat",
+      "value": 37063.11
+     },
+     {
+      "label": "50 € im Monat",
+      "value": 74126.23
+     },
+     {
+      "label": "100 € im Monat",
+      "value": 148252.46,
+      "highlight": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "text": "Kapitel drei: Die Annahme entscheidet alles.",
+   "visual": {
+    "type": "chapter",
+    "no": 3,
     "title": "Die Annahme entscheidet"
    }
   },
   {
-   "id": "c08",
-   "text": "Niemand weiß, welcher Zins oder welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien: Bei 3 Prozent werden aus 48.000 Euro 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent 247.154 Euro.",
+   "id": "c14",
+   "text": "Kurz zu den Begriffen. Zins ist vorher fest vereinbart. Rendite ist das, was am Ende tatsächlich herauskommt, mit allen Gewinnen und Verlusten. Im Modell behandeln wir beides gleich: als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video.",
+   "visual": {
+    "type": "title",
+    "title": "Zins ≠ Rendite",
+    "size": 96,
+    "note": "im Modell: beides als fester Satz pro Jahr"
+   }
+  },
+  {
+   "id": "c15",
+   "text": "Niemand weiß, welcher Zins oder welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien. Bei 3 Prozent werden daraus rund 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent sogar 247.154 Euro.",
    "visual": {
     "type": "line",
     "title": "Drei Annahmen, 100 € im Monat",
@@ -1091,7 +1560,7 @@
    }
   },
   {
-   "id": "c09",
+   "id": "c16",
    "text": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle. Unser Modell glättet das bewusst.",
    "visual": {
     "type": "title",
@@ -1101,8 +1570,42 @@
    }
   },
   {
-   "id": "c10",
-   "text": "Und Kosten fehlen noch. Schon 1 Prozentpunkt Kosten pro Jahr macht aus 5 Prozent effektiv 4. Das kostet im Modell 32.146 Euro Endwert.",
+   "id": "c17",
+   "text": "Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen 0,5 Prozent Zins, und zwar über die ganze Zeit. Dann werden aus 48.000 Euro rund 53.112 Euro. In heutiger Kaufkraft sind das bei 2 Prozent Inflation nur etwa 24.054 Euro. Weniger Schwankung heißt hier: deutlich weniger Wachstum.",
+   "visual": {
+    "type": "bars",
+    "title": "Nach 40 Jahren, 100 € im Monat (Modell)",
+    "suffix": " €",
+    "decimals": 0,
+    "basis": "Zinssätze über 40 Jahre konstant angenommen · keine Garantie",
+    "items": [
+     {
+      "label": "0 % (unverzinst)",
+      "value": 48000
+     },
+     {
+      "label": "0,5 % (Tagesgeld-Szenario)",
+      "value": 53111.94,
+      "highlight": true
+     },
+     {
+      "label": "3 %",
+      "value": 91718.99
+     },
+     {
+      "label": "5 %",
+      "value": 148252.46
+     },
+     {
+      "label": "7 %",
+      "value": 247154.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "text": "Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir 1 Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus 5 Prozent dann effektiv 4. Das kostet im Modell 32.146 Euro Endwert. Rund 22 Prozent weniger, nur durch einen Prozentpunkt. Das sind rund zwei Drittel von allem, was du in 40 Jahren selbst einzahlst.",
    "visual": {
     "type": "compare",
     "left": {
@@ -1116,22 +1619,33 @@
      "suffix": " €",
      "dark": true
     },
-    "delta": "−32.146,08 €",
-    "deltaTone": "minus"
+    "delta": "−32.146,08 € (−21,7 %)",
+    "deltaTone": "minus",
+    "note": "vereinfacht: Rendite minus Kosten · = 67 % der Einzahlungen"
    }
   },
   {
-   "id": "c11",
-   "text": "Kapitel drei: Inflation.",
+   "id": "c19",
+   "text": "Kapitel vier: Inflation.",
    "visual": {
     "type": "chapter",
-    "no": 3,
+    "no": 4,
     "title": "Inflation"
    }
   },
   {
-   "id": "c12",
-   "text": "148.252 Euro in 40 Jahren sind nicht 148.252 Euro von heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro.",
+   "id": "c20",
+   "text": "Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in 40 Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten. Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen. Sondern, was du dir davon kaufen kannst.",
+   "visual": {
+    "type": "title",
+    "title": "Nominal ≠ real",
+    "size": 96,
+    "note": "real = in Preisen von heute"
+   }
+  },
+  {
+   "id": "c21",
+   "text": "Diese 148.252 Euro gibt es erst in 40 Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro.",
    "visual": {
     "type": "line",
     "title": "Nominal vs. heutige Kaufkraft (5 %-Modell)",
@@ -1489,8 +2003,33 @@
    }
   },
   {
-   "id": "c13",
-   "text": "Zum Vergleich: Liegen die 48.000 Euro 40 Jahre unverzinst herum, sind sie in heutiger Kaufkraft nur noch 21.739 Euro wert. Zur Erinnerung: Allein von 2020 bis 2025 stiegen die Preise um 21,9 Prozent.",
+   "id": "c22",
+   "text": "Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent halbiert sich die Kaufkraft nach rund 36 Jahren.",
+   "visual": {
+    "type": "steps",
+    "title": "2 % Inflation, 40 Jahre",
+    "basis": "Inflation konstant angenommen",
+    "lines": [
+     {
+      "t": "1,02 ^ 40",
+      "v": "2,21"
+     },
+     {
+      "t": "1 € heute in 40 Jahren",
+      "v": "0,45 € Kaufkraft",
+      "tone": "minus"
+     },
+     {
+      "t": "72 ÷ 2 = Halbierung nach",
+      "v": "36 J. (exakt 35)",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "text": "Zum Vergleich: Liegen die 48.000 Euro einfach unverzinst herum, sind sie am Ende nur noch rund 21.739 Euro heutige Kaufkraft wert. Zur Erinnerung: In den fünf Jahren bis 2025 stiegen die Preise um 21,9 Prozent.",
    "visual": {
     "type": "compare",
     "left": {
@@ -1509,17 +2048,17 @@
    }
   },
   {
-   "id": "c14",
-   "text": "Kapitel vier: Steuern.",
+   "id": "c24",
+   "text": "Kapitel fünf: Steuern.",
    "visual": {
     "type": "chapter",
-    "no": 4,
+    "no": 5,
     "title": "Steuern"
    }
   },
   {
-   "id": "c15",
-   "text": "Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag.",
+   "id": "c25",
+   "text": "Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten 48.000 Euro stammen ja schon aus versteuertem Netto.",
    "visual": {
     "type": "steps",
     "title": "Die Regeln (vereinfacht)",
@@ -1541,8 +2080,8 @@
    }
   },
   {
-   "id": "c16",
-   "text": "Für Aktienfonds gilt zusätzlich eine Teilfreistellung: 30 Prozent der Gewinne sind steuerfrei. In unserem vereinfachten Modell wird alles nach 40 Jahren auf einmal verkauft.",
+   "id": "c26",
+   "text": "Für Aktienfonds gilt zusätzlich eine Teilfreistellung: 30 Prozent der Gewinne bleiben steuerfrei. Der Grund: Fonds zahlen auf einen Teil ihrer Erträge schon selbst Steuern. Rechnen wir mit. Im Modell wird alles nach 40 Jahren auf einmal verkauft. Gewinn: rund 100.252 Euro. Davon 30 Prozent steuerfrei, das sind rund 30.076 Euro. Dann noch der Sparerpauschbetrag. Steuerpflichtig bleiben rund 69.177 Euro.",
    "visual": {
     "type": "waterfall",
     "title": "STEUER-MODELL BEI VERKAUF",
@@ -1557,7 +2096,7 @@
      },
      {
       "label": "Teilfreistellung 30 %",
-      "value": 30075.738,
+      "value": 30075.74,
       "kind": "minus"
      },
      {
@@ -1574,8 +2113,8 @@
    }
   },
   {
-   "id": "c17",
-   "text": "Auf die steuerpflichtigen 69.177 Euro fallen rund 18.245 Euro Steuer an. Nach Steuer bleiben 130.007 Euro.",
+   "id": "c27",
+   "text": "Darauf 26,375 Prozent: rund 18.245 Euro Steuer. Das sind gut 18 Prozent des Gewinns. Nach Steuer bleiben rund 130.007 Euro.",
    "visual": {
     "type": "steps",
     "title": "Nach Steuer",
@@ -1590,6 +2129,10 @@
       "tone": "minus"
      },
      {
+      "t": "= Anteil am Gewinn",
+      "v": "18,2 %"
+     },
+     {
       "t": "Modellwert nach Steuer",
       "v": "130.007,10 €",
       "total": true
@@ -1598,16 +2141,31 @@
    }
   },
   {
-   "id": "c18",
-   "text": "Kapitel fünf: Alles zusammen.",
+   "id": "c28",
+   "text": "Eine Sache haben wir vereinfacht ignoriert: die Vorabpauschale. Sie besteuert bei Fonds schon während der Laufzeit einen Teil der Erträge und wird beim Verkauf wieder vom Gewinn abgezogen. Sie verschiebt Steuer also eher nach vorn. Und das Tagesgeld-Szenario? Zinsen sind voll steuerpflichtig, ohne Teilfreistellung. Im Modell bleiben sie aber jedes Jahr unter dem Sparerpauschbetrag, höchstens rund 261 Euro. Vorausgesetzt, du hast sonst keine Kapitalerträge.",
+   "visual": {
+    "type": "list",
+    "title": "Vereinfacht & angenommen",
+    "items": [
+     "Vorabpauschale: ignoriert",
+     "Kirchensteuer: nicht eingerechnet",
+     "Verkauf komplett im Jahr 40",
+     "Tagesgeld-Zinsen: max. 261 €/Jahr < 1.000 €"
+    ],
+    "note": "Keine Steuerberatung"
+   }
+  },
+  {
+   "id": "c29",
+   "text": "Kapitel sechs: Alles zusammen. Jetzt stapeln wir Zinseszins, Steuern und Inflation aufeinander, alles im 5-Prozent-Modell.",
    "visual": {
     "type": "chapter",
-    "no": 5,
+    "no": 6,
     "title": "Alles zusammen"
    }
   },
   {
-   "id": "c19",
+   "id": "c30",
    "text": "Eingezahlt 48.000 Euro. Modellwert 148.252. Nach Steuer 130.007. Und in heutiger Kaufkraft bei 2 Prozent Inflation: 58.879 Euro. Das ist die ehrlichste der vier Zahlen.",
    "visual": {
     "type": "waterfall",
@@ -1645,34 +2203,36 @@
    }
   },
   {
-   "id": "c20",
-   "text": "Also: Machen 100 Euro im Monat reich? Jein. Aus 48.000 eingezahlten Euro werden im Modell real etwa 59.000. Das ist ein Plus, aber kein Reichtum. Der Hebel sind Zeit und Höhe der Rate.",
+   "id": "c31",
+   "text": "Also: Machen 100 Euro im Monat reich? Jein. Aus 48.000 eingezahlten Euro werden im Modell real etwa 59.000. Das ist ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real sogar weniger übrig, als du eingezahlt hast. Die Hebel, die du beeinflussen kannst, sind Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand.",
    "visual": {
     "type": "myth",
     "no": "#LV2",
     "myth": "100 € im Monat machen dich reich.",
     "verdict": "JEIN",
     "fact": "48.000 € rein → ≈ 58.879 € heutige Kaufkraft (Modell)",
-    "factSize": 48
+    "factSize": 48,
+    "note": "Tagesgeld-Szenario real: 24.053,89 €"
    }
   },
   {
-   "id": "c21",
-   "text": "Und noch einmal, was nicht im Modell steckt: schwankende Renditen, Kosten, geänderte Steuerregeln und deine persönliche Situation. Darum ist das keine Empfehlung, sondern eine Rechnung zum Nachvollziehen.",
+   "id": "c32",
+   "text": "Und noch einmal, was nicht im Modell steckt: Renditen schwanken, Verlustjahre kommen vor. Die Inflation ist nicht jedes Jahr gleich. Kosten hängen vom Produkt ab. Steuerregeln können sich in 40 Jahren ändern. Und deine persönliche Lage kennt dieses Video nicht.",
    "visual": {
     "type": "list",
     "title": "Nicht im Modell",
     "items": [
      "Schwankungen & Verlustjahre",
+     "Schwankende Inflation",
      "Produktkosten",
-     "Künftige Steuerregeln",
+     "Vorabpauschale & künftige Steuerregeln",
      "Deine persönliche Lage"
     ]
    }
   },
   {
-   "id": "c22",
-   "text": "Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach.",
+   "id": "c33",
+   "text": "Darum zum Schluss noch einmal klar: Das ist keine Anlageberatung und keine Empfehlung, sondern eine Rechnung zum Nachvollziehen. Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach.",
    "visual": {
     "type": "sources",
     "lines": [
@@ -1685,7 +2245,7 @@
    }
   },
   {
-   "id": "c23",
+   "id": "c34",
    "text": "Welche der vier Zahlen hättest du erwartet? Schreib es in die Kommentare. Und wie viel von deinem Gehalt überhaupt ankommt, haben wir im letzten Video nachgerechnet.",
    "visual": {
     "type": "cta",
@@ -1695,7 +2255,7 @@
    }
   },
   {
-   "id": "c24",
+   "id": "c35",
    "text": "Nachgerechnet.",
    "visual": {
     "type": "title",

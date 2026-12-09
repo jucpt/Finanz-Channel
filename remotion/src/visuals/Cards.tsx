@@ -1,11 +1,22 @@
 import React from 'react';
-import {useCurrentFrame, interpolate} from 'remotion';
+import {useCurrentFrame, interpolate, useVideoConfig} from 'remotion';
 import {C, F, fmt} from '../theme';
 import {VProps, useAppear, Count, toneColor, Kicker, Note, ease} from './common';
 
 const fg = (series: string) => (series === 'mythos' || series === 'wasserfall' ? C.white : C.ink);
 
-export const TitleCard: React.FC<VProps> = ({v, s, series}) => {
+const Countdown: React.FC<{n: number; s: number; dur: number}> = ({n, s, dur}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const left = dur - frame;
+  if (left > n * fps || left <= 0) return null;
+  const num = Math.ceil(left / fps);
+  const p = 1 - (left % fps) / fps;
+  return <div style={{alignSelf: 'flex-start', width: 170 * s, height: 170 * s, borderRadius: '50%', border: `${10 * s}px solid ${C.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center',
+    fontFamily: F.mono, fontWeight: 700, fontSize: 100 * s, color: C.ink, background: C.marker, transform: `scale(${1.15 - 0.15 * Math.min(1, p * 4)})`}}>{num}</div>;
+};
+
+export const TitleCard: React.FC<VProps> = ({v, s, series, dur}) => {
   const a = useAppear(2);
   const b = useAppear(10);
   return (
@@ -15,6 +26,7 @@ export const TitleCard: React.FC<VProps> = ({v, s, series}) => {
         transform: `translateY(${(1 - b) * 40}px)`, opacity: b, textWrap: 'balance' as any}}>{v.title}</div>
       {v.sub && <div style={{fontFamily: F.head, fontWeight: 500, fontSize: 48 * s, color: series === 'mythos' || series === 'wasserfall' ? '#CFCFCF' : C.muted, opacity: useAppear(22), lineHeight: 1.2}}>{v.sub}</div>}
       {v.note && <Note s={s} delay={30}>{v.note}</Note>}
+      {v.countdown && <Countdown n={v.countdown} s={s} dur={dur} />}
     </div>
   );
 };
@@ -67,7 +79,7 @@ export const Myth: React.FC<VProps> = ({v, s}) => {
   const a = useAppear(0);
   const stamp = useAppear(v.stampFirst ? 3 : 22, 10);
   const f = useAppear(v.stampFirst ? 30 : 40);
-  const vc = v.verdict === 'STIMMT' ? C.plus : (v.verdict === 'JEIN' || v.verdict === 'HALB WAHR') ? '#B35C00' : C.minus;
+  const vc = v.verdict === 'STIMMT' ? C.plus : (v.verdict === 'JEIN' || v.verdict === 'HALB WAHR') ? C.jein : C.minus;
   return (
     <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 56 * s}}>
       <div style={{position: 'relative', opacity: a, transform: `rotate(-1.2deg) translateY(${(1 - a) * 30}px)`}}>

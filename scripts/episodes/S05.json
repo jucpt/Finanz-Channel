@@ -112,7 +112,7 @@
     "type": "compare",
     "left": {
      "label": "Dein zvE (Jahr, Modell)",
-     "value": 9181.8,
+     "value": 9181,
      "suffix": " €"
     },
     "right": {
@@ -141,11 +141,11 @@
   },
   {
    "id": "s04",
-   "text": "Was verdienst du in der Ausbildung? Nur die Zahl, in die Kommentare.",
+   "text": "Was verdienst du in der Ausbildung, und in welchem Beruf? Schreib es in die Kommentare.",
    "visual": {
     "type": "cta",
     "question": "Was verdienst du in der Ausbildung?",
-    "sub": "Nur die Zahl"
+    "sub": "Beruf + Betrag"
    }
   }
  ],

@@ -1,7 +1,7 @@
 {
  "id": "S11",
- "series": "wachstum",
- "tag": "Zinseszins-Uhr",
+ "series": "kaufkraft",
+ "tag": "72er-Regel",
  "bauform": "D",
  "hook": "2,6 % klingen klein. Sind sie nicht.",
  "hooks": [
@@ -53,7 +53,7 @@
   "Mathematik: exakt ln 2 ÷ ln(1 + r)"
  ],
  "rechenweg": [
-  "72 ÷ 2,6 = 27,7 Jahre (exakt ln 2 ÷ ln 1,026 = 27,0)",
+  "72 ÷ 2,6 = 27,7 Jahre (Faustregel) · exakt ln 2 ÷ ln 1,026 = 27,0 Jahre",
   "72 ÷ 2 = 36 Jahre (exakt 35,0)",
   "Annahme: Rate bleibt konstant"
  ],
@@ -252,7 +252,7 @@
   },
   {
    "id": "s02",
-   "text": "Die 72er-Regel: 72 geteilt durch 2,6 ergibt rund 27. So viele Jahre, bis sich die Kaufkraft deines Geldes halbiert. Wenn die Rate so bleibt.",
+   "text": "Rechne mit der 72er-Regel: 72 geteilt durch 2,6 ergibt knapp 28. Exakt gerechnet sind es 27 Jahre, bis sich die Kaufkraft deines Geldes halbiert. Wenn die Rate so bleibt.",
    "visual": {
     "type": "steps",
     "title": "72 ÷ Prozent = Jahre",
@@ -272,7 +272,7 @@
   },
   {
    "id": "s03",
-   "text": "Selbst beim EZB-Ziel von 2 Prozent sind es 35 Jahre. Das ist ungefähr die Zeit bis zu deiner Rente.",
+   "text": "Selbst beim EZB-Ziel von 2 Prozent sind es 35 Jahre. Heißt für dich: Bis zur Rente halbiert sich die Kaufkraft mindestens einmal.",
    "visual": {
     "type": "bignum",
     "label": "Halbierung bei 2 % Inflation (EZB-Ziel)",
@@ -284,7 +284,7 @@
   },
   {
    "id": "s04",
-   "text": "Merk dir die 72. Denn auch",
+   "text": "Merk dir die 72. Und den Satz:",
    "visual": {
     "type": "title",
     "title": "72 ÷ Prozent = Jahre",

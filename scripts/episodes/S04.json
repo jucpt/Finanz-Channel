@@ -60,7 +60,7 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "Nur 6.000 Euro weniger eingezahlt, aber am Ende 36.777 Euro weniger. Im Modell.",
+   "text": "Nur 6.000 Euro weniger eingezahlt. Aber 36.777 Euro weniger. Im Modell.",
    "visual": {
     "type": "line",
     "title": "50 € im Monat bis 67",
@@ -397,7 +397,7 @@
   },
   {
    "id": "s02",
-   "text": "50 Euro im Monat bis 67, angenommen 5 Prozent im Jahr, keine Garantie. Start mit 25: rund 83.000 Euro. Start mit 35: rund 46.000.",
+   "text": "Du legst 50 Euro im Monat zurück, bis 67, angenommen 5 Prozent im Jahr, keine Garantie. Startest du mit 25, stehen am Ende rund 83.000 Euro. Startest du mit 35, rund 46.000.",
    "visual": {
     "type": "compare",
     "left": {
@@ -419,7 +419,7 @@
   },
   {
    "id": "s03",
-   "text": "Um gleichzuziehen, müsste der Spätstarter fast 90 Euro im Monat zurücklegen statt 50.",
+   "text": "Um gleichzuziehen, müsstest du mit 35 fast 90 Euro im Monat zurücklegen statt 50. Zehn Jahre Vorsprung lassen sich nur mit mehr Geld aufholen.",
    "visual": {
     "type": "bignum",
     "label": "Nötige Rate bei Start mit 35",
@@ -432,7 +432,7 @@
   },
   {
    "id": "s04",
-   "text": "Das Verrückte: Der Spätstarter hat",
+   "text": "Das Verrückte: Wer zehn Jahre später startet, hat",
    "visual": {
     "type": "title",
     "title": "Zeit schlägt Betrag.",

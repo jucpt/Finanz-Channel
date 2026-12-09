@@ -62,7 +62,7 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "Zehn Jahre bringen hier mehr Zinsen als die dreißig davor.",
+   "text": "Zehn Jahre bringen mehr Zinsen als dreißig. Im Modell.",
    "visual": {
     "type": "line",
     "title": "100 € im Monat, 5 %-Modell",
@@ -423,7 +423,7 @@
   },
   {
    "id": "s02",
-   "text": "100 Euro im Monat, 40 Jahre, angenommen 5 Prozent, keine Garantie. In den ersten 30 Jahren entstehen rund 45.500 Euro Zinsen. In den letzten zehn fast 55.000.",
+   "text": "Du legst 40 Jahre lang 100 Euro im Monat zurück, angenommen 5 Prozent, keine Garantie. In den ersten 30 Jahren entstehen rund 45.500 Euro Zinsen. In den letzten zehn fast 55.000.",
    "visual": {
     "type": "bars",
     "title": "Zinsen im Modell",
@@ -464,11 +464,11 @@
   },
   {
    "id": "s04",
-   "text": "Darum zählt beim Zinseszins vor allem das Ende:",
+   "text": "Die letzten Jahre bekommst du aber nur, wenn du früh anfängst. Zeit ist der Hebel. Oder anders gesagt:",
    "visual": {
     "type": "title",
-    "title": "Das Ende macht den Unterschied.",
-    "size": 92,
+    "title": "Zeit ist der Hebel.",
+    "size": 100,
     "note": "Wie viele Jahre hast du noch bis 67?"
    }
   }

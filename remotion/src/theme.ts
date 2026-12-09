@@ -11,6 +11,7 @@ export const BRAND = {
 
 export const C = {
   paper: '#F5F2EA',
+  jein: '#B35C00',
   grid: '#C9D6E8',
   ink: '#121212',
   plus: '#0B7A4B',
