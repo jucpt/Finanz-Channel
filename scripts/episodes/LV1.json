@@ -1,0 +1,1051 @@
+{
+ "id": "LV1",
+ "format": "long",
+ "series": "wasserfall",
+ "tag": "Brutto → Netto, komplett",
+ "titles": [
+  [
+   "Brutto-Netto nachgerechnet: Wo jeder Euro deines Gehalts hingeht",
+   9
+  ],
+  [
+   "Von 3.000 € brutto bleiben 2.065 € – jeder Abzug erklärt",
+   9
+  ],
+  [
+   "Gehaltsabrechnung verstehen: Brutto, Netto, Steuer (mit Rechenweg)",
+   8
+  ],
+  [
+   "Warum dein Netto so niedrig ist – nachgerechnet",
+   7
+  ],
+  [
+   "Lohnsteuer & Sozialabgaben einfach erklärt (Beispiele 1.100 bis 4.000 €)",
+   8
+  ],
+  [
+   "Brutto-Netto 2026 und was sich 2027 sicher ändert",
+   8
+  ],
+  [
+   "So rechnet der Staat dein Gehalt – Schritt für Schritt",
+   7
+  ],
+  [
+   "Gehaltserhöhung, Weihnachtsgeld, Steuerklasse I: alles nachgerechnet",
+   6
+  ],
+  [
+   "Ein Drittel weg? Dein Gehalt, Zeile für Zeile",
+   7
+  ],
+  [
+   "Brutto netto erklärt für Berufseinsteiger",
+   7
+  ]
+ ],
+ "thumbs": [
+  "Kassenbon „3.000 → 2.065“ mit rotem Pfeil, Text „WO SIND 935 €?“",
+  "Gelbe Textmarker-Zahl „−31 %“ auf dunklem Tisch, kleiner Bon",
+  "Split: links „BRUTTO 3.000“, rechts „NETTO 2.065“, Stempel „NACHGERECHNET“",
+  "Torte aus Kassenbon-Streifen (RV/KV/PV/AV/LSt) mit „=“-Stempel",
+  "Azubi-Bon „1.100 → 867“ vs. „4.000 → 2.621“, Text „WER ZAHLT WAS?“"
+ ],
+ "sources": [
+  "§ 32a EStG, Tarif 2026 (Steuerfortentwicklungsgesetz, BGBl. 2024 I Nr. 449)",
+  "§ 39b EStG (Lohnsteuerabzug, Vorsorgepauschale, sonstige Bezüge)",
+  "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG",
+  "SV-Rechengrößen 2027 (DRV-Meldung 20.11.2026, laut Bericht)",
+  "5. Mindestlohnanpassungsverordnung; § 8 Abs. 1a SGB IV",
+  "Einkommensteuerreformgesetz 2027: BT-Drs. 21/8235 (Entwurf) [PRÜFEN Stand vor Upload]"
+ ],
+ "chapters": [
+  {
+   "scene": "c00",
+   "title": "Intro"
+  },
+  {
+   "scene": "c03",
+   "title": "Die Abrechnung im Überblick"
+  },
+  {
+   "scene": "c05",
+   "title": "Kapitel 1: Sozialversicherung"
+  },
+  {
+   "scene": "c11",
+   "title": "Kapitel 2: Lohnsteuer"
+  },
+  {
+   "scene": "c17",
+   "title": "Kapitel 3: 1.100 bis 4.000 € im Vergleich"
+  },
+  {
+   "scene": "c19",
+   "title": "Kapitel 4: Arbeitgeberseite"
+  },
+  {
+   "scene": "c22",
+   "title": "Kapitel 5: Zwei Mythen"
+  },
+  {
+   "scene": "c25",
+   "title": "Kapitel 6: 2027 – fest oder geplant?"
+  },
+  {
+   "scene": "c28",
+   "title": "Zusammenfassung"
+  },
+  {
+   "scene": "c30",
+   "title": "Endscreen"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "c00",
+   "text": "Von 3.000 Euro brutto kommen bei dir 2.065 Euro an. 935 Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt.",
+   "visual": {
+    "type": "title",
+    "kicker": "BRUTTO 3.000 €",
+    "title": "Netto 2.065 €. Wo sind 935 €?",
+    "sub": "Jeder Euro, nachgerechnet"
+   }
+  },
+  {
+   "id": "c01",
+   "text": "Dazu schauen wir uns Gehälter von 1.100 bis 4.000 Euro an, die Arbeitgeberseite, zwei verbreitete Mythen und das, was sich ab Januar 2027 sicher ändert. Alles sind Beispielrechnungen, keine Steuerberatung.",
+   "visual": {
+    "type": "list",
+    "title": "Heute",
+    "items": [
+     "Die Abzüge, Zeile für Zeile",
+     "Lohnsteuer verstehen",
+     "1.100 bis 4.000 € im Vergleich",
+     "Arbeitgeberseite & Mythen",
+     "2027: was fest ist"
+    ]
+   }
+  },
+  {
+   "id": "c02",
+   "text": "Unser Standardbeispiel: Steuerklasse eins, kinderlos, keine Kirchensteuer, durchschnittlicher Zusatzbeitrag der Krankenkasse, Rechtsstand 2026.",
+   "visual": {
+    "type": "steps",
+    "title": "Annahmen",
+    "lines": [
+     {
+      "t": "Jahr",
+      "v": "2026"
+     },
+     {
+      "t": "Steuerklasse",
+      "v": "I"
+     },
+     {
+      "t": "Kinder",
+      "v": "keine"
+     },
+     {
+      "t": "Kirchensteuer",
+      "v": "nein"
+     },
+     {
+      "t": "KV-Zusatzbeitrag",
+      "v": "2,9 % (Ø)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c03",
+   "text": "Erst das Gesamtbild. Vom Brutto gehen vier Sozialversicherungen ab und die Lohnsteuer. Solidaritätszuschlag fällt bei diesem Gehalt nicht an.",
+   "visual": {
+    "type": "waterfall",
+    "title": "GEHALT 3.000 € · KLASSE I",
+    "width": 1100,
+    "decimals": 2,
+    "basis": "Modell 2026 · Steuerklasse I · kinderlos · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 %",
+    "items": [
+     {
+      "label": "Brutto",
+      "value": 3000,
+      "kind": "start"
+     },
+     {
+      "label": "Rentenversicherung",
+      "value": 279.0,
+      "kind": "minus"
+     },
+     {
+      "label": "Arbeitslosenversicherung",
+      "value": 39.0,
+      "kind": "minus"
+     },
+     {
+      "label": "Krankenversicherung",
+      "value": 262.5,
+      "kind": "minus"
+     },
+     {
+      "label": "Pflegeversicherung",
+      "value": 72.0,
+      "kind": "minus"
+     },
+     {
+      "label": "Lohnsteuer",
+      "value": 282.5,
+      "kind": "minus"
+     },
+     {
+      "label": "NETTO",
+      "value": 2065.0,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "text": "Zusammen sind das 935 Euro, also 31,2 Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro.",
+   "visual": {
+    "type": "bars",
+    "title": "Wohin die 935 € gehen",
+    "suffix": " €",
+    "decimals": 2,
+    "items": [
+     {
+      "label": "Sozialversicherung",
+      "value": 652.5,
+      "highlight": true
+     },
+     {
+      "label": "Lohnsteuer",
+      "value": 282.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "text": "Fangen wir mit der Sozialversicherung an. Das Prinzip: Für jede Versicherung gibt es einen Beitragssatz, und den teilen sich meist du und dein Arbeitgeber zur Hälfte.",
+   "visual": {
+    "type": "chapter",
+    "no": 1,
+    "title": "Sozialversicherung"
+   }
+  },
+  {
+   "id": "c06",
+   "text": "Rentenversicherung: 18,6 Prozent, deine Hälfte sind 9,3 Prozent, also 279 Euro. Arbeitslosenversicherung: 2,6 Prozent, deine Hälfte 1,3 Prozent, 39 Euro.",
+   "visual": {
+    "type": "steps",
+    "title": "Rente & Arbeitslosigkeit",
+    "basis": "Beitragssätze 2026 · Hälfte trägt der Arbeitgeber",
+    "lines": [
+     {
+      "t": "RV 18,6 % ÷ 2 = 9,3 % von 3.000 €",
+      "v": "279,00 €"
+     },
+     {
+      "t": "AV 2,6 % ÷ 2 = 1,3 % von 3.000 €",
+      "v": "39,00 €"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "text": "Krankenversicherung: allgemeiner Satz 14,6 Prozent plus Zusatzbeitrag der Kasse. Im Schnitt sind das 2,9 Prozent. Deine Hälfte: 8,75 Prozent, also 262,50 Euro. Bei einer teureren Kasse wird es mehr.",
+   "visual": {
+    "type": "steps",
+    "title": "Krankenversicherung",
+    "basis": "Zusatzbeitrag: rechnerischer Durchschnitt 2026, deine Kasse kann abweichen",
+    "lines": [
+     {
+      "t": "14,6 % ÷ 2",
+      "v": "7,30 %"
+     },
+     {
+      "t": "+ Zusatz 2,9 % ÷ 2",
+      "v": "1,45 %"
+     },
+     {
+      "t": "= 8,75 % von 3.000 €",
+      "v": "262,50 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c08",
+   "text": "Pflegeversicherung: 3,6 Prozent, deine Hälfte 1,8. Ab 23 und ohne Kinder kommen 0,6 Prozentpunkte dazu, die du allein trägst. Macht 2,4 Prozent, also 72 Euro.",
+   "visual": {
+    "type": "steps",
+    "title": "Pflegeversicherung",
+    "basis": "Kinderlosenzuschlag ab 23 · in Sachsen abweichende Aufteilung",
+    "lines": [
+     {
+      "t": "3,6 % ÷ 2",
+      "v": "1,8 %"
+     },
+     {
+      "t": "+ Kinderlos-Zuschlag",
+      "v": "0,6 %"
+     },
+     {
+      "t": "= 2,4 % von 3.000 €",
+      "v": "72,00 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "text": "Summe Sozialversicherung: 652,50 Euro, das sind 21,75 Prozent. Diese Quote bleibt bis zur Beitragsbemessungsgrenze fast gleich, egal ob du 2.000 oder 4.000 Euro verdienst.",
+   "visual": {
+    "type": "bignum",
+    "label": "Sozialversicherung gesamt",
+    "value": 652.5,
+    "decimals": 2,
+    "suffix": " €",
+    "tone": "minus",
+    "sub": "= 21,75 % vom Brutto (kinderlos, ab 23)"
+   }
+  },
+  {
+   "id": "c10",
+   "text": "Und das Geld ist nicht einfach weg: Daraus entstehen Rentenpunkte, dein Krankenversicherungsschutz und ein Anspruch auf Arbeitslosengeld.",
+   "visual": {
+    "type": "list",
+    "title": "Was du dafür bekommst",
+    "items": [
+     "Rentenansprüche",
+     "Kranken- & Pflegeschutz",
+     "Arbeitslosengeld-Anspruch"
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "text": "Jetzt zur Lohnsteuer. Sie ist komplizierter, weil sie nicht einfach ein Prozentsatz vom Brutto ist.",
+   "visual": {
+    "type": "chapter",
+    "no": 2,
+    "title": "Lohnsteuer"
+   }
+  },
+  {
+   "id": "c12",
+   "text": "Zuerst wird vom Jahresbrutto einiges abgezogen: 1.230 Euro Arbeitnehmer-Pauschbetrag, 36 Euro Sonderausgaben-Pauschale und die sogenannte Vorsorgepauschale. Die bildet deine Sozialbeiträge ab, hier 7.722 Euro.",
+   "visual": {
+    "type": "waterfall",
+    "title": "VOM BRUTTO ZUM STEUERPFLICHTIGEN",
+    "width": 1100,
+    "basis": "Modell Lohnsteuerabzug 2026 (vereinfacht) · Vorsorgepauschale inkl. AV ab 2026 [PRÜFEN Details]",
+    "items": [
+     {
+      "label": "Jahresbrutto",
+      "value": 36000,
+      "kind": "start"
+     },
+     {
+      "label": "Arbeitnehmer-Pauschbetrag",
+      "value": 1230,
+      "kind": "minus"
+     },
+     {
+      "label": "Sonderausgaben-Pauschale",
+      "value": 36,
+      "kind": "minus"
+     },
+     {
+      "label": "Vorsorgepauschale",
+      "value": 7722.0,
+      "kind": "minus"
+     },
+     {
+      "label": "zu versteuern",
+      "value": 27012.0,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "text": "Auf diese 27.012 Euro wird der Einkommensteuertarif angewendet. Die ersten 12.348 Euro, der Grundfreibetrag, sind steuerfrei. Das sind gut 1.000 Euro im Monat.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "zu versteuern (Jahr)",
+     "value": 27012.0,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "davon steuerfrei",
+     "value": 12348,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "Grundfreibetrag 2026",
+    "deltaTone": "plus"
+   }
+  },
+  {
+   "id": "c14",
+   "text": "Danach steigt der Steuersatz stufenlos, von 14 Prozent bis 42 Prozent. Wichtig sind zwei Kurven: der Grenzsteuersatz, also die Steuer auf den nächsten Euro, und der Durchschnittssteuersatz auf alles.",
+   "visual": {
+    "type": "line",
+    "title": "Steuersatz nach zu versteuerndem Einkommen",
+    "unit": "",
+    "yFormat": "pct",
+    "yMax": 45,
+    "xTicks": [
+     10000,
+     30000,
+     50000,
+     70000,
+     90000
+    ],
+    "xFormat": "{x}",
+    "xLabel": "zu versteuerndes Einkommen (€/Jahr)",
+    "basis": "§ 32a EStG 2026 · ohne Soli",
+    "series": [
+     {
+      "name": "Grenzsteuersatz",
+      "color": "minus",
+      "points": [
+       [
+        10000,
+        0.0
+       ],
+       [
+        12000,
+        0.0
+       ],
+       [
+        14000,
+        17.0
+       ],
+       [
+        16000,
+        21.0
+       ],
+       [
+        18000,
+        24.0
+       ],
+       [
+        20000,
+        25.0
+       ],
+       [
+        22000,
+        25.0
+       ],
+       [
+        24000,
+        26.0
+       ],
+       [
+        26000,
+        26.0
+       ],
+       [
+        28000,
+        27.0
+       ],
+       [
+        30000,
+        28.0
+       ],
+       [
+        32000,
+        29.0
+       ],
+       [
+        34000,
+        30.0
+       ],
+       [
+        36000,
+        30.0
+       ],
+       [
+        38000,
+        31.0
+       ],
+       [
+        40000,
+        32.0
+       ],
+       [
+        42000,
+        33.0
+       ],
+       [
+        44000,
+        33.0
+       ],
+       [
+        46000,
+        34.0
+       ],
+       [
+        48000,
+        35.0
+       ],
+       [
+        50000,
+        35.0
+       ],
+       [
+        52000,
+        36.0
+       ],
+       [
+        54000,
+        37.0
+       ],
+       [
+        56000,
+        37.0
+       ],
+       [
+        58000,
+        38.0
+       ],
+       [
+        60000,
+        38.0
+       ],
+       [
+        62000,
+        40.0
+       ],
+       [
+        64000,
+        40.0
+       ],
+       [
+        66000,
+        41.0
+       ],
+       [
+        68000,
+        41.0
+       ],
+       [
+        70000,
+        42.0
+       ],
+       [
+        72000,
+        42.0
+       ],
+       [
+        74000,
+        42.0
+       ],
+       [
+        76000,
+        42.0
+       ],
+       [
+        78000,
+        42.0
+       ],
+       [
+        80000,
+        42.0
+       ],
+       [
+        82000,
+        42.0
+       ],
+       [
+        84000,
+        42.0
+       ],
+       [
+        86000,
+        42.0
+       ],
+       [
+        88000,
+        42.0
+       ],
+       [
+        90000,
+        42.0
+       ]
+      ]
+     },
+     {
+      "name": "Durchschnitt",
+      "color": "plus",
+      "points": [
+       [
+        10000,
+        0.0
+       ],
+       [
+        12000,
+        0.0
+       ],
+       [
+        14000,
+        1.83
+       ],
+       [
+        16000,
+        3.96
+       ],
+       [
+        18000,
+        6.02
+       ],
+       [
+        20000,
+        7.85
+       ],
+       [
+        22000,
+        9.42
+       ],
+       [
+        24000,
+        10.78
+       ],
+       [
+        26000,
+        11.99
+       ],
+       [
+        28000,
+        13.07
+       ],
+       [
+        30000,
+        14.06
+       ],
+       [
+        32000,
+        14.96
+       ],
+       [
+        34000,
+        15.8
+       ],
+       [
+        36000,
+        16.59
+       ],
+       [
+        38000,
+        17.32
+       ],
+       [
+        40000,
+        18.02
+       ],
+       [
+        42000,
+        18.69
+       ],
+       [
+        44000,
+        19.32
+       ],
+       [
+        46000,
+        19.94
+       ],
+       [
+        48000,
+        20.52
+       ],
+       [
+        50000,
+        21.1
+       ],
+       [
+        52000,
+        21.65
+       ],
+       [
+        54000,
+        22.19
+       ],
+       [
+        56000,
+        22.71
+       ],
+       [
+        58000,
+        23.22
+       ],
+       [
+        60000,
+        23.72
+       ],
+       [
+        62000,
+        24.21
+       ],
+       [
+        64000,
+        24.69
+       ],
+       [
+        66000,
+        25.17
+       ],
+       [
+        68000,
+        25.63
+       ],
+       [
+        70000,
+        26.09
+       ],
+       [
+        72000,
+        26.53
+       ],
+       [
+        74000,
+        26.95
+       ],
+       [
+        76000,
+        27.35
+       ],
+       [
+        78000,
+        27.72
+       ],
+       [
+        80000,
+        28.08
+       ],
+       [
+        82000,
+        28.42
+       ],
+       [
+        84000,
+        28.74
+       ],
+       [
+        86000,
+        29.05
+       ],
+       [
+        88000,
+        29.35
+       ],
+       [
+        90000,
+        29.63
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c15",
+   "text": "In unserem Beispiel liegt der Grenzsteuersatz bei 27 Prozent. Der Durchschnitt aber nur bei 12,6 Prozent: 3.390 Euro Steuer im Jahr, also 282,50 Euro im Monat.",
+   "visual": {
+    "type": "steps",
+    "title": "Lohnsteuer bei 3.000 €",
+    "basis": "Modell, weicht vom amtlichen Programmablaufplan um wenige Euro ab",
+    "lines": [
+     {
+      "t": "zu versteuern",
+      "v": "27.012 €"
+     },
+     {
+      "t": "Steuer laut Tarif (Jahr)",
+      "v": "3.390 €"
+     },
+     {
+      "t": "÷ 12 Monate",
+      "v": "282,50 €",
+      "total": true,
+      "tone": "minus"
+     },
+     {
+      "t": "Durchschnitt auf zvE",
+      "v": "12,6 %"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "text": "Genau diese Lücke zwischen Grenz- und Durchschnittssteuersatz erklärt gleich zwei Mythen. Aber vorher: Wie sieht das bei anderen Gehältern aus?",
+   "visual": {
+    "type": "title",
+    "title": "Grenzsteuersatz ≠ Durchschnittssteuersatz",
+    "size": 84,
+    "note": "merken – kommt gleich wieder"
+   }
+  },
+  {
+   "id": "c17",
+   "text": "Vier Beispiele. Ein Azubi mit 1.100 Euro zahlt keine Lohnsteuer, weil er unter dem Grundfreibetrag bleibt. Ihm bleiben 867,35 Euro. Bei 2.000 Euro bleiben 1.483, bei 3.000 bleiben 2.065, bei 4.000 sind es 2.621 Euro.",
+   "visual": {
+    "type": "bars",
+    "title": "Netto im Vergleich (Klasse I)",
+    "suffix": " €",
+    "decimals": 2,
+    "basis": "1.100 €: Azubi unter 23 (kein Kinderlos-Zuschlag) · übrige: kinderlos ab 23",
+    "items": [
+     {
+      "label": "1.100 € brutto",
+      "value": 867.35
+     },
+     {
+      "label": "2.000 € brutto",
+      "value": 1483.0
+     },
+     {
+      "label": "3.000 € brutto",
+      "value": 2065.0,
+      "highlight": true
+     },
+     {
+      "label": "4.000 € brutto",
+      "value": 2621.33
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "text": "Die Abzugsquote steigt mit dem Gehalt: von 21 Prozent beim Azubi über 25,9 und 31,2 bis 34,5 Prozent bei 4.000 Euro. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich.",
+   "visual": {
+    "type": "bars",
+    "title": "Abzüge in % vom Brutto",
+    "suffix": " %",
+    "decimals": 1,
+    "max": 40,
+    "items": [
+     {
+      "label": "1.100 €",
+      "value": 21.1
+     },
+     {
+      "label": "2.000 €",
+      "value": 25.9
+     },
+     {
+      "label": "3.000 €",
+      "value": 31.2,
+      "highlight": true
+     },
+     {
+      "label": "4.000 €",
+      "value": 34.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "text": "Jetzt die andere Seite. Dein Arbeitgeber zahlt auf dein Brutto noch einmal seinen Anteil obendrauf.",
+   "visual": {
+    "type": "chapter",
+    "no": 4,
+    "title": "Die Arbeitgeberseite"
+   }
+  },
+  {
+   "id": "c20",
+   "text": "Rente 279, Krankenversicherung 262,50, Pflege 54, Arbeitslosenversicherung 39 Euro. Zusammen 634,50 Euro. Ohne Umlagen und Unfallversicherung, die echten Kosten liegen also eher höher.",
+   "visual": {
+    "type": "waterfall",
+    "title": "ARBEITGEBER-KOSTEN",
+    "width": 1100,
+    "decimals": 2,
+    "basis": "2026 · ohne Umlagen U1–U3, Insolvenzgeld, Unfallversicherung",
+    "items": [
+     {
+      "label": "Dein Brutto",
+      "value": 3000,
+      "kind": "start"
+     },
+     {
+      "label": "+ Rente (AG)",
+      "value": 279.0,
+      "kind": "plus"
+     },
+     {
+      "label": "+ Kranken (AG)",
+      "value": 262.5,
+      "kind": "plus"
+     },
+     {
+      "label": "+ Pflege (AG)",
+      "value": 54.0,
+      "kind": "plus"
+     },
+     {
+      "label": "+ Arbeitslos (AG)",
+      "value": 39.0,
+      "kind": "plus"
+     },
+     {
+      "label": "Kosten gesamt",
+      "value": 3634.5,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "text": "Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat. Bei dir kommen 2.065 an. Von jedem Euro, den du kostest, landen rund 57 Cent auf deinem Konto.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Kosten Arbeitgeber",
+     "value": 3634.5,
+     "decimals": 2,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "bei dir netto",
+     "value": 2065.0,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "≈ 57 Cent pro Euro",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "c22",
+   "text": "Zwei Mythen, die du sicher schon gehört hast.",
+   "visual": {
+    "type": "chapter",
+    "no": 5,
+    "title": "Zwei Gehalts-Mythen"
+   }
+  },
+  {
+   "id": "c23",
+   "text": "Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir 56,83 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.",
+   "visual": {
+    "type": "myth",
+    "no": "#1",
+    "myth": "Mit einer Gehaltserhöhung hast du weniger Netto.",
+    "verdict": "FALSCH",
+    "fact": "+100 € brutto = +56,83 € netto",
+    "note": "Ausnahme: wegfallende Sozialleistungen"
+   }
+  },
+  {
+   "id": "c24",
+   "text": "Mythos zwei: Weihnachtsgeld wird fast komplett weggesteuert. Auch falsch. Von 1.500 Euro bleiben 851,75 Euro. Es fühlt sich nur nach mehr an, weil auf die Einmalzahlung dein Grenzsteuersatz wirkt, nicht dein Durchschnitt.",
+   "visual": {
+    "type": "myth",
+    "no": "#2",
+    "myth": "Weihnachtsgeld wird fast komplett weggesteuert.",
+    "verdict": "FALSCH",
+    "fact": "Von 1.500 € bleiben 851,75 € (57 %)"
+   }
+  },
+  {
+   "id": "c25",
+   "text": "Zum Schluss: Was ändert sich ab Januar 2027? Hier trennen wir sauber zwischen beschlossen und geplant. Stand dieses Videos ist der 9. Dezember 2026.",
+   "visual": {
+    "type": "chapter",
+    "no": 6,
+    "title": "2027: fest oder geplant?"
+   }
+  },
+  {
+   "id": "c26",
+   "text": "Fest sind: Der Mindestlohn steigt auf 14,60 Euro, die Minijob-Grenze auf 633 Euro. Die Beitragsbemessungsgrenzen steigen, in der Rentenversicherung auf 8.850 Euro im Monat. Das betrifft nur Gutverdiener.",
+   "visual": {
+    "type": "list",
+    "title": "Beschlossen",
+    "items": [
+     "Mindestlohn 14,60 € (statt 13,90 €)",
+     "Minijob-Grenze 633 € (statt 603 €)",
+     "BBG Rente 8.850 €/Monat (statt 8.450 €)",
+     "BBG Kranken 6.375 €/Monat (laut Bericht)"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "text": "Geplant, aber noch nicht beschlossen: eine Einkommensteuerreform mit höherem Grundfreibetrag von 12.564 Euro und ein höherer Pflegezuschlag für Kinderlose. Kommt die Reform nicht, gilt der Tarif von 2026 weiter, und unsere Rechnung bleibt die Basis.",
+   "visual": {
+    "type": "list",
+    "title": "Nur geplant (Stand 09.12.2026)",
+    "items": [
+     "Grundfreibetrag 12.564 € (Entwurf)",
+     "AN-Pauschbetrag 1.430 € (Entwurf)",
+     "Pflege-Kinderlosenzuschlag 0,9 % (Entwurf)"
+    ],
+    "note": "vor Upload Stand prüfen"
+   }
+  },
+  {
+   "id": "c28",
+   "text": "Zusammengefasst: Von 3.000 Euro brutto bleiben 2.065. Rund 70 Prozent der Abzüge sind Sozialversicherung, nur 30 Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros.",
+   "visual": {
+    "type": "list",
+    "title": "Merken",
+    "items": [
+     "3.000 € brutto → 2.065 € netto",
+     "≈ 70 % der Abzüge: Sozialversicherung",
+     "Höherer Satz nur auf zusätzliche Euros",
+     "Arbeitgeber zahlt ≈ 21 % obendrauf"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "text": "Deine eigene Zahl kannst du mit dem offiziellen Abgabenrechner des Finanzministeriums prüfen. Alle Quellen und unseren Rechenweg findest du in der Beschreibung.",
+   "visual": {
+    "type": "sources",
+    "lines": [
+     "§ 32a EStG (Tarif 2026)",
+     "Beitragssätze SV 2026 (DRV, GKV-Spitzenverband)",
+     "SV-Rechengrößen 2027 (laut DRV-Bericht)",
+     "Eigene Modellrechnung, Rechenweg in der Beschreibung",
+     "Keine Steuerberatung · Beispielrechnung"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "text": "Welche Zeile auf deinem Gehaltszettel hat dich am meisten überrascht? Schreib es in die Kommentare. Im nächsten Video rechnen wir nach, was aus 100 Euro im Monat wirklich wird.",
+   "visual": {
+    "type": "cta",
+    "question": "Welche Zeile hat dich überrascht?",
+    "sub": "Nächstes Video: 100 € im Monat",
+    "size": 70
+   }
+  },
+  {
+   "id": "c31",
+   "text": "Nachgerechnet.",
+   "visual": {
+    "type": "title",
+    "title": "",
+    "sub": ""
+   },
+   "minSec": 20
+  }
+ ]
+}

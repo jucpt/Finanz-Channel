@@ -1,0 +1,1708 @@
+{
+ "id": "LV2",
+ "format": "long",
+ "series": "wachstum",
+ "tag": "100 € im Monat, ehrlich",
+ "titles": [
+  [
+   "100 € im Monat sparen: Was nach Inflation und Steuern wirklich bleibt",
+   9
+  ],
+  [
+   "„100 € im Monat machen dich reich“ – nachgerechnet",
+   9
+  ],
+  [
+   "Zinseszins ehrlich gerechnet: 48.000 € eingezahlt, und dann?",
+   8
+  ],
+  [
+   "100 € sparen für 40 Jahre: 3 Szenarien, Inflation, Steuern",
+   8
+  ],
+  [
+   "Was aus 100 € im Monat wird (mit Rechenweg)",
+   7
+  ],
+  [
+   "Die Zinseszins-Rechnung, die dir keiner zeigt",
+   6
+  ],
+  [
+   "Sparen mit wenig Geld: Modellrechnung ohne Schönfärben",
+   7
+  ],
+  [
+   "148.252 € oder 58.879 €? Beides stimmt.",
+   8
+  ],
+  [
+   "Zinseszins, Inflation, Abgeltungsteuer – einfach erklärt",
+   7
+  ],
+  [
+   "Lohnt sich 100 € im Monat zu sparen? Nachgerechnet",
+   8
+  ]
+ ],
+ "thumbs": [
+  "Zwei Kurven auf Karopapier, Endwerte „148.252 €“ vs. „58.879 €“, Text „BEIDES STIMMT?“",
+  "Stempel „JEIN“ über „100 € = REICH?“",
+  "Kassenbon: 148.252 − Steuer − Inflation = 58.879",
+  "Gelber Textmarker „100 €/MONAT“ + rote Rotstift-Notiz „nach Inflation?“",
+  "Uhr aus Münzen, Text „40 JAHRE“"
+ ],
+ "sources": [
+  "Eigene Modellrechnung (Rechenweg in der Beschreibung)",
+  "§ 32d, § 20 EStG (Abgeltungsteuer 25 % + Soli, Sparerpauschbetrag 1.000 €)",
+  "§ 20 InvStG (Teilfreistellung 30 % Aktienfonds)",
+  "EZB-Inflationsziel 2 %",
+  "Destatis: Inflation 2020–2025"
+ ],
+ "chapters": [
+  {
+   "scene": "c00",
+   "title": "Intro"
+  },
+  {
+   "scene": "c02",
+   "title": "Kapitel 1: Zinseszins"
+  },
+  {
+   "scene": "c07",
+   "title": "Kapitel 2: Drei Szenarien"
+  },
+  {
+   "scene": "c11",
+   "title": "Kapitel 3: Inflation"
+  },
+  {
+   "scene": "c14",
+   "title": "Kapitel 4: Steuern"
+  },
+  {
+   "scene": "c18",
+   "title": "Kapitel 5: Ergebnis"
+  },
+  {
+   "scene": "c21",
+   "title": "Grenzen des Modells"
+  },
+  {
+   "scene": "c23",
+   "title": "Endscreen"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "c00",
+   "text": "„100 Euro im Monat machen dich reich.“ Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Und am Ende stehen zwei Zahlen, die beide stimmen: 148.252 Euro und 58.879 Euro.",
+   "visual": {
+    "type": "title",
+    "kicker": "MODELLRECHNUNG",
+    "title": "„100 € im Monat machen dich reich.“",
+    "sub": "148.252 € oder 58.879 €?"
+   }
+  },
+  {
+   "id": "c01",
+   "text": "Vorab: Das ist eine Modellrechnung. Keine Anlageberatung, kein Produkt, keine Garantie. Wir zeigen nur die Mathematik dahinter, mit offenen Annahmen.",
+   "visual": {
+    "type": "list",
+    "title": "Spielregeln",
+    "items": [
+     "Modellrechnung, keine Garantie",
+     "Keine Produkte, keine Empfehlung",
+     "Alle Annahmen offen",
+     "Rechenweg in der Beschreibung"
+    ]
+   }
+  },
+  {
+   "id": "c02",
+   "text": "Kapitel eins: Wie Zinseszins rechnet.",
+   "visual": {
+    "type": "chapter",
+    "no": 1,
+    "title": "Wie Zinseszins rechnet"
+   }
+  },
+  {
+   "id": "c03",
+   "text": "Du legst jeden Monat 100 Euro zur Seite. Im Modell wächst das Geld mit 5 Prozent im Jahr, umgerechnet auf Monate. Nach einem Jahr hast du 1.200 Euro eingezahlt und 1.227 Euro Modellwert.",
+   "visual": {
+    "type": "steps",
+    "title": "Jahr 1",
+    "basis": "Monatszins = 1,05^(1/12) − 1 ≈ 0,407 % · Einzahlung am Monatsende",
+    "lines": [
+     {
+      "t": "12 × 100 €",
+      "v": "1.200 €"
+     },
+     {
+      "t": "Zinsen im 1. Jahr",
+      "v": "27,26 €",
+      "tone": "plus"
+     },
+     {
+      "t": "Modellwert",
+      "v": "1.227,26 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "text": "27 Euro, das klingt nach nichts. Aber Zinsen bekommst du im nächsten Jahr auch auf die Zinsen. Nach 10 Jahren sind es 15.436 Euro, nach 30 Jahren 81.538, nach 40 Jahren 148.252 Euro. Eingezahlt hast du 48.000.",
+   "visual": {
+    "type": "line",
+    "title": "100 € im Monat, 5 % Modell",
+    "xTicks": [
+     0,
+     10,
+     20,
+     30,
+     40
+    ],
+    "xLabel": "Jahre",
+    "basis": "Modell: 5 % p. a. konstant · ohne Kosten & Steuern · keine Garantie",
+    "series": [
+     {
+      "name": "Eingezahlt",
+      "color": "muted",
+      "dash": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1200
+       ],
+       [
+        2,
+        2400
+       ],
+       [
+        3,
+        3600
+       ],
+       [
+        4,
+        4800
+       ],
+       [
+        5,
+        6000
+       ],
+       [
+        6,
+        7200
+       ],
+       [
+        7,
+        8400
+       ],
+       [
+        8,
+        9600
+       ],
+       [
+        9,
+        10800
+       ],
+       [
+        10,
+        12000
+       ],
+       [
+        11,
+        13200
+       ],
+       [
+        12,
+        14400
+       ],
+       [
+        13,
+        15600
+       ],
+       [
+        14,
+        16800
+       ],
+       [
+        15,
+        18000
+       ],
+       [
+        16,
+        19200
+       ],
+       [
+        17,
+        20400
+       ],
+       [
+        18,
+        21600
+       ],
+       [
+        19,
+        22800
+       ],
+       [
+        20,
+        24000
+       ],
+       [
+        21,
+        25200
+       ],
+       [
+        22,
+        26400
+       ],
+       [
+        23,
+        27600
+       ],
+       [
+        24,
+        28800
+       ],
+       [
+        25,
+        30000
+       ],
+       [
+        26,
+        31200
+       ],
+       [
+        27,
+        32400
+       ],
+       [
+        28,
+        33600
+       ],
+       [
+        29,
+        34800
+       ],
+       [
+        30,
+        36000
+       ],
+       [
+        31,
+        37200
+       ],
+       [
+        32,
+        38400
+       ],
+       [
+        33,
+        39600
+       ],
+       [
+        34,
+        40800
+       ],
+       [
+        35,
+        42000
+       ],
+       [
+        36,
+        43200
+       ],
+       [
+        37,
+        44400
+       ],
+       [
+        38,
+        45600
+       ],
+       [
+        39,
+        46800
+       ],
+       [
+        40,
+        48000
+       ]
+      ]
+     },
+     {
+      "name": "Modellwert",
+      "color": "plus",
+      "fill": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1227
+       ],
+       [
+        2,
+        2516
+       ],
+       [
+        3,
+        3869
+       ],
+       [
+        4,
+        5290
+       ],
+       [
+        5,
+        6781
+       ],
+       [
+        6,
+        8348
+       ],
+       [
+        7,
+        9992
+       ],
+       [
+        8,
+        11719
+       ],
+       [
+        9,
+        13532
+       ],
+       [
+        10,
+        15436
+       ],
+       [
+        11,
+        17435
+       ],
+       [
+        12,
+        19534
+       ],
+       [
+        13,
+        21738
+       ],
+       [
+        14,
+        24053
+       ],
+       [
+        15,
+        26482
+       ],
+       [
+        16,
+        29034
+       ],
+       [
+        17,
+        31713
+       ],
+       [
+        18,
+        34526
+       ],
+       [
+        19,
+        37479
+       ],
+       [
+        20,
+        40580
+       ],
+       [
+        21,
+        43837
+       ],
+       [
+        22,
+        47256
+       ],
+       [
+        23,
+        50846
+       ],
+       [
+        24,
+        54615
+       ],
+       [
+        25,
+        58573
+       ],
+       [
+        26,
+        62729
+       ],
+       [
+        27,
+        67093
+       ],
+       [
+        28,
+        71675
+       ],
+       [
+        29,
+        76486
+       ],
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        40,
+        148252
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "text": "Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. Zwischen Jahr 30 und 40 kommen fast 67.000 Euro dazu, davon nur 12.000 Euro eigene Einzahlung.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Jahr 30",
+     "value": 81537.59,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "Jahr 40",
+     "value": 148252.46,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "+66.714,87 € in 10 Jahren",
+    "deltaTone": "plus"
+   }
+  },
+  {
+   "id": "c06",
+   "text": "Faustregel dazu: die 72er-Regel. 72 geteilt durch den Zinssatz ergibt die Jahre, bis sich Geld verdoppelt. Bei 5 Prozent rund 14 Jahre.",
+   "visual": {
+    "type": "steps",
+    "title": "72er-Regel",
+    "lines": [
+     {
+      "t": "72 ÷ 5",
+      "v": "14,4 Jahre"
+     },
+     {
+      "t": "exakt",
+      "v": "14,2 Jahre",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "text": "Kapitel zwei: Die Annahme entscheidet alles.",
+   "visual": {
+    "type": "chapter",
+    "no": 2,
+    "title": "Die Annahme entscheidet"
+   }
+  },
+  {
+   "id": "c08",
+   "text": "Niemand weiß, welcher Zins oder welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien: Bei 3 Prozent werden aus 48.000 Euro 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent 247.154 Euro.",
+   "visual": {
+    "type": "line",
+    "title": "Drei Annahmen, 100 € im Monat",
+    "xTicks": [
+     0,
+     10,
+     20,
+     30,
+     40
+    ],
+    "xLabel": "Jahre",
+    "basis": "Modell: jeweils konstant · in der Realität schwanken Renditen · keine Garantie",
+    "series": [
+     {
+      "name": "3 %",
+      "color": "muted",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1216
+       ],
+       [
+        2,
+        2469
+       ],
+       [
+        3,
+        3760
+       ],
+       [
+        4,
+        5089
+       ],
+       [
+        5,
+        6458
+       ],
+       [
+        6,
+        7868
+       ],
+       [
+        7,
+        9321
+       ],
+       [
+        8,
+        10817
+       ],
+       [
+        9,
+        12358
+       ],
+       [
+        10,
+        13945
+       ],
+       [
+        11,
+        15580
+       ],
+       [
+        12,
+        17263
+       ],
+       [
+        13,
+        18998
+       ],
+       [
+        14,
+        20784
+       ],
+       [
+        15,
+        22624
+       ],
+       [
+        16,
+        24519
+       ],
+       [
+        17,
+        26471
+       ],
+       [
+        18,
+        28482
+       ],
+       [
+        19,
+        30552
+       ],
+       [
+        20,
+        32685
+       ],
+       [
+        21,
+        34882
+       ],
+       [
+        22,
+        37145
+       ],
+       [
+        23,
+        39476
+       ],
+       [
+        24,
+        41877
+       ],
+       [
+        25,
+        44349
+       ],
+       [
+        26,
+        46896
+       ],
+       [
+        27,
+        49520
+       ],
+       [
+        28,
+        52222
+       ],
+       [
+        29,
+        55005
+       ],
+       [
+        30,
+        57871
+       ],
+       [
+        31,
+        60824
+       ],
+       [
+        32,
+        63865
+       ],
+       [
+        33,
+        66997
+       ],
+       [
+        34,
+        70224
+       ],
+       [
+        35,
+        73547
+       ],
+       [
+        36,
+        76970
+       ],
+       [
+        37,
+        80495
+       ],
+       [
+        38,
+        84126
+       ],
+       [
+        39,
+        87867
+       ],
+       [
+        40,
+        91719
+       ]
+      ]
+     },
+     {
+      "name": "5 %",
+      "color": "plus",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1227
+       ],
+       [
+        2,
+        2516
+       ],
+       [
+        3,
+        3869
+       ],
+       [
+        4,
+        5290
+       ],
+       [
+        5,
+        6781
+       ],
+       [
+        6,
+        8348
+       ],
+       [
+        7,
+        9992
+       ],
+       [
+        8,
+        11719
+       ],
+       [
+        9,
+        13532
+       ],
+       [
+        10,
+        15436
+       ],
+       [
+        11,
+        17435
+       ],
+       [
+        12,
+        19534
+       ],
+       [
+        13,
+        21738
+       ],
+       [
+        14,
+        24053
+       ],
+       [
+        15,
+        26482
+       ],
+       [
+        16,
+        29034
+       ],
+       [
+        17,
+        31713
+       ],
+       [
+        18,
+        34526
+       ],
+       [
+        19,
+        37479
+       ],
+       [
+        20,
+        40580
+       ],
+       [
+        21,
+        43837
+       ],
+       [
+        22,
+        47256
+       ],
+       [
+        23,
+        50846
+       ],
+       [
+        24,
+        54615
+       ],
+       [
+        25,
+        58573
+       ],
+       [
+        26,
+        62729
+       ],
+       [
+        27,
+        67093
+       ],
+       [
+        28,
+        71675
+       ],
+       [
+        29,
+        76486
+       ],
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        40,
+        148252
+       ]
+      ]
+     },
+     {
+      "name": "7 %",
+      "color": "#B35C00",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1238
+       ],
+       [
+        2,
+        2563
+       ],
+       [
+        3,
+        3980
+       ],
+       [
+        4,
+        5497
+       ],
+       [
+        5,
+        7120
+       ],
+       [
+        6,
+        8856
+       ],
+       [
+        7,
+        10714
+       ],
+       [
+        8,
+        12702
+       ],
+       [
+        9,
+        14829
+       ],
+       [
+        10,
+        17105
+       ],
+       [
+        11,
+        19541
+       ],
+       [
+        12,
+        22146
+       ],
+       [
+        13,
+        24935
+       ],
+       [
+        14,
+        27918
+       ],
+       [
+        15,
+        31110
+       ],
+       [
+        16,
+        34526
+       ],
+       [
+        17,
+        38181
+       ],
+       [
+        18,
+        42092
+       ],
+       [
+        19,
+        46276
+       ],
+       [
+        20,
+        50754
+       ],
+       [
+        21,
+        55544
+       ],
+       [
+        22,
+        60671
+       ],
+       [
+        23,
+        66156
+       ],
+       [
+        24,
+        72024
+       ],
+       [
+        25,
+        78304
+       ],
+       [
+        26,
+        85024
+       ],
+       [
+        27,
+        92213
+       ],
+       [
+        28,
+        99906
+       ],
+       [
+        29,
+        108138
+       ],
+       [
+        30,
+        116945
+       ],
+       [
+        31,
+        126369
+       ],
+       [
+        32,
+        136453
+       ],
+       [
+        33,
+        147243
+       ],
+       [
+        34,
+        158788
+       ],
+       [
+        35,
+        171141
+       ],
+       [
+        36,
+        184359
+       ],
+       [
+        37,
+        198502
+       ],
+       [
+        38,
+        213636
+       ],
+       [
+        39,
+        229828
+       ],
+       [
+        40,
+        247154
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "text": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle. Unser Modell glättet das bewusst.",
+   "visual": {
+    "type": "title",
+    "title": "Echte Renditen schwanken.",
+    "size": 88,
+    "note": "das Modell glättet – die Realität nicht"
+   }
+  },
+  {
+   "id": "c10",
+   "text": "Und Kosten fehlen noch. Schon 1 Prozentpunkt Kosten pro Jahr macht aus 5 Prozent effektiv 4. Das kostet im Modell 32.146 Euro Endwert.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "5 % p. a.",
+     "value": 148252.46,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "4 % p. a. (nach 1 % Kosten)",
+     "value": 116106.38,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "−32.146,08 €",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "c11",
+   "text": "Kapitel drei: Inflation.",
+   "visual": {
+    "type": "chapter",
+    "no": 3,
+    "title": "Inflation"
+   }
+  },
+  {
+   "id": "c12",
+   "text": "148.252 Euro in 40 Jahren sind nicht 148.252 Euro von heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro.",
+   "visual": {
+    "type": "line",
+    "title": "Nominal vs. heutige Kaufkraft (5 %-Modell)",
+    "xTicks": [
+     0,
+     10,
+     20,
+     30,
+     40
+    ],
+    "xLabel": "Jahre",
+    "basis": "Inflation 2 % p. a. angenommen (EZB-Ziel)",
+    "series": [
+     {
+      "name": "nominal",
+      "color": "plus",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1227
+       ],
+       [
+        2,
+        2516
+       ],
+       [
+        3,
+        3869
+       ],
+       [
+        4,
+        5290
+       ],
+       [
+        5,
+        6781
+       ],
+       [
+        6,
+        8348
+       ],
+       [
+        7,
+        9992
+       ],
+       [
+        8,
+        11719
+       ],
+       [
+        9,
+        13532
+       ],
+       [
+        10,
+        15436
+       ],
+       [
+        11,
+        17435
+       ],
+       [
+        12,
+        19534
+       ],
+       [
+        13,
+        21738
+       ],
+       [
+        14,
+        24053
+       ],
+       [
+        15,
+        26482
+       ],
+       [
+        16,
+        29034
+       ],
+       [
+        17,
+        31713
+       ],
+       [
+        18,
+        34526
+       ],
+       [
+        19,
+        37479
+       ],
+       [
+        20,
+        40580
+       ],
+       [
+        21,
+        43837
+       ],
+       [
+        22,
+        47256
+       ],
+       [
+        23,
+        50846
+       ],
+       [
+        24,
+        54615
+       ],
+       [
+        25,
+        58573
+       ],
+       [
+        26,
+        62729
+       ],
+       [
+        27,
+        67093
+       ],
+       [
+        28,
+        71675
+       ],
+       [
+        29,
+        76486
+       ],
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        40,
+        148252
+       ]
+      ]
+     },
+     {
+      "name": "in heutiger Kaufkraft",
+      "color": "minus",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1203
+       ],
+       [
+        2,
+        2418
+       ],
+       [
+        3,
+        3646
+       ],
+       [
+        4,
+        4887
+       ],
+       [
+        5,
+        6142
+       ],
+       [
+        6,
+        7413
+       ],
+       [
+        7,
+        8699
+       ],
+       [
+        8,
+        10002
+       ],
+       [
+        9,
+        11323
+       ],
+       [
+        10,
+        12663
+       ],
+       [
+        11,
+        14023
+       ],
+       [
+        12,
+        15403
+       ],
+       [
+        13,
+        16804
+       ],
+       [
+        14,
+        18229
+       ],
+       [
+        15,
+        19677
+       ],
+       [
+        16,
+        21150
+       ],
+       [
+        17,
+        22648
+       ],
+       [
+        18,
+        24173
+       ],
+       [
+        19,
+        25727
+       ],
+       [
+        20,
+        27309
+       ],
+       [
+        21,
+        28922
+       ],
+       [
+        22,
+        30567
+       ],
+       [
+        23,
+        32244
+       ],
+       [
+        24,
+        33956
+       ],
+       [
+        25,
+        35702
+       ],
+       [
+        26,
+        37486
+       ],
+       [
+        27,
+        39307
+       ],
+       [
+        28,
+        41168
+       ],
+       [
+        29,
+        43070
+       ],
+       [
+        30,
+        45015
+       ],
+       [
+        31,
+        47003
+       ],
+       [
+        32,
+        49036
+       ],
+       [
+        33,
+        51117
+       ],
+       [
+        34,
+        53246
+       ],
+       [
+        35,
+        55426
+       ],
+       [
+        36,
+        57658
+       ],
+       [
+        37,
+        59944
+       ],
+       [
+        38,
+        62285
+       ],
+       [
+        39,
+        64684
+       ],
+       [
+        40,
+        67142
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "text": "Zum Vergleich: Liegen die 48.000 Euro 40 Jahre unverzinst herum, sind sie in heutiger Kaufkraft nur noch 21.739 Euro wert. Zur Erinnerung: Allein von 2020 bis 2025 stiegen die Preise um 21,9 Prozent.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "48.000 € ohne Zins",
+     "value": 48000,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "heutige Kaufkraft",
+     "value": 21738.74,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "2 % Inflation, 40 Jahre",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "c14",
+   "text": "Kapitel vier: Steuern.",
+   "visual": {
+    "type": "chapter",
+    "no": 4,
+    "title": "Steuern"
+   }
+  },
+  {
+   "id": "c15",
+   "text": "Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag.",
+   "visual": {
+    "type": "steps",
+    "title": "Die Regeln (vereinfacht)",
+    "basis": "§ 32d, § 20 EStG · § 20 InvStG",
+    "lines": [
+     {
+      "t": "Abgeltungsteuer + Soli",
+      "v": "26,375 %"
+     },
+     {
+      "t": "Sparerpauschbetrag (ledig)",
+      "v": "1.000 €/Jahr"
+     },
+     {
+      "t": "Teilfreistellung Aktienfonds",
+      "v": "30 %"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "text": "Für Aktienfonds gilt zusätzlich eine Teilfreistellung: 30 Prozent der Gewinne sind steuerfrei. In unserem vereinfachten Modell wird alles nach 40 Jahren auf einmal verkauft.",
+   "visual": {
+    "type": "waterfall",
+    "title": "STEUER-MODELL BEI VERKAUF",
+    "width": 1100,
+    "decimals": 0,
+    "basis": "Vereinfachung: Verkauf am Ende in einem Jahr, Vorabpauschale ignoriert, keine Kirchensteuer",
+    "items": [
+     {
+      "label": "Gewinn",
+      "value": 100252.46,
+      "kind": "start"
+     },
+     {
+      "label": "Teilfreistellung 30 %",
+      "value": 30075.738,
+      "kind": "minus"
+     },
+     {
+      "label": "Sparerpauschbetrag",
+      "value": 1000,
+      "kind": "minus"
+     },
+     {
+      "label": "steuerpflichtig",
+      "value": 69176.72,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "text": "Auf die steuerpflichtigen 69.177 Euro fallen rund 18.245 Euro Steuer an. Nach Steuer bleiben 130.007 Euro.",
+   "visual": {
+    "type": "steps",
+    "title": "Nach Steuer",
+    "lines": [
+     {
+      "t": "steuerpflichtig",
+      "v": "69.176,72 €"
+     },
+     {
+      "t": "× 26,375 %",
+      "v": "−18.245,36 €",
+      "tone": "minus"
+     },
+     {
+      "t": "Modellwert nach Steuer",
+      "v": "130.007,10 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "text": "Kapitel fünf: Alles zusammen.",
+   "visual": {
+    "type": "chapter",
+    "no": 5,
+    "title": "Alles zusammen"
+   }
+  },
+  {
+   "id": "c19",
+   "text": "Eingezahlt 48.000 Euro. Modellwert 148.252. Nach Steuer 130.007. Und in heutiger Kaufkraft bei 2 Prozent Inflation: 58.879 Euro. Das ist die ehrlichste der vier Zahlen.",
+   "visual": {
+    "type": "waterfall",
+    "title": "100 € × 40 JAHRE · 5 %-MODELL",
+    "width": 1100,
+    "decimals": 0,
+    "basis": "5 % p. a., 2 % Inflation, Steuer-Vereinfachung wie oben · keine Garantie",
+    "items": [
+     {
+      "label": "Modellwert",
+      "value": 148252.46,
+      "kind": "start"
+     },
+     {
+      "label": "Steuer (Modell)",
+      "value": 18245.36,
+      "kind": "minus"
+     },
+     {
+      "label": "nach Steuer",
+      "value": 130007.1,
+      "kind": "total"
+     },
+     {
+      "label": "Inflation 40 Jahre",
+      "value": 71128.13,
+      "kind": "minus"
+     },
+     {
+      "label": "heutige Kaufkraft",
+      "value": 58878.97,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "text": "Also: Machen 100 Euro im Monat reich? Jein. Aus 48.000 eingezahlten Euro werden im Modell real etwa 59.000. Das ist ein Plus, aber kein Reichtum. Der Hebel sind Zeit und Höhe der Rate.",
+   "visual": {
+    "type": "myth",
+    "no": "#LV2",
+    "myth": "100 € im Monat machen dich reich.",
+    "verdict": "JEIN",
+    "fact": "48.000 € rein → ≈ 58.879 € heutige Kaufkraft (Modell)",
+    "factSize": 48
+   }
+  },
+  {
+   "id": "c21",
+   "text": "Und noch einmal, was nicht im Modell steckt: schwankende Renditen, Kosten, geänderte Steuerregeln und deine persönliche Situation. Darum ist das keine Empfehlung, sondern eine Rechnung zum Nachvollziehen.",
+   "visual": {
+    "type": "list",
+    "title": "Nicht im Modell",
+    "items": [
+     "Schwankungen & Verlustjahre",
+     "Produktkosten",
+     "Künftige Steuerregeln",
+     "Deine persönliche Lage"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "text": "Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach.",
+   "visual": {
+    "type": "sources",
+    "lines": [
+     "Eigene Modellrechnung: konformer Monatszins, Einzahlung Monatsende",
+     "§ 32d, § 20 EStG; § 20 InvStG",
+     "EZB-Inflationsziel 2 %",
+     "Destatis VPI 2020 = 100 (2025: 121,9)",
+     "Keine Anlageberatung · keine Garantie"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "text": "Welche der vier Zahlen hättest du erwartet? Schreib es in die Kommentare. Und wie viel von deinem Gehalt überhaupt ankommt, haben wir im letzten Video nachgerechnet.",
+   "visual": {
+    "type": "cta",
+    "question": "Welche der vier Zahlen hättest du erwartet?",
+    "sub": "Brutto-Netto: letztes Video",
+    "size": 70
+   }
+  },
+  {
+   "id": "c24",
+   "text": "Nachgerechnet.",
+   "visual": {
+    "type": "title",
+    "title": "",
+    "sub": ""
+   },
+   "minSec": 20
+  }
+ ]
+}

@@ -120,3 +120,25 @@ for k, v in Z.items():
     else:
         print(k, v)
 print('LV2', {k: (v if not isinstance(v, dict) else {a: b for a, b in v.items() if a != 'kurve'}) for k, v in Z['LV2'].items()})
+
+# ---- Zusatz LV1: Steuerkurve (Durchschnitts- und Grenzsteuersatz auf zvE) ----
+kurve_avg, kurve_grenz = [], []
+for x in range(10000, 90001, 2000):
+    st = est_2026(x)
+    kurve_avg.append([x, r2(st / x * 100)])
+    kurve_grenz.append([x, r2((est_2026(x + 100) - st) / 100 * 100)])
+Z['LV1']['kurve_avg'] = kurve_avg
+Z['LV1']['kurve_grenz'] = kurve_grenz
+Z['LV1']['grenz_bei_27012'] = r2((est_2026(27112) - est_2026(27012)) / 100 * 100)
+Z['LV1']['monatlich_grundfreibetrag'] = r2(12348 / 12)
+# ---- Zusatz LV2: Kosten-Szenario 4 % (5 % minus 1 % Kosten, vereinfachend) ----
+s4 = sparplan(100, 0.04, 40)
+Z['LV2']['4pct'] = dict(wert=r2(s4[-1][2]))
+Z['LV2']['kosten_effekt'] = r2(Z['LV2']['5pct']['wert'] - s4[-1][2])
+Z['LV2']['ein_jahr_5pct'] = r2(sparplan(100, 0.05, 1)[-1][2])
+Z['LV2']['wert_10j_5pct'] = r2(sparplan(100, 0.05, 10)[-1][2])
+Z['LV2']['wert_30j_5pct'] = r2(sparplan(100, 0.05, 30)[-1][2])
+Z['LV2']['eing_kurve'] = [[j, 1200 * j] for j in range(41)]
+Z['LV2']['real_kurve_5pct'] = [[j, round(w / 1.02 ** j)] for j, e, w in sparplan(100, 0.05, 40)]
+json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
+print('LV-Zusatz', Z['LV1']['grenz_bei_27012'], Z['LV1']['monatlich_grundfreibetrag'], Z['LV2']['4pct'], Z['LV2']['kosten_effekt'], Z['LV2']['ein_jahr_5pct'], Z['LV2']['wert_10j_5pct'], Z['LV2']['wert_30j_5pct'])
