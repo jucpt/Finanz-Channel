@@ -1,73 +1,89 @@
 {
  "id": "S12",
- "format": "short",
  "series": "wasserfall",
- "tag": "Was ändert sich 2027",
+ "tag": "Minijob 2027",
+ "bauform": "A",
+ "hook": "Ab Januar: 30 € mehr im Minijob.",
  "hooks": [
   [
    "Ab Januar: 30 € mehr im Minijob.",
-   9
+   8
   ],
   [
    "Minijob-Grenze steigt auf 633 €.",
-   8
+   7
   ],
   [
    "Mindestlohn 14,60 €: 121 € mehr im Monat.",
-   8
+   7
   ],
   [
-   "Das ändert sich ab Januar wirklich.",
-   6
+   "633 € Minijob – und 23 € für die Rente?",
+   7
   ],
   [
-   "Neues Jahr, neuer Gehaltszettel.",
+   "Neues Jahr, neuer Minijob-Zettel.",
    5
   ],
   [
-   "2027: fest oder nur geplant?",
-   7
+   "Warum genau 633 €?",
+   6
   ],
   [
    "Was du ab Januar mehr bekommst.",
+   5
+  ],
+  [
+   "Minijob 2027, nachgerechnet.",
+   4
+  ],
+  [
+   "Im Minijob Rentenbeitrag zahlen?",
    6
   ],
   [
-   "3 Änderungen, die sicher kommen.",
-   6
-  ],
-  [
-   "Steuerreform 2027? Noch nicht fix.",
-   6
-  ],
-  [
-   "Warum genau 633 €?",
-   7
+   "Dein Minijob ab Januar.",
+   4
   ]
  ],
- "question": "Welche Änderung betrifft dich?",
+ "question": "Minijob, Midijob oder Vollzeit?",
  "sources": [
   "5. Mindestlohnanpassungsverordnung (14,60 € ab 01.01.2027)",
   "§ 8 Abs. 1a SGB IV (Minijob-Grenze = Mindestlohn × 130 ÷ 3)",
-  "SV-Rechengrößenverordnung 2027 (laut DRV-Bericht)",
-  "Einkommensteuerreformgesetz 2027: Entwurf BT-Drs. 21/8235 [PRÜFEN Stand vor Upload]"
+  "§ 6 Abs. 1b SGB VI (RV-Pflicht im Minijob, Befreiung auf Antrag); RV-Eigenanteil 3,6 % (18,6 % − 15 % AG-Pauschale)"
  ],
  "rechenweg": [
   "Minijob: 14,60 × 130 ÷ 3 = 632,67 → aufgerundet 633 € (2026: 603 €)",
-  "Mindestlohn Vollzeit: (14,60 − 13,90) × 40 h × 52 ÷ 12 = 121,33 € brutto mehr/Monat",
-  "BBG RV 8.450 → 8.850 €/Monat, KV 5.812,50 → 6.375 €/Monat (beschlossen laut Bericht)",
-  "Grundfreibetrag 12.564 €: nur Entwurf, Stand 09.12.2026"
+  "RV-Eigenanteil: 633 € × 3,6 % = 22,79 € → netto 610,21 €",
+  "Mindestlohn Vollzeit: (14,60 − 13,90) × 40 h × 52 ÷ 12 = 121,33 € brutto mehr/Monat"
  ],
- "check_before_upload": "Stand Einkommensteuerreform 2027 (Bundestag/Bundesrat) prüfen und Szene s04 ggf. anpassen.",
+ "check_before_upload": "RV-Beitragssatz 2027 (18,6 %?) bestätigen; bis 31.12.2026 posten. Status Steuerreform 2027 nur im angepinnten Kommentar pflegen.",
  "scenes": [
   {
    "id": "s01",
-   "text": "Ab Januar darfst du im Minijob 30 Euro mehr verdienen. Und das ist nicht die einzige Änderung.",
+   "text": "Ab Januar darfst du im Minijob 633 Euro verdienen, 30 mehr als bisher. Davon gehen knapp 23 Euro in die Rente. Außer, du lässt dich befreien.",
    "visual": {
-    "type": "title",
-    "kicker": "AB 01.01.2027",
-    "title": "Minijob: 633 € statt 603 €.",
-    "sub": "+30 € im Monat"
+    "type": "waterfall",
+    "title": "MINIJOB · JAN 2027",
+    "basis": "Rentenversicherungspflicht mit Befreiungsmöglichkeit · AG zahlt Pauschalen extra",
+    "decimals": 2,
+    "items": [
+     {
+      "label": "Minijob-Lohn",
+      "value": 633,
+      "kind": "start"
+     },
+     {
+      "label": "Rente (Eigenanteil 3,6 %)",
+      "value": 22.79,
+      "kind": "minus"
+     },
+     {
+      "label": "AUSZAHLUNG",
+      "value": 610.21,
+      "kind": "total"
+     }
+    ]
    }
   },
   {
@@ -111,26 +127,13 @@
   },
   {
    "id": "s04",
-   "text": "Fest beschlossen sind auch höhere Beitragsgrenzen für Gutverdiener. Die Steuerreform mit höherem Grundfreibetrag war dagegen am 9. Dezember noch nicht beschlossen.",
-   "visual": {
-    "type": "list",
-    "title": "Stand 09.12.2026",
-    "items": [
-     "Fest: Mindestlohn 14,60 €",
-     "Fest: Minijob 633 €",
-     "Fest: höhere Beitragsgrenzen",
-     "Offen: Steuerreform 2027"
-    ]
-   }
-  },
-  {
-   "id": "s05",
-   "text": "Welche Änderung betrifft dich? Und was bleibt von deinem Gehalt: im Langvideo.",
+   "text": "Minijob, Midijob oder Vollzeit? Schreib, was du hast.",
    "visual": {
     "type": "cta",
-    "question": "Welche Änderung betrifft dich?",
-    "sub": "Brutto-Netto: Langvideo"
+    "question": "Minijob, Midijob oder Vollzeit?",
+    "sub": "Schreib, was du hast"
    }
   }
- ]
+ ],
+ "format": "short"
 }

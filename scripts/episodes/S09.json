@@ -1,24 +1,21 @@
 {
  "id": "S09",
- "format": "short",
  "series": "mythos",
  "tag": "Mythos-Akte #3",
+ "bauform": "C",
+ "hook": "„25 € im Monat bringen nichts.“ Falsch.",
  "hooks": [
   [
-   "„Mit 25 € im Monat bringt Sparen nichts.“",
-   9
+   "„25 € im Monat bringen nichts.“ Falsch.",
+   8
   ],
   [
    "25 € im Monat: 37.063 € im Modell.",
-   8
+   7
   ],
   [
    "Kleine Beträge lohnen sich nicht?",
    7
-  ],
-  [
-   "Faktor 3,09 – egal wie viel.",
-   6
   ],
   [
    "Sparen erst ab 100 €? Falsch.",
@@ -33,8 +30,8 @@
    4
   ],
   [
-   "25 € vs. 100 €: gleicher Effekt.",
-   6
+   "25 € – was daraus werden kann.",
+   5
   ],
   [
    "Kleingeld-Sparen nachgerechnet.",
@@ -43,61 +40,57 @@
   [
    "Lohnen sich 25 € überhaupt?",
    6
+  ],
+  [
+   "12.000 € rein. Was kommt raus?",
+   6
   ]
  ],
  "question": "Was hält dich vom Sparen ab?",
  "sources": [
-  "Eigene Modellrechnung (s. Rechenweg)"
+  "Eigene Modellrechnung (s. Rechenweg)",
+  "Inflationsannahme 2 % = EZB-Zielwert"
  ],
  "rechenweg": [
   "25 € × 480 Monate = 12.000 € eingezahlt",
+  "Modellwert 2 % p. a., 40 Jahre: 18.286,11 €",
   "Modellwert 5 % p. a., 40 Jahre: 37.063,11 €",
-  "Faktor: 3,09 (bei 100 €/Monat ebenfalls 3,09)",
+  "5 %-Wert in heutiger Kaufkraft (2 % Inflation): 37.063,11 € ÷ 1,02^40 = 16.785,53 €",
   "Modellrechnung, keine Anlageberatung, keine Garantie"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "„Mit 25 Euro im Monat bringt Sparen nichts.“ Nachgerechnet.",
-   "visual": {
-    "type": "title",
-    "kicker": "MYTHOS-AKTE #3",
-    "title": "„Mit 25 € im Monat bringt Sparen nichts.“",
-    "size": 92
-   }
-  },
-  {
-   "id": "s02",
-   "text": "Falsch. 25 Euro im Monat, 40 Jahre, angenommen 5 Prozent: 37.063 Euro Modellwert. Eingezahlt hast du 12.000.",
+   "text": "„Mit 25 Euro im Monat bringt Sparen nichts.“ Falsch. Im Modell werden daraus über 37.000 Euro.",
    "visual": {
     "type": "myth",
     "no": "#3",
     "myth": "Mit 25 € im Monat bringt Sparen nichts.",
     "verdict": "FALSCH",
-    "fact": "25 €/Monat × 40 Jahre: 37.063,11 € Modellwert",
-    "factSize": 64,
-    "note": "Annahme 5 % p. a. – keine Garantie"
+    "stampFirst": true,
+    "fact": "25 €/Monat × 40 Jahre: 37.063,11 € (Modell, 5 %)",
+    "factSize": 58
    }
   },
   {
-   "id": "s03",
-   "text": "Der Prozent-Effekt ist für kleine Beträge genau gleich groß: Faktor 3,09, egal ob 25 oder 100 Euro.",
+   "id": "s02",
+   "text": "Eingezahlt sind 12.000 Euro in 40 Jahren. Bei angenommenen 2 Prozent im Jahr werden gut 18.000 daraus, bei 5 Prozent rund 37.000. Keine Garantie.",
    "visual": {
     "type": "steps",
-    "title": "Gleicher Faktor",
-    "basis": "Modell: 5 % p. a., 40 Jahre, ohne Kosten & Steuern",
+    "title": "25 € × 40 Jahre",
+    "basis": "Modell: Zins konstant · ohne Kosten & Steuern · keine Garantie",
     "lines": [
      {
-      "t": "25 €/Monat → 12.000 € rein",
-      "v": "37.063,11 €"
+      "t": "eingezahlt",
+      "v": "12.000 €"
      },
      {
-      "t": "100 €/Monat → 48.000 € rein",
-      "v": "148.252,46 €"
+      "t": "bei 2 % p. a.",
+      "v": "18.286,11 €"
      },
      {
-      "t": "Faktor jeweils",
-      "v": "3,09",
+      "t": "bei 5 % p. a.",
+      "v": "37.063,11 €",
       "total": true,
       "tone": "plus"
      }
@@ -105,23 +98,26 @@
    }
   },
   {
-   "id": "s04",
-   "text": "Mehr Geld ergibt natürlich mehr Ergebnis. Aber „lohnt sich nicht“ stimmt mathematisch nicht.",
+   "id": "s03",
+   "text": "Und nach 2 Prozent Inflation? Die 37.000 entsprechen heute knapp 16.800 Euro. Immer noch mehr, als du eingezahlt hast.",
    "visual": {
-    "type": "title",
-    "title": "Kleiner Betrag ≠ kein Effekt.",
-    "size": 96,
-    "note": "Prozente wirken auf jeden Euro"
+    "type": "bignum",
+    "label": "5 %-Modellwert in heutiger Kaufkraft",
+    "value": 16785.53,
+    "decimals": 0,
+    "suffix": " €",
+    "tone": "plus",
+    "sub": "bei 2 % Inflation p. a. · eingezahlt: 12.000 €"
    }
   },
   {
-   "id": "s05",
+   "id": "s04",
    "text": "Was hält dich vom Sparen ab? Ehrliche Antworten in die Kommentare.",
    "visual": {
     "type": "cta",
-    "question": "Was hält dich vom Sparen ab?",
-    "sub": "Langvideo Sonntag: 100 € im Monat"
+    "question": "Was hält dich vom Sparen ab?"
    }
   }
- ]
+ ],
+ "format": "short"
 }

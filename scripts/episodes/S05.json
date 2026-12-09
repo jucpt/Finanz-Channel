@@ -1,24 +1,25 @@
 {
  "id": "S05",
- "format": "short",
  "series": "wasserfall",
  "tag": "Azubi-Gehalt",
+ "bauform": "A",
+ "hook": "Azubi mit 1.100 € – null Lohnsteuer?",
  "hooks": [
-  [
-   "Von 1.100 € Azubi-Gehalt bleiben 867,35 €.",
-   9
-  ],
   [
    "Azubi mit 1.100 € – null Lohnsteuer?",
    8
+  ],
+  [
+   "Von 1.100 € Azubi-Gehalt bleiben 867 €.",
+   7
   ],
   [
    "Warum Azubis meist keine Lohnsteuer zahlen.",
    7
   ],
   [
-   "1.100 brutto. 232,65 € weg.",
-   7
+   "1.100 brutto. 233 € weg.",
+   6
   ],
   [
    "Dein erster Gehaltszettel, nachgerechnet.",
@@ -30,7 +31,7 @@
   ],
   [
    "Azubi? Das wird dir abgezogen.",
-   6
+   5
   ],
   [
    "Lohnsteuer 0 € – trotzdem weniger Netto?",
@@ -38,11 +39,11 @@
   ],
   [
    "So viel nimmt der Staat Azubis.",
-   4
+   3
   ],
   [
    "Erste Ausbildungsvergütung? Schau das.",
-   5
+   4
   ]
  ],
  "question": "Was verdienst du in der Ausbildung?",
@@ -59,20 +60,10 @@
  "scenes": [
   {
    "id": "s01",
-   "text": "Von 1.100 Euro Azubi-Gehalt bleiben dir 867,35 Euro. Und Lohnsteuer zahlst du null.",
-   "visual": {
-    "type": "title",
-    "kicker": "AZUBI · 1.100 € BRUTTO",
-    "title": "Netto: 867,35 €.",
-    "sub": "Lohnsteuer: 0 €"
-   }
-  },
-  {
-   "id": "s02",
-   "text": "Abgezogen werden nur Sozialversicherungen: Rente 102,30, Krankenversicherung 96,25, Pflege 19,80 und Arbeitslosenversicherung 14,30 Euro.",
+   "text": "Azubi mit 1.100 Euro brutto: null Lohnsteuer. Trotzdem kommen nur 867 Euro an.",
    "visual": {
     "type": "waterfall",
-    "title": "AUSBILDUNG · KLASSE I",
+    "title": "AUSBILDUNG · KLASSE I · 2026",
     "basis": "Modell 2026 · unter 23 · Klasse I · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 %",
     "decimals": 2,
     "items": [
@@ -115,8 +106,8 @@
    }
   },
   {
-   "id": "s03",
-   "text": "Warum keine Steuer? Aufs Jahr gerechnet bleibt dein zu versteuerndes Einkommen unter dem Grundfreibetrag von 12.348 Euro.",
+   "id": "s02",
+   "text": "Warum keine Steuer? Aufs Jahr gerechnet liegt dein zu versteuerndes Einkommen bei gut 9.000 Euro. Steuerfrei sind bis 12.348 Euro.",
    "visual": {
     "type": "compare",
     "left": {
@@ -135,8 +126,8 @@
    }
   },
   {
-   "id": "s04",
-   "text": "Unterm Strich gehen 21 Prozent ab. Und ab 23 kommt bei Kinderlosen noch ein kleiner Pflegezuschlag dazu.",
+   "id": "s03",
+   "text": "Abgezogen werden also nur Sozialversicherungen, zusammen 21 Prozent. Ab 23 und ohne Kinder kommt ein kleiner Pflegezuschlag dazu.",
    "visual": {
     "type": "bignum",
     "label": "Abzüge gesamt",
@@ -149,13 +140,14 @@
    }
   },
   {
-   "id": "s05",
-   "text": "Was verdienst du in der Ausbildung? Und wie viel davon bleibt?",
+   "id": "s04",
+   "text": "Was verdienst du in der Ausbildung? Nur die Zahl, in die Kommentare.",
    "visual": {
     "type": "cta",
     "question": "Was verdienst du in der Ausbildung?",
-    "sub": "Ganzes Gehalt: Langvideo Sonntag"
+    "sub": "Nur die Zahl"
    }
   }
- ]
+ ],
+ "format": "short"
 }

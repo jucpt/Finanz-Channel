@@ -1,79 +1,71 @@
 {
  "id": "S07",
- "format": "short",
  "series": "wachstum",
  "tag": "Zinseszins-Uhr",
+ "bauform": "D",
+ "hook": "10 Jahre bringen mehr Zinsen als 30.",
  "hooks": [
   [
-   "48.000 € eingezahlt, 148.252 € im Modell?",
-   9
+   "10 Jahre bringen mehr Zinsen als 30.",
+   8
   ],
   [
-   "100 € im Monat. 40 Jahre. Rate mal.",
+   "48.000 € eingezahlt, 148.252 € im Modell?",
    7
   ],
   [
-   "Woher kommen 100.000 € extra?",
-   8
+   "100 € im Monat. 40 Jahre. Rate mal.",
+   6
   ],
   [
-   "100 € im Monat – das Modell.",
-   4
+   "Woher kommen 100.000 € extra?",
+   7
   ],
   [
    "2 % oder 5 %: 75.000 € Unterschied.",
-   8
+   7
   ],
   [
    "So rechnet Zinseszins wirklich.",
-   5
+   4
   ],
   [
-   "Eingezahlt vs. Modellwert: der Unterschied.",
-   5
+   "Die letzten 10 Jahre zählen am meisten.",
+   7
   ],
   [
    "Was 100 € im Monat werden könnten.",
-   6
+   5
   ],
   [
    "Der Zinseszins-Effekt in Zahlen.",
    4
   ],
   [
-   "Warum am Ende alles explodiert.",
+   "Warum am Ende alles schneller geht.",
    5
   ]
  ],
- "question": "Wie viel legst du monatlich zurück?",
+ "question": "Wie viele Jahre hast du noch bis 67?",
  "sources": [
   "Eigene Modellrechnung (s. Rechenweg)",
   "Inflationsannahme 2 % = EZB-Zielwert"
  ],
  "rechenweg": [
   "Einzahlung: 480 Monate × 100 € = 48.000 €",
-  "Modellwert bei 5 % p. a.: 148.252,46 €",
-  "Modellwert bei 2 % p. a.: 73.144,43 €",
+  "Modellwert bei 5 % p. a.: 148.252,46 € → Zinsen gesamt 100.252,46 €",
+  "Zinsen Jahr 1–30: Wert(30) − Einzahlungen(30) = 45.537,59 €",
+  "Zinsen Jahr 31–40: Zuwachs − Einzahlungen = 54.714,87 €",
   "5 %-Wert in heutiger Kaufkraft (2 % Inflation): 148.252,46 € ÷ 1,02^40 = 67.142,12 €",
   "Modellrechnung, keine Anlageberatung, keine Garantie"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "48.000 Euro eingezahlt, 148.252 Euro im Modell. Woher kommt der Rest?",
-   "visual": {
-    "type": "title",
-    "kicker": "100 € × 40 JAHRE",
-    "title": "48.000 € rein. 148.252 € raus?",
-    "sub": "Modellrechnung"
-   }
-  },
-  {
-   "id": "s02",
-   "text": "100 Euro im Monat, 40 Jahre lang. Bei angenommenen 2 Prozent im Jahr werden daraus 73.144 Euro, bei 5 Prozent 148.252.",
+   "text": "Zehn Jahre bringen hier mehr Zinsen als die dreißig davor.",
    "visual": {
     "type": "line",
-    "title": "100 € im Monat",
+    "title": "100 € im Monat, 5 %-Modell",
     "xTicks": [
      0,
      10,
@@ -82,7 +74,7 @@
      40
     ],
     "xLabel": "Jahre",
-    "basis": "Modell: Zins konstant · ohne Kosten & Steuern · keine Garantie",
+    "basis": "Modell: 5 % p. a. konstant · ohne Kosten & Steuern · keine Garantie",
     "series": [
      {
       "name": "Eingezahlt",
@@ -256,177 +248,7 @@
       ]
      },
      {
-      "name": "2 %",
-      "color": "#B35C00",
-      "points": [
-       [
-        0,
-        0
-       ],
-       [
-        1,
-        1211
-       ],
-       [
-        2,
-        2446
-       ],
-       [
-        3,
-        3706
-       ],
-       [
-        4,
-        4991
-       ],
-       [
-        5,
-        6302
-       ],
-       [
-        6,
-        7639
-       ],
-       [
-        7,
-        9003
-       ],
-       [
-        8,
-        10394
-       ],
-       [
-        9,
-        11812
-       ],
-       [
-        10,
-        13260
-       ],
-       [
-        11,
-        14736
-       ],
-       [
-        12,
-        16242
-       ],
-       [
-        13,
-        17777
-       ],
-       [
-        14,
-        19344
-       ],
-       [
-        15,
-        20942
-       ],
-       [
-        16,
-        22571
-       ],
-       [
-        17,
-        24234
-       ],
-       [
-        18,
-        25929
-       ],
-       [
-        19,
-        27659
-       ],
-       [
-        20,
-        29423
-       ],
-       [
-        21,
-        31223
-       ],
-       [
-        22,
-        33058
-       ],
-       [
-        23,
-        34930
-       ],
-       [
-        24,
-        36840
-       ],
-       [
-        25,
-        38787
-       ],
-       [
-        26,
-        40774
-       ],
-       [
-        27,
-        42801
-       ],
-       [
-        28,
-        44868
-       ],
-       [
-        29,
-        46976
-       ],
-       [
-        30,
-        49126
-       ],
-       [
-        31,
-        51320
-       ],
-       [
-        32,
-        53557
-       ],
-       [
-        33,
-        55839
-       ],
-       [
-        34,
-        58167
-       ],
-       [
-        35,
-        60541
-       ],
-       [
-        36,
-        62963
-       ],
-       [
-        37,
-        65433
-       ],
-       [
-        38,
-        67953
-       ],
-       [
-        39,
-        70523
-       ],
-       [
-        40,
-        73144
-       ]
-      ]
-     },
-     {
-      "name": "5 %",
+      "name": "Modellwert",
       "color": "plus",
       "fill": true,
       "points": [
@@ -600,20 +422,29 @@
    }
   },
   {
-   "id": "s03",
-   "text": "Bei 5 Prozent sind gut 100.000 Euro davon Zinsen auf Zinsen. Der größte Teil entsteht in den letzten zehn Jahren.",
+   "id": "s02",
+   "text": "100 Euro im Monat, 40 Jahre, angenommen 5 Prozent, keine Garantie. In den ersten 30 Jahren entstehen rund 45.500 Euro Zinsen. In den letzten zehn fast 55.000.",
    "visual": {
-    "type": "bignum",
-    "label": "Zinsen & Zinseszins (5 %-Modell)",
-    "value": 100252.46,
+    "type": "bars",
+    "title": "Zinsen im Modell",
     "suffix": " €",
-    "tone": "plus",
-    "sub": "eingezahlt: 48.000 €"
+    "decimals": 0,
+    "items": [
+     {
+      "label": "Jahr 1–30",
+      "value": 45537.59
+     },
+     {
+      "label": "Jahr 31–40",
+      "value": 54714.87,
+      "highlight": true
+     }
+    ]
    }
   },
   {
-   "id": "s04",
-   "text": "Aber: Bei 2 Prozent Inflation sind die 148.252 Euro in heutiger Kaufkraft nur etwa 67.142 Euro.",
+   "id": "s03",
+   "text": "Aus 48.000 Euro werden so 148.252. Bei 2 Prozent Inflation sind das in heutiger Kaufkraft etwa 67.000 Euro.",
    "visual": {
     "type": "compare",
     "left": {
@@ -632,13 +463,15 @@
    }
   },
   {
-   "id": "s05",
-   "text": "Wie viel legst du monatlich zurück? Steuern und Inflation rechnen wir Sonntag komplett durch.",
+   "id": "s04",
+   "text": "Darum zählt beim Zinseszins vor allem das Ende:",
    "visual": {
-    "type": "cta",
-    "question": "Wie viel legst du monatlich zurück?",
-    "sub": "Langvideo Sonntag: inkl. Steuern"
+    "type": "title",
+    "title": "Das Ende macht den Unterschied.",
+    "size": 92,
+    "note": "Wie viele Jahre hast du noch bis 67?"
    }
   }
- ]
+ ],
+ "format": "short"
 }

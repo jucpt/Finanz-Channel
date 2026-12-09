@@ -1,12 +1,13 @@
 {
  "id": "S02",
- "format": "short",
  "series": "mythos",
  "tag": "Mythos-Akte #1",
+ "bauform": "C",
+ "hook": "„Mehr Brutto, weniger Netto?“ Falsch.",
  "hooks": [
   [
-   "„Mehr Brutto bringt weniger Netto.“ Nachgerechnet.",
-   9
+   "„Mehr Brutto, weniger Netto?“ Falsch.",
+   8
   ],
   [
    "Gehaltserhöhung – und weniger Netto?",
@@ -41,7 +42,7 @@
    3
   ],
   [
-   "Mehr verdienen kann sich nicht lohnen?",
+   "Mehr verdienen lohnt sich nicht?",
    6
   ]
  ],
@@ -51,38 +52,29 @@
   "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)"
  ],
  "rechenweg": [
-  "Netto bei 3.000 €: 2.065,00 €",
-  "Netto bei 3.100 €: 2.121,83 €",
-  "Plus netto: 56,83 € von 100 € brutto",
-  "Abgaben auf die Erhöhung: 43,17 %"
+  "Netto bei 3.000 €: 2.054,42 €",
+  "Netto bei 3.100 €: 2.110,75 €",
+  "Plus netto: 56,33 € von 100 € brutto",
+  "Abgaben auf die Erhöhung: 43,67 %",
+  "Ausnahme außerhalb des Lohns: wegfallende Sozialleistungen (Wohngeld, BAföG, Kinderzuschlag)"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "„Mehr Brutto bringt weniger Netto.“ Hört man ständig. Nachgerechnet.",
-   "visual": {
-    "type": "title",
-    "kicker": "MYTHOS-AKTE #1",
-    "title": "„Mehr Brutto bringt weniger Netto.“",
-    "size": 96
-   }
-  },
-  {
-   "id": "s02",
-   "text": "Falsch, zumindest beim Lohn. Beispiel: 3.000 auf 3.100 Euro brutto. Netto steigt um 56,83 Euro.",
+   "text": "„Mehr Brutto, weniger Netto.“ Falsch. Zumindest beim Lohn.",
    "visual": {
     "type": "myth",
     "no": "#1",
     "myth": "Durch eine Gehaltserhöhung hast du am Ende weniger Netto.",
     "verdict": "FALSCH",
-    "fact": "+100 € brutto = +56,83 € netto",
-    "factSize": 72,
-    "note": "Ausnahme: wegfallende Sozialleistungen (z. B. Wohngeld)"
+    "stampFirst": true,
+    "fact": "+100 € brutto = +56,33 € netto",
+    "factSize": 72
    }
   },
   {
-   "id": "s03",
-   "text": "Der Grund: Der höhere Steuersatz gilt nur für die zusätzlichen Euros, nicht für dein ganzes Gehalt.",
+   "id": "s02",
+   "text": "Beispiel: 3.000 auf 3.100 Euro brutto. Netto steigt um 56 Euro.",
    "visual": {
     "type": "steps",
     "title": "Nachgerechnet",
@@ -90,15 +82,15 @@
     "lines": [
      {
       "t": "Netto bei 3.000 €",
-      "v": "2.065,00 €"
+      "v": "2.054,42 €"
      },
      {
       "t": "Netto bei 3.100 €",
-      "v": "2.121,83 €"
+      "v": "2.110,75 €"
      },
      {
       "t": "Plus",
-      "v": "+56,83 €",
+      "v": "+56,33 €",
       "total": true,
       "tone": "plus"
      }
@@ -106,16 +98,26 @@
    }
   },
   {
-   "id": "s04",
-   "text": "Von der Erhöhung gehen 43 Prozent an Steuer und Sozialabgaben. Weniger als vorher wird es dadurch nie.",
+   "id": "s03",
+   "text": "Der höhere Steuersatz gilt nur für die zusätzlichen Euros. Von den 100 Euro gehen 44 an Steuer und Sozialabgaben.",
    "visual": {
     "type": "bignum",
     "label": "Abgaben auf die 100 € Erhöhung",
-    "value": 43.17,
+    "value": 43.67,
     "decimals": 2,
     "suffix": " %",
     "tone": "minus",
-    "sub": "Rest bleibt bei dir: 56,83 €"
+    "sub": "bei dir bleiben 56,33 €"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Knapp wird es nur, wenn dadurch Wohngeld oder BAföG wegfallen. Am Lohn selbst verlierst du nichts.",
+   "visual": {
+    "type": "title",
+    "title": "Ausnahme: wegfallende Sozialleistungen",
+    "size": 80,
+    "note": "nicht die Lohnsteuer"
    }
   },
   {
@@ -123,9 +125,9 @@
    "text": "Welchen Geld-Mythos sollen wir als Nächstes nachrechnen? Schreib ihn in die Kommentare.",
    "visual": {
     "type": "cta",
-    "question": "Welchen Mythos rechnen wir als Nächstes nach?",
-    "sub": "Schreib ihn in die Kommentare"
+    "question": "Welchen Mythos rechnen wir als Nächstes nach?"
    }
   }
- ]
+ ],
+ "format": "short"
 }

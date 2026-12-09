@@ -1,22 +1,22 @@
 {
  "S01": {
   "brutto": 3000,
-  "lohnsteuer": 282.5,
+  "lohnsteuer": 293.08,
   "soli": 0.0,
   "sv_rv": 279.0,
   "sv_av": 39.0,
   "sv_kv": 262.5,
   "sv_pv": 72.0,
   "sv_summe": 652.5,
-  "netto": 2065.0,
-  "abzuege": 935.0,
-  "abzug_quote": 31.17
+  "netto": 2054.42,
+  "abzuege": 945.58,
+  "abzug_quote": 31.52
  },
  "S02": {
-  "netto_3000": 2065.0,
-  "netto_3100": 2121.83,
-  "plus_netto": 56.83,
-  "grenzbelastung": 43.17
+  "netto_3000": 2054.42,
+  "netto_3100": 2110.75,
+  "plus_netto": 56.33,
+  "grenzbelastung": 43.67
  },
  "S03": {
   "ml2015": 8.5,
@@ -340,7 +340,8 @@
     42,
     46206
    ]
-  ]
+  ],
+  "aufhol_rate_start35": 89.8
  },
  "S05_azubi": {
   "brutto": 1100,
@@ -370,20 +371,20 @@
   "ag_pv": 54.0,
   "ag_summe": 634.5,
   "ag_kosten": 3634.5,
-  "netto": 2065.0,
-  "netto_anteil": 56.82
+  "netto": 2054.42,
+  "netto_anteil": 56.53
  },
  "S06_quoten": {
-  "grenz": 21.47,
-  "durchschnitt": 9.42
+  "grenz": 22.0,
+  "durchschnitt": 9.77
  },
  "S06": {
   "weihnachtsgeld": 1500,
-  "lohnsteuer": 322,
+  "lohnsteuer": 330,
   "soli": 0.0,
   "sv": 326.25,
-  "netto": 851.75,
-  "netto_quote": 56.78
+  "netto": 843.75,
+  "netto_quote": 56.25
  },
  "S07": {
   "wert_2pct": 73144.43,
@@ -888,7 +889,9 @@
     40,
     48000
    ]
-  ]
+  ],
+  "zinsen_j1_30": 45537.59,
+  "zinsen_j31_40": 54714.87
  },
  "S08": {
   "wert": 820.34,
@@ -914,7 +917,9 @@
   "eingezahlt": 12000.0,
   "wert": 37063.11,
   "faktor": 3.09,
-  "faktor_100": 3.09
+  "faktor_100": 3.09,
+  "wert_2pct": 18286.11,
+  "wert_real_2pct": 16785.53
  },
  "S10": {
   "mindestlohn": 14.6,
@@ -1116,75 +1121,77 @@
   "bbg_kv_alt": 5812.5,
   "bbg_kv_neu": 6375,
   "grundfreibetrag_entwurf": 12564,
-  "grundfreibetrag_2026": 12348
+  "grundfreibetrag_2026": 12348,
+  "minijob_rv_eigenanteil": 22.79,
+  "minijob_netto_mit_rv": 610.21
  },
  "LV1": {
   "2000": {
    "brutto": 2000,
-   "lohnsteuer": 82.0,
+   "lohnsteuer": 88.17,
    "soli": 0.0,
    "sv_rv": 186.0,
    "sv_av": 26.0,
    "sv_kv": 175.0,
    "sv_pv": 48.0,
    "sv_summe": 435.0,
-   "netto": 1483.0,
-   "zve_jahr": 17586.0,
-   "est_jahr": 984,
-   "vorsorgepauschale": 5148.0,
-   "durchschnittsteuersatz_zve": 5.6
+   "netto": 1476.83,
+   "zve_jahr": 17898.0,
+   "est_jahr": 1058,
+   "vorsorgepauschale": 4836.0,
+   "durchschnittsteuersatz_zve": 5.91
   },
   "2500": {
    "brutto": 2500,
-   "lohnsteuer": 179.0,
+   "lohnsteuer": 187.33,
    "soli": 0.0,
    "sv_rv": 232.5,
    "sv_av": 32.5,
    "sv_kv": 218.75,
    "sv_pv": 60.0,
    "sv_summe": 543.75,
-   "netto": 1777.25
+   "netto": 1768.92
   },
   "3000": {
    "brutto": 3000,
-   "lohnsteuer": 282.5,
+   "lohnsteuer": 293.08,
    "soli": 0.0,
    "sv_rv": 279.0,
    "sv_av": 39.0,
    "sv_kv": 262.5,
    "sv_pv": 72.0,
    "sv_summe": 652.5,
-   "netto": 2065.0,
-   "zve_jahr": 27012.0,
-   "est_jahr": 3390,
-   "vorsorgepauschale": 7722.0,
-   "durchschnittsteuersatz_zve": 12.55
+   "netto": 2054.42,
+   "zve_jahr": 27480.0,
+   "est_jahr": 3517,
+   "vorsorgepauschale": 7254.0,
+   "durchschnittsteuersatz_zve": 12.8
   },
   "3500": {
    "brutto": 3500,
-   "lohnsteuer": 392.33,
+   "lohnsteuer": 405.5,
    "soli": 0.0,
    "sv_rv": 325.5,
    "sv_av": 45.5,
    "sv_kv": 306.25,
    "sv_pv": 84.0,
    "sv_summe": 761.25,
-   "netto": 2346.42
+   "netto": 2333.25
   },
   "4000": {
    "brutto": 4000,
-   "lohnsteuer": 508.67,
+   "lohnsteuer": 524.5,
    "soli": 0.0,
    "sv_rv": 372.0,
    "sv_av": 52.0,
    "sv_kv": 350.0,
    "sv_pv": 96.0,
    "sv_summe": 870.0,
-   "netto": 2621.33,
-   "zve_jahr": 36438.0,
-   "est_jahr": 6104,
-   "vorsorgepauschale": 10296.0,
-   "durchschnittsteuersatz_zve": 16.75
+   "netto": 2605.5,
+   "zve_jahr": 37062.0,
+   "est_jahr": 6294,
+   "vorsorgepauschale": 9672.0,
+   "durchschnittsteuersatz_zve": 16.98
   },
   "azubi_1100": {
    "brutto": 1100,
@@ -1205,12 +1212,12 @@
    "summe": 634.5
   },
   "grenz_3000_3100": {
-   "netto_3000": 2065.0,
-   "netto_3100": 2121.83,
-   "plus_netto": 56.83,
-   "grenzbelastung": 43.17
+   "netto_3000": 2054.42,
+   "netto_3100": 2110.75,
+   "plus_netto": 56.33,
+   "grenzbelastung": 43.67
   },
-  "kinder_vs_kinderlos_3000": 13.17,
+  "kinder_vs_kinderlos_3000": 13.08,
   "kurve_avg": [
    [
     10000,
@@ -1543,7 +1550,7 @@
     42.0
    ]
   ],
-  "grenz_bei_27012": 27.0,
+  "grenz_bei_zve": 27.0,
   "monatlich_grundfreibetrag": 1029.0
  },
  "LV2": {

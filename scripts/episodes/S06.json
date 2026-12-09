@@ -1,28 +1,29 @@
 {
  "id": "S06",
- "format": "short",
  "series": "mythos",
  "tag": "Mythos-Akte #2",
+ "bauform": "C",
+ "hook": "Wird Weihnachtsgeld höher besteuert?",
  "hooks": [
   [
-   "„Weihnachtsgeld wird fast komplett weggesteuert.“",
-   9
+   "Wird Weihnachtsgeld höher besteuert?",
+   8
   ],
   [
-   "Von 1.500 € Weihnachtsgeld bleiben 851,75 €.",
-   8
+   "Von 1.500 € Weihnachtsgeld bleiben 844 €.",
+   7
   ],
   [
    "Warum dein Weihnachtsgeld so klein wirkt.",
    7
   ],
   [
-   "Weihnachtsgeld: 43 % weg?",
-   7
+   "Weihnachtsgeld: 44 % weg?",
+   6
   ],
   [
-   "Wird Weihnachtsgeld höher besteuert?",
-   7
+   "„Weihnachtsgeld wird fast komplett weggesteuert.“",
+   5
   ],
   [
    "Das passiert mit deinem Weihnachtsgeld.",
@@ -38,52 +39,42 @@
   ],
   [
    "Weniger als die Hälfte bleibt? Falsch.",
-   6
+   5
   ],
   [
    "1.500 € Bonus – rate mal, was bleibt.",
    6
   ]
  ],
- "question": "Bekommst du Weihnachtsgeld?",
+ "question": "Wie viel Prozent vom Weihnachtsgeld kam bei dir an?",
  "sources": [
   "§ 32a EStG (Tarif 2026, Steuerfortentwicklungsgesetz)",
   "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)",
   "§ 39b Abs. 3 EStG (sonstige Bezüge, Jahreslohnsteuer-Prinzip)"
  ],
  "rechenweg": [
-  "Lohnsteuer Jahr ohne WG (36.000 €):",
-  "Lohnsteuer auf WG = LSt(37.500 €) − LSt(36.000 €) = 322 €",
+  "Lohnsteuer auf WG = LSt(37.500 €) − LSt(36.000 €) = 330 €",
   "Sozialabgaben 21,75 % von 1.500 € = 326,25 €",
-  "Netto: 1.500 − 322 € − 326,25 € = 851,75 €",
-  "Steuersatz auf das WG: 21,5 % vs. Durchschnitt auf das Gehalt: 9,4 %"
+  "Netto: 1.500 − 330 € − 326,25 € = 843,75 € (56,2 %)",
+  "Lohnsteuer-Satz auf das WG: 22,0 % (effektiv) vs. Durchschnitt auf das Gehalt: 9,8 %"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "„Weihnachtsgeld wird fast komplett weggesteuert.“ Stimmt das?",
+   "text": "Wird Weihnachtsgeld höher besteuert? Halb wahr. Von 1.500 Euro bleiben dir rund 844 Euro.",
    "visual": {
-    "type": "title",
-    "kicker": "MYTHOS-AKTE #2",
-    "title": "„Weihnachtsgeld wird fast komplett weggesteuert.“",
-    "size": 88
+    "type": "myth",
+    "no": "#2",
+    "myth": "Weihnachtsgeld wird höher besteuert.",
+    "verdict": "HALB WAHR",
+    "stampFirst": true,
+    "fact": "Von 1.500 € bleiben 843,75 € – 56 %",
+    "factSize": 64
    }
   },
   {
    "id": "s02",
-   "text": "Falsch. Beispiel: 3.000 Euro im Monat, dazu 1.500 Euro Weihnachtsgeld. Es bleiben 851,75 Euro, also 57 Prozent.",
-   "visual": {
-    "type": "myth",
-    "no": "#2",
-    "myth": "Weihnachtsgeld wird fast komplett weggesteuert.",
-    "verdict": "FALSCH",
-    "fact": "Von 1.500 € bleiben 851,75 € – 57 %",
-    "factSize": 66
-   }
-  },
-  {
-   "id": "s03",
-   "text": "Lohnsteuer 322 Euro, Sozialabgaben 326,25 Euro. Der Rest landet bei dir.",
+   "text": "Lohnsteuer 330 Euro, Sozialabgaben 326 Euro. Beispiel: 3.000 Euro im Monat, Steuerklasse eins.",
    "visual": {
     "type": "waterfall",
     "title": "WEIHNACHTSGELD",
@@ -97,7 +88,7 @@
      },
      {
       "label": "Lohnsteuer",
-      "value": 322,
+      "value": 330,
       "kind": "minus"
      },
      {
@@ -107,43 +98,51 @@
      },
      {
       "label": "NETTO",
-      "value": 851.75,
+      "value": 843.75,
       "kind": "total"
      }
     ]
    }
   },
   {
-   "id": "s04",
-   "text": "Warum es sich nach mehr anfühlt: Auf die Extra-Zahlung wirkt dein höchster Steuersatz, hier 21,5 Prozent, statt deines Durchschnitts von 9,4.",
+   "id": "s03",
+   "text": "Wahr ist: Auf die Extra-Zahlung fallen hier 22 Prozent Lohnsteuer. Auf dein normales Gehalt im Schnitt nur knapp 10.",
    "visual": {
     "type": "steps",
-    "title": "Warum es mehr wirkt",
+    "title": "Der wahre Teil",
     "lines": [
      {
-      "t": "Steuer aufs Gehalt (Ø)",
-      "v": "9,4 %"
+      "t": "Lohnsteuer aufs Gehalt (Ø)",
+      "v": "9,8 %"
      },
      {
-      "t": "Steuer aufs Weihnachtsgeld",
-      "v": "21,5 %",
-      "tone": "minus"
-     },
-     {
-      "t": "Grund: Progression",
-      "v": "",
+      "t": "Lohnsteuer aufs Weihnachtsgeld",
+      "v": "22,0 %",
+      "tone": "minus",
       "total": true
      }
     ]
    }
   },
   {
+   "id": "s04",
+   "text": "Falsch ist: Es gibt keinen Sondertarif. Es wirkt dieselbe Progression wie bei jedem zusätzlichen Euro.",
+   "visual": {
+    "type": "title",
+    "title": "Kein Sondertarif. Nur Progression.",
+    "size": 92,
+    "note": "gleiche Regel wie bei jeder Erhöhung"
+   }
+  },
+  {
    "id": "s05",
-   "text": "Bekommst du Weihnachtsgeld? Schreib es in die Kommentare.",
+   "text": "Wie viel Prozent vom Weihnachtsgeld kam bei dir an? Nur die Zahl.",
    "visual": {
     "type": "cta",
-    "question": "Bekommst du Weihnachtsgeld?"
+    "question": "Wie viel % kam bei dir an?",
+    "sub": "Nur die Zahl"
    }
   }
- ]
+ ],
+ "format": "short"
 }

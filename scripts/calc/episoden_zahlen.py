@@ -129,7 +129,7 @@ for x in range(10000, 90001, 2000):
     kurve_grenz.append([x, r2((est_2026(x + 100) - st) / 100 * 100)])
 Z['LV1']['kurve_avg'] = kurve_avg
 Z['LV1']['kurve_grenz'] = kurve_grenz
-Z['LV1']['grenz_bei_27012'] = r2((est_2026(27112) - est_2026(27012)) / 100 * 100)
+Z['LV1']['grenz_bei_zve'] = r2((est_2026(Z['LV1']['3000']['zve_jahr'] + 100) - est_2026(Z['LV1']['3000']['zve_jahr'])) / 100 * 100)
 Z['LV1']['monatlich_grundfreibetrag'] = r2(12348 / 12)
 # ---- Zusatz LV2: Kosten-Szenario 4 % (5 % minus 1 % Kosten, vereinfachend) ----
 s4 = sparplan(100, 0.04, 40)
@@ -141,4 +141,20 @@ Z['LV2']['wert_30j_5pct'] = r2(sparplan(100, 0.05, 30)[-1][2])
 Z['LV2']['eing_kurve'] = [[j, 1200 * j] for j in range(41)]
 Z['LV2']['real_kurve_5pct'] = [[j, round(w / 1.02 ** j)] for j, e, w in sparplan(100, 0.05, 40)]
 json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
-print('LV-Zusatz', Z['LV1']['grenz_bei_27012'], Z['LV1']['monatlich_grundfreibetrag'], Z['LV2']['4pct'], Z['LV2']['kosten_effekt'], Z['LV2']['ein_jahr_5pct'], Z['LV2']['wert_10j_5pct'], Z['LV2']['wert_30j_5pct'])
+print('LV-Zusatz', Z['LV1']['grenz_bei_zve'], Z['LV1']['monatlich_grundfreibetrag'], Z['LV2']['4pct'], Z['LV2']['kosten_effekt'], Z['LV2']['ein_jahr_5pct'], Z['LV2']['wert_10j_5pct'], Z['LV2']['wert_30j_5pct'])
+
+# --- Runde-2-Zusatzwerte (Kritik Shorts R1) ---
+from finanz import sparplan as _sp
+_k = _sp(100, 0.05, 40)
+_w = {j: w for j, e, w in _k}
+_e = {j: e for j, e, w in _k}
+Z['S07']['zinsen_j1_30'] = r2(_w[30] - _e[30])
+Z['S07']['zinsen_j31_40'] = r2((_w[40] - _w[30]) - (_e[40] - _e[30]))
+Z['S04']['aufhol_rate_start35'] = r2(50 * Z['S04']['start25_wert'] / Z['S04']['start35_wert'])
+_s9 = _sp(25, 0.02, 40)[-1][2]
+Z['S09']['wert_2pct'] = r2(_s9)
+Z['S09']['wert_real_2pct'] = r2(Z['S09']['wert'] / 1.02 ** 40)
+Z['S12']['minijob_rv_eigenanteil'] = r2(633 * 0.036)
+Z['S12']['minijob_netto_mit_rv'] = r2(633 - 633 * 0.036)
+json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
+print('R2', Z['S07']['zinsen_j1_30'], Z['S07']['zinsen_j31_40'], Z['S04']['aufhol_rate_start35'], Z['S09']['wert_2pct'], Z['S09']['wert_real_2pct'], Z['S12']['minijob_rv_eigenanteil'])

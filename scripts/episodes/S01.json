@@ -1,19 +1,20 @@
 {
  "id": "S01",
- "format": "short",
  "series": "wasserfall",
  "tag": "Brutto → Netto",
+ "bauform": "A",
+ "hook": "Von 3.000 € brutto bleiben dir 2.054 €.",
  "hooks": [
   [
-   "Von 3.000 € brutto bleiben dir 2.065 €.",
-   9
-  ],
-  [
-   "3.000 brutto. 935 € sind weg.",
+   "Von 3.000 € brutto bleiben dir 2.054 €.",
    8
   ],
   [
-   "Wo sind 935 € deines Gehalts?",
+   "3.000 brutto. 946 € sind weg.",
+   8
+  ],
+  [
+   "Wo sind 946 € deines Gehalts?",
    7
   ],
   [
@@ -30,14 +31,14 @@
   ],
   [
    "So wenig bleibt von 3.000 brutto.",
-   6
+   5
   ],
   [
-   "935 € Abzüge – wofür eigentlich?",
+   "946 € Abzüge – wofür eigentlich?",
    7
   ],
   [
-   "Netto ist nicht Brutto. Hier ist der Unterschied.",
+   "Netto ist nicht Brutto.",
    3
   ],
   [
@@ -45,10 +46,11 @@
    7
   ]
  ],
- "question": "Hättest du mehr oder weniger geschätzt?",
+ "question": "Wie viel Prozent vom Brutto kommen bei dir an?",
  "sources": [
   "§ 32a EStG (Tarif 2026, Steuerfortentwicklungsgesetz)",
-  "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)"
+  "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)",
+  "BMF-Schreiben 14.08.2025: Vorsorgepauschale ab 2026 (AV-Teilbetrag gedeckelt) [PRÜFEN mit BMF-Abgabenrechner]"
  ],
  "rechenweg": [
   "Brutto 3.000 €",
@@ -56,27 +58,19 @@
   "− Arbeitslosenvers. 1,3 %: 39 €",
   "− Krankenvers. 7,3 % + 1,45 %: 262,50 €",
   "− Pflegevers. 1,8 % + 0,6 % (kinderlos): 72 €",
-  "− Lohnsteuer (Modell § 32a, Vorsorgepauschale): 282,50 €",
-  "= Netto 2.065 €"
+  "− Lohnsteuer (Modell § 32a, Vorsorgepauschale): 293,08 €",
+  "= Netto 2.054,42 €",
+  "Abzüge 945,58 € = 31,5 %, davon Sozialversicherung 69 %"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "Von 3.000 Euro brutto bleiben dir 2.065 Euro. Wo ist der Rest?",
-   "visual": {
-    "type": "title",
-    "kicker": "BRUTTO 3.000 €",
-    "title": "Netto bleiben 2.065 €.",
-    "sub": "Wo sind die anderen 935 €?"
-   }
-  },
-  {
-   "id": "s02",
-   "text": "Rentenversicherung: 279 Euro. Kranken- und Pflegeversicherung: 334,50. Arbeitslosenversicherung: 39. Und Lohnsteuer: 282,50 Euro.",
+   "text": "Von 3.000 Euro brutto bleiben dir 2.054 Euro. Rente 279, Krankenkasse 263, Pflege 72, Arbeitslosenversicherung 39 Euro. Und 293 Euro Lohnsteuer.",
    "visual": {
     "type": "waterfall",
-    "title": "GEHALT DEZ 2026 · KLASSE I",
+    "title": "GEHALT · KLASSE I · 2026",
     "basis": "Modell 2026 · Steuerklasse I · kinderlos · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 %",
+    "decimals": 2,
     "items": [
      {
       "label": "Brutto",
@@ -86,11 +80,6 @@
      {
       "label": "Rente",
       "value": 279.0,
-      "kind": "minus"
-     },
-     {
-      "label": "Arbeitslos",
-      "value": 39.0,
       "kind": "minus"
      },
      {
@@ -104,35 +93,40 @@
       "kind": "minus"
      },
      {
+      "label": "Arbeitslos",
+      "value": 39.0,
+      "kind": "minus"
+     },
+     {
       "label": "Lohnsteuer",
-      "value": 282.5,
+      "value": 293.08,
       "kind": "minus"
      },
      {
       "label": "NETTO",
-      "value": 2065.0,
+      "value": 2054.42,
       "kind": "total"
      }
-    ],
-    "decimals": 2
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Zusammen 946 Euro, fast ein Drittel. Und gut zwei Drittel davon sind Sozialversicherung, nicht Steuer.",
+   "visual": {
+    "type": "bignum",
+    "label": "Abzüge zusammen",
+    "value": 945.58,
+    "decimals": 2,
+    "suffix": " €",
+    "tone": "minus",
+    "sub": "= 31,5 % vom Brutto",
+    "note": "davon 69 % Sozialversicherung"
    }
   },
   {
    "id": "s03",
-   "text": "Zusammen 935 Euro, fast ein Drittel. Gut zwei Drittel davon sind Sozialversicherung, nicht Steuer.",
-   "visual": {
-    "type": "bignum",
-    "label": "Abzüge zusammen",
-    "value": 935.0,
-    "suffix": " €",
-    "tone": "minus",
-    "sub": "= 31,2 % vom Brutto",
-    "note": "davon 70 % Sozialversicherung"
-   }
-  },
-  {
-   "id": "s04",
-   "text": "Weg ist das Geld trotzdem nicht ganz: Davon entstehen Rentenansprüche, Krankenversicherung und Schutz bei Arbeitslosigkeit.",
+   "text": "Weg ist das Geld trotzdem nicht ganz: Daraus entstehen Rentenansprüche, Krankenversicherung und Schutz bei Arbeitslosigkeit.",
    "visual": {
     "type": "list",
     "title": "Wofür die Sozialabgaben sind",
@@ -144,13 +138,14 @@
    }
   },
   {
-   "id": "s05",
-   "text": "Hättest du mehr oder weniger geschätzt? Jeden Euro nachgerechnet gibt es Sonntag im Langvideo.",
+   "id": "s04",
+   "text": "Wie viel Prozent vom Brutto kommen bei dir an? Nur die Zahl, in die Kommentare.",
    "visual": {
     "type": "cta",
-    "question": "Mehr oder weniger geschätzt?",
-    "sub": "Ganzes Gehalt: Langvideo Sonntag"
+    "question": "Wie viel % kommen bei dir an?",
+    "sub": "Nur die Zahl"
    }
   }
- ]
+ ],
+ "format": "short"
 }

@@ -78,7 +78,10 @@ def vorsorgepauschale_jahr(brutto_jahr: float, p=P2026, kinderlos=True) -> float
     av = rv_basis * p['av'] / 2
     kv = kv_basis * (p['kv_erm'] + p['kv_zusatz']) / 2
     pv = kv_basis * (p['pv'] / 2 + (p['pv_kinderlos_zuschlag'] if kinderlos else 0))
-    return rv + av + kv + pv
+    # Ab 2026: AV-Teilbetrag nur, soweit KV+PV+AV zusammen 1.900 EUR nicht uebersteigen (KV+PV-Basis immer voll).
+    # Quelle: BMF-Schreiben 14.08.2025 lt. Haufe/Deloitte [PRUEFEN mit BMF-Abgabenrechner].
+    av_ansatz = max(0.0, min(av, p.get('vsp_hoechst', 1900) - (kv + pv)))
+    return rv + kv + pv + av_ansatz
 
 
 def lohnsteuer_jahr(brutto_jahr: float, p=P2026, kinderlos=True) -> int:

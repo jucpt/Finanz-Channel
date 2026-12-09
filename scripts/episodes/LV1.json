@@ -9,7 +9,7 @@
    9
   ],
   [
-   "Von 3.000 € brutto bleiben 2.065 € – jeder Abzug erklärt",
+   "Von 3.000 € brutto bleiben 2.054 € – jeder Abzug erklärt",
    9
   ],
   [
@@ -46,11 +46,11 @@
   ]
  ],
  "thumbs": [
-  "Kassenbon „3.000 → 2.065“ mit rotem Pfeil, Text „WO SIND 935 €?“",
+  "Kassenbon „3.000 → 2.054“ mit rotem Pfeil, Text „WO SIND 946 €?“",
   "Gelbe Textmarker-Zahl „−31 %“ auf dunklem Tisch, kleiner Bon",
   "Split: links „BRUTTO 3.000“, rechts „NETTO 2.065“, Stempel „NACHGERECHNET“",
   "Torte aus Kassenbon-Streifen (RV/KV/PV/AV/LSt) mit „=“-Stempel",
-  "Azubi-Bon „1.100 → 867“ vs. „4.000 → 2.621“, Text „WER ZAHLT WAS?“"
+  "Azubi-Bon „1.100 → 867“ vs. „4.000 → 2.606“, Text „WER ZAHLT WAS?“"
  ],
  "sources": [
   "§ 32a EStG, Tarif 2026 (Steuerfortentwicklungsgesetz, BGBl. 2024 I Nr. 449)",
@@ -105,11 +105,11 @@
  "scenes": [
   {
    "id": "c00",
-   "text": "Von 3.000 Euro brutto kommen bei dir 2.065 Euro an. 935 Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt.",
+   "text": "Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. 946 Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt.",
    "visual": {
     "type": "title",
     "kicker": "BRUTTO 3.000 €",
-    "title": "Netto 2.065 €. Wo sind 935 €?",
+    "title": "Netto 2.054 €. Wo sind 946 €?",
     "sub": "Jeder Euro, nachgerechnet"
    }
   },
@@ -195,12 +195,12 @@
      },
      {
       "label": "Lohnsteuer",
-      "value": 282.5,
+      "value": 293.08,
       "kind": "minus"
      },
      {
       "label": "NETTO",
-      "value": 2065.0,
+      "value": 2054.42,
       "kind": "total"
      }
     ]
@@ -208,10 +208,10 @@
   },
   {
    "id": "c04",
-   "text": "Zusammen sind das 935 Euro, also 31,2 Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro.",
+   "text": "Zusammen sind das 946 Euro, also 31,5 Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro.",
    "visual": {
     "type": "bars",
-    "title": "Wohin die 935 € gehen",
+    "title": "Wohin die 946 € gehen",
     "suffix": " €",
     "decimals": 2,
     "items": [
@@ -222,7 +222,7 @@
      },
      {
       "label": "Lohnsteuer",
-      "value": 282.5
+      "value": 293.08
      }
     ]
    }
@@ -340,7 +340,7 @@
   },
   {
    "id": "c12",
-   "text": "Zuerst wird vom Jahresbrutto einiges abgezogen: 1.230 Euro Arbeitnehmer-Pauschbetrag, 36 Euro Sonderausgaben-Pauschale und die sogenannte Vorsorgepauschale. Die bildet deine Sozialbeiträge ab, hier 7.722 Euro.",
+   "text": "Zuerst wird vom Jahresbrutto einiges abgezogen: 1.230 Euro Arbeitnehmer-Pauschbetrag, 36 Euro Sonderausgaben-Pauschale und die sogenannte Vorsorgepauschale. Die bildet deine Sozialbeiträge ab, hier 7.254 Euro. Die Arbeitslosenversicherung zählt dabei nur bis zu einer Höchstgrenze mit.",
    "visual": {
     "type": "waterfall",
     "title": "VOM BRUTTO ZUM STEUERPFLICHTIGEN",
@@ -364,12 +364,12 @@
      },
      {
       "label": "Vorsorgepauschale",
-      "value": 7722.0,
+      "value": 7254.0,
       "kind": "minus"
      },
      {
       "label": "zu versteuern",
-      "value": 27012.0,
+      "value": 27480.0,
       "kind": "total"
      }
     ]
@@ -377,12 +377,12 @@
   },
   {
    "id": "c13",
-   "text": "Auf diese 27.012 Euro wird der Einkommensteuertarif angewendet. Die ersten 12.348 Euro, der Grundfreibetrag, sind steuerfrei. Das sind gut 1.000 Euro im Monat.",
+   "text": "Auf diese 27.480 Euro wird der Einkommensteuertarif angewendet. Die ersten 12.348 Euro, der Grundfreibetrag, sind steuerfrei. Das sind gut 1.000 Euro im Monat.",
    "visual": {
     "type": "compare",
     "left": {
      "label": "zu versteuern (Jahr)",
-     "value": 27012.0,
+     "value": 27480.0,
      "suffix": " €"
     },
     "right": {
@@ -760,7 +760,7 @@
   },
   {
    "id": "c15",
-   "text": "In unserem Beispiel liegt der Grenzsteuersatz bei 27 Prozent. Der Durchschnitt aber nur bei 12,6 Prozent: 3.390 Euro Steuer im Jahr, also 282,50 Euro im Monat.",
+   "text": "In unserem Beispiel liegt der Grenzsteuersatz bei 27 Prozent. Der Durchschnitt aber nur bei 12,8 Prozent: 3.517 Euro Steuer im Jahr, also gut 293 Euro im Monat.",
    "visual": {
     "type": "steps",
     "title": "Lohnsteuer bei 3.000 €",
@@ -768,21 +768,21 @@
     "lines": [
      {
       "t": "zu versteuern",
-      "v": "27.012 €"
+      "v": "27.480 €"
      },
      {
       "t": "Steuer laut Tarif (Jahr)",
-      "v": "3.390 €"
+      "v": "3.517 €"
      },
      {
       "t": "÷ 12 Monate",
-      "v": "282,50 €",
+      "v": "293,08 €",
       "total": true,
       "tone": "minus"
      },
      {
       "t": "Durchschnitt auf zvE",
-      "v": "12,6 %"
+      "v": "12,8 %"
      }
     ]
    }
@@ -799,7 +799,7 @@
   },
   {
    "id": "c17",
-   "text": "Vier Beispiele. Ein Azubi mit 1.100 Euro zahlt keine Lohnsteuer, weil er unter dem Grundfreibetrag bleibt. Ihm bleiben 867,35 Euro. Bei 2.000 Euro bleiben 1.483, bei 3.000 bleiben 2.065, bei 4.000 sind es 2.621 Euro.",
+   "text": "Vier Beispiele. Ein Azubi mit 1.100 Euro zahlt keine Lohnsteuer, weil er unter dem Grundfreibetrag bleibt. Ihm bleiben 867,35 Euro. Bei 2.000 Euro bleiben 1.477, bei 3.000 bleiben 2.054, bei 4.000 sind es 2.606 Euro.",
    "visual": {
     "type": "bars",
     "title": "Netto im Vergleich (Klasse I)",
@@ -813,23 +813,23 @@
      },
      {
       "label": "2.000 € brutto",
-      "value": 1483.0
+      "value": 1476.83
      },
      {
       "label": "3.000 € brutto",
-      "value": 2065.0,
+      "value": 2054.42,
       "highlight": true
      },
      {
       "label": "4.000 € brutto",
-      "value": 2621.33
+      "value": 2605.5
      }
     ]
    }
   },
   {
    "id": "c18",
-   "text": "Die Abzugsquote steigt mit dem Gehalt: von 21 Prozent beim Azubi über 25,9 und 31,2 bis 34,5 Prozent bei 4.000 Euro. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich.",
+   "text": "Die Abzugsquote steigt mit dem Gehalt: von 21 Prozent beim Azubi über 26,2 und 31,5 bis 34,9 Prozent bei 4.000 Euro. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich.",
    "visual": {
     "type": "bars",
     "title": "Abzüge in % vom Brutto",
@@ -843,16 +843,16 @@
      },
      {
       "label": "2.000 €",
-      "value": 25.9
+      "value": 26.2
      },
      {
       "label": "3.000 €",
-      "value": 31.2,
+      "value": 31.5,
       "highlight": true
      },
      {
       "label": "4.000 €",
-      "value": 34.5
+      "value": 34.9
      }
     ]
    }
@@ -911,7 +911,7 @@
   },
   {
    "id": "c21",
-   "text": "Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat. Bei dir kommen 2.065 an. Von jedem Euro, den du kostest, landen rund 57 Cent auf deinem Konto.",
+   "text": "Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat. Bei dir kommen 2.054 an. Von jedem Euro, den du kostest, landen rund 57 Cent auf deinem Konto.",
    "visual": {
     "type": "compare",
     "left": {
@@ -922,7 +922,7 @@
     },
     "right": {
      "label": "bei dir netto",
-     "value": 2065.0,
+     "value": 2054.42,
      "suffix": " €",
      "dark": true
     },
@@ -941,25 +941,25 @@
   },
   {
    "id": "c23",
-   "text": "Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir 56,83 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.",
+   "text": "Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir gut 56 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.",
    "visual": {
     "type": "myth",
     "no": "#1",
     "myth": "Mit einer Gehaltserhöhung hast du weniger Netto.",
     "verdict": "FALSCH",
-    "fact": "+100 € brutto = +56,83 € netto",
+    "fact": "+100 € brutto = +56,33 € netto",
     "note": "Ausnahme: wegfallende Sozialleistungen"
    }
   },
   {
    "id": "c24",
-   "text": "Mythos zwei: Weihnachtsgeld wird fast komplett weggesteuert. Auch falsch. Von 1.500 Euro bleiben 851,75 Euro. Es fühlt sich nur nach mehr an, weil auf die Einmalzahlung dein Grenzsteuersatz wirkt, nicht dein Durchschnitt.",
+   "text": "Mythos zwei: Weihnachtsgeld wird höher besteuert. Halb wahr. Von 1.500 Euro bleiben rund 844 Euro. Auf die Einmalzahlung wirkt die Progression wie auf jeden zusätzlichen Euro, hier 22 Prozent Lohnsteuer statt knapp 10 im Durchschnitt. Einen Sondertarif gibt es aber nicht.",
    "visual": {
     "type": "myth",
     "no": "#2",
-    "myth": "Weihnachtsgeld wird fast komplett weggesteuert.",
-    "verdict": "FALSCH",
-    "fact": "Von 1.500 € bleiben 851,75 € (57 %)"
+    "myth": "Weihnachtsgeld wird höher besteuert.",
+    "verdict": "HALB WAHR",
+    "fact": "Von 1.500 € bleiben 843,75 € (56 %)"
    }
   },
   {
@@ -1001,12 +1001,12 @@
   },
   {
    "id": "c28",
-   "text": "Zusammengefasst: Von 3.000 Euro brutto bleiben 2.065. Rund 70 Prozent der Abzüge sind Sozialversicherung, nur 30 Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros.",
+   "text": "Zusammengefasst: Von 3.000 Euro brutto bleiben 2.054. Rund 70 Prozent der Abzüge sind Sozialversicherung, nur 30 Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros.",
    "visual": {
     "type": "list",
     "title": "Merken",
     "items": [
-     "3.000 € brutto → 2.065 € netto",
+     "3.000 € brutto → 2.054 € netto",
      "≈ 70 % der Abzüge: Sozialversicherung",
      "Höherer Satz nur auf zusätzliche Euros",
      "Arbeitgeber zahlt ≈ 21 % obendrauf"

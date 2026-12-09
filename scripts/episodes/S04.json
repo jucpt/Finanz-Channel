@@ -1,28 +1,29 @@
 {
  "id": "S04",
- "format": "short",
  "series": "wachstum",
  "tag": "Zinseszins-Uhr",
+ "bauform": "D",
+ "hook": "Nur 6.000 € weniger eingezahlt – 36.777 € weniger.",
  "hooks": [
-  [
-   "„Zehn Jahre später anfangen ist egal.“ 36.777 € Unterschied.",
-   9
-  ],
-  [
-   "Start mit 35 statt 25: 36.777 € weniger.",
-   8
-  ],
   [
    "Nur 6.000 € weniger eingezahlt – 36.777 € weniger.",
    8
   ],
   [
-   "Wann du anfängst, kostet dich so viel.",
+   "„Zehn Jahre später anfangen ist egal.“",
    6
   ],
   [
+   "Start mit 35 statt 25: 36.777 € weniger.",
+   7
+  ],
+  [
+   "Spätstarter müssen fast doppelt so viel sparen.",
+   7
+  ],
+  [
    "50 € im Monat: 25 vs. 35.",
-   6
+   5
   ],
   [
    "Zehn Jahre warten – was kostet das?",
@@ -30,7 +31,7 @@
   ],
   [
    "Früh anfangen lohnt sich? Nachgerechnet.",
-   6
+   5
   ],
   [
    "Der teuerste Fehler beim Sparen?",
@@ -50,25 +51,16 @@
   "Eigene Modellrechnung: monatl. Einzahlung am Monatsende, konformer Monatszins, ohne Kosten/Steuern/Inflation"
  ],
  "rechenweg": [
-  "Start 25 bis 67: 504 Monate × 50 € = 25.200 € eingezahlt → Modellwert 82.982,11 €",
+  "Start 25 bis 67: 504 Monate × 50 € = 25.200 € → Modellwert 82.982,11 €",
   "Start 35 bis 67: 384 Monate × 50 € = 19.200 € → 46.205,54 €",
   "Differenz: 36.776,57 € bei nur 6.000 € weniger eingezahlt",
+  "Aufholrate Start 35: 50 € × 82.982,11 ÷ 46.205,54 = 89,80 €/Monat",
   "Annahme 5 % p. a. konstant – keine Garantie"
  ],
  "scenes": [
   {
    "id": "s01",
-   "text": "„Zehn Jahre später anfangen ist egal.“ Im Modell sind es 36.777 Euro Unterschied.",
-   "visual": {
-    "type": "title",
-    "kicker": "MODELLRECHNUNG",
-    "title": "Start mit 25 oder mit 35?",
-    "sub": "36.777 € Unterschied"
-   }
-  },
-  {
-   "id": "s02",
-   "text": "Zwei Leute legen 50 Euro im Monat zur Seite, bis 67. Die eine ab 25, der andere ab 35. Angenommen sind 5 Prozent im Jahr, keine Garantie.",
+   "text": "Nur 6.000 Euro weniger eingezahlt, aber am Ende 36.777 Euro weniger. Im Modell.",
    "visual": {
     "type": "line",
     "title": "50 € im Monat bis 67",
@@ -404,8 +396,8 @@
    }
   },
   {
-   "id": "s03",
-   "text": "Start mit 25: rund 82.982 Euro Modellwert. Start mit 35: 46.206. Nur 6.000 Euro weniger eingezahlt, aber 36.777 Euro weniger am Ende.",
+   "id": "s02",
+   "text": "50 Euro im Monat bis 67, angenommen 5 Prozent im Jahr, keine Garantie. Start mit 25: rund 83.000 Euro. Start mit 35: rund 46.000.",
    "visual": {
     "type": "compare",
     "left": {
@@ -426,23 +418,28 @@
    }
   },
   {
-   "id": "s04",
-   "text": "Der Grund: Die ersten Euros haben am längsten Zeit, sich zu vermehren.",
+   "id": "s03",
+   "text": "Um gleichzuziehen, müsste der Spätstarter fast 90 Euro im Monat zurücklegen statt 50.",
    "visual": {
-    "type": "title",
-    "title": "Die ersten Euros arbeiten am längsten.",
-    "size": 88,
-    "note": "Zeit schlägt Betrag – im Modell"
+    "type": "bignum",
+    "label": "Nötige Rate bei Start mit 35",
+    "value": 89.8,
+    "decimals": 2,
+    "suffix": " €/Monat",
+    "tone": "minus",
+    "sub": "statt 50 € – für denselben Endwert"
    }
   },
   {
-   "id": "s05",
-   "text": "Mit wie vielen Jahren hast du angefangen? Und wenn noch gar nicht: kein Druck, das ist nur Mathe.",
+   "id": "s04",
+   "text": "Das Verrückte: Der Spätstarter hat",
    "visual": {
-    "type": "cta",
-    "question": "Mit wie vielen Jahren hast du angefangen?",
-    "sub": "Modellrechnung · keine Anlageberatung"
+    "type": "title",
+    "title": "Zeit schlägt Betrag.",
+    "size": 100,
+    "note": "Mit wie vielen Jahren hast du angefangen?"
    }
   }
- ]
+ ],
+ "format": "short"
 }

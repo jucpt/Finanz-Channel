@@ -65,9 +65,9 @@ export const Compare: React.FC<VProps> = ({v, s, series, format}) => {
 
 export const Myth: React.FC<VProps> = ({v, s}) => {
   const a = useAppear(0);
-  const stamp = useAppear(22, 10);
-  const f = useAppear(40);
-  const vc = v.verdict === 'STIMMT' ? C.plus : v.verdict === 'JEIN' ? '#B35C00' : C.minus;
+  const stamp = useAppear(v.stampFirst ? 3 : 22, 10);
+  const f = useAppear(v.stampFirst ? 30 : 40);
+  const vc = v.verdict === 'STIMMT' ? C.plus : (v.verdict === 'JEIN' || v.verdict === 'HALB WAHR') ? '#B35C00' : C.minus;
   return (
     <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 56 * s}}>
       <div style={{position: 'relative', opacity: a, transform: `rotate(-1.2deg) translateY(${(1 - a) * 30}px)`}}>
@@ -76,7 +76,7 @@ export const Myth: React.FC<VProps> = ({v, s}) => {
           <div style={{fontFamily: F.head, fontWeight: 800, fontSize: (v.mythSize ?? 66) * s, lineHeight: 1.12}}>„{v.myth}“</div>
         </div>
         <div style={{position: 'absolute', right: 10 * s, bottom: -46 * s, transform: `rotate(-11deg) scale(${interpolate(stamp, [0, 1], [2.2, 1])})`, opacity: stamp,
-          border: `${9 * s}px solid ${vc}`, color: vc, fontFamily: F.head, fontWeight: 900, fontStretch: '120%', fontSize: 92 * s, padding: `${2 * s}px ${26 * s}px`, background: 'rgba(234,217,176,0.92)'}}>{v.verdict}</div>
+          border: `${9 * s}px solid ${vc}`, color: vc, fontFamily: F.head, fontWeight: 900, fontStretch: '120%', fontSize: (v.verdict.length > 7 ? 66 : 92) * s, padding: `${2 * s}px ${26 * s}px`, background: 'rgba(234,217,176,0.92)'}}>{v.verdict}</div>
       </div>
       <div style={{opacity: f, transform: `translateY(${(1 - f) * 30}px)`, color: C.white}}>
         <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40 * s, color: C.marker}}>FAKT</div>

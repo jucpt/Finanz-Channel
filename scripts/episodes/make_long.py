@@ -7,11 +7,11 @@ from make_shorts import de, eur, BASIS_GEHALT  # noqa: E402  (erzeugt beim Impor
 
 L1 = Z['LV1']; n1, n2, n3, n4 = Z['S05_azubi'], L1['2000'], L1['3000'], L1['4000']; ag = L1['ag_3000']
 LV1 = dict(id='LV1', format='long', series='wasserfall', tag='Brutto → Netto, komplett',
-  titles=[('Brutto-Netto nachgerechnet: Wo jeder Euro deines Gehalts hingeht', 9), ('Von 3.000 € brutto bleiben 2.065 € – jeder Abzug erklärt', 9), ('Gehaltsabrechnung verstehen: Brutto, Netto, Steuer (mit Rechenweg)', 8),
+  titles=[('Brutto-Netto nachgerechnet: Wo jeder Euro deines Gehalts hingeht', 9), ('Von 3.000 € brutto bleiben 2.054 € – jeder Abzug erklärt', 9), ('Gehaltsabrechnung verstehen: Brutto, Netto, Steuer (mit Rechenweg)', 8),
           ('Warum dein Netto so niedrig ist – nachgerechnet', 7), ('Lohnsteuer & Sozialabgaben einfach erklärt (Beispiele 1.100 bis 4.000 €)', 8), ('Brutto-Netto 2026 und was sich 2027 sicher ändert', 8),
           ('So rechnet der Staat dein Gehalt – Schritt für Schritt', 7), ('Gehaltserhöhung, Weihnachtsgeld, Steuerklasse I: alles nachgerechnet', 6), ('Ein Drittel weg? Dein Gehalt, Zeile für Zeile', 7), ('Brutto netto erklärt für Berufseinsteiger', 7)],
-  thumbs=['Kassenbon „3.000 → 2.065“ mit rotem Pfeil, Text „WO SIND 935 €?“', 'Gelbe Textmarker-Zahl „−31 %“ auf dunklem Tisch, kleiner Bon', 'Split: links „BRUTTO 3.000“, rechts „NETTO 2.065“, Stempel „NACHGERECHNET“',
-          'Torte aus Kassenbon-Streifen (RV/KV/PV/AV/LSt) mit „=“-Stempel', 'Azubi-Bon „1.100 → 867“ vs. „4.000 → 2.621“, Text „WER ZAHLT WAS?“'],
+  thumbs=['Kassenbon „3.000 → 2.054“ mit rotem Pfeil, Text „WO SIND 946 €?“', 'Gelbe Textmarker-Zahl „−31 %“ auf dunklem Tisch, kleiner Bon', 'Split: links „BRUTTO 3.000“, rechts „NETTO 2.065“, Stempel „NACHGERECHNET“',
+          'Torte aus Kassenbon-Streifen (RV/KV/PV/AV/LSt) mit „=“-Stempel', 'Azubi-Bon „1.100 → 867“ vs. „4.000 → 2.606“, Text „WER ZAHLT WAS?“'],
   sources=['§ 32a EStG, Tarif 2026 (Steuerfortentwicklungsgesetz, BGBl. 2024 I Nr. 449)', '§ 39b EStG (Lohnsteuerabzug, Vorsorgepauschale, sonstige Bezüge)', 'Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG', 'SV-Rechengrößen 2027 (DRV-Meldung 20.11.2026, laut Bericht)', '5. Mindestlohnanpassungsverordnung; § 8 Abs. 1a SGB IV', 'Einkommensteuerreformgesetz 2027: BT-Drs. 21/8235 (Entwurf) [PRÜFEN Stand vor Upload]'],
   chapters=[], scenes=[])
 
@@ -21,8 +21,8 @@ def add(ep, sid, text, visual, chapter=None):
     ep['scenes'].append(dict(id=sid, text=text, visual=visual))
 
 A = LV1
-add(A, 'c00', 'Von 3.000 Euro brutto kommen bei dir 2.065 Euro an. 935 Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt.',
-    dict(type='title', kicker='BRUTTO 3.000 €', title='Netto 2.065 €. Wo sind 935 €?', sub='Jeder Euro, nachgerechnet'), 'Intro')
+add(A, 'c00', 'Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. 946 Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt.',
+    dict(type='title', kicker='BRUTTO 3.000 €', title='Netto 2.054 €. Wo sind 946 €?', sub='Jeder Euro, nachgerechnet'), 'Intro')
 add(A, 'c01', 'Dazu schauen wir uns Gehälter von 1.100 bis 4.000 Euro an, die Arbeitgeberseite, zwei verbreitete Mythen und das, was sich ab Januar 2027 sicher ändert. Alles sind Beispielrechnungen, keine Steuerberatung.',
     dict(type='list', title='Heute', items=['Die Abzüge, Zeile für Zeile', 'Lohnsteuer verstehen', '1.100 bis 4.000 € im Vergleich', 'Arbeitgeberseite & Mythen', '2027: was fest ist']))
 add(A, 'c02', 'Unser Standardbeispiel: Steuerklasse eins, kinderlos, keine Kirchensteuer, durchschnittlicher Zusatzbeitrag der Krankenkasse, Rechtsstand 2026.',
@@ -31,8 +31,8 @@ add(A, 'c03', 'Erst das Gesamtbild. Vom Brutto gehen vier Sozialversicherungen a
     dict(type='waterfall', title='GEHALT 3.000 € · KLASSE I', width=1100, decimals=2, basis=BASIS_GEHALT, items=[dict(label='Brutto', value=3000, kind='start'), dict(label='Rentenversicherung', value=n3['sv_rv'], kind='minus'),
       dict(label='Arbeitslosenversicherung', value=n3['sv_av'], kind='minus'), dict(label='Krankenversicherung', value=n3['sv_kv'], kind='minus'), dict(label='Pflegeversicherung', value=n3['sv_pv'], kind='minus'),
       dict(label='Lohnsteuer', value=n3['lohnsteuer'], kind='minus'), dict(label='NETTO', value=n3['netto'], kind='total')]), 'Die Abrechnung im Überblick')
-add(A, 'c04', 'Zusammen sind das 935 Euro, also 31,2 Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro.',
-    dict(type='bars', title='Wohin die 935 € gehen', suffix=' €', decimals=2, items=[dict(label='Sozialversicherung', value=n3['sv_summe'], highlight=True), dict(label='Lohnsteuer', value=n3['lohnsteuer'])]))
+add(A, 'c04', 'Zusammen sind das 946 Euro, also 31,5 Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro.',
+    dict(type='bars', title='Wohin die 946 € gehen', suffix=' €', decimals=2, items=[dict(label='Sozialversicherung', value=n3['sv_summe'], highlight=True), dict(label='Lohnsteuer', value=n3['lohnsteuer'])]))
 add(A, 'c05', 'Fangen wir mit der Sozialversicherung an. Das Prinzip: Für jede Versicherung gibt es einen Beitragssatz, und den teilen sich meist du und dein Arbeitgeber zur Hälfte.',
     dict(type='chapter', no=1, title='Sozialversicherung'), 'Kapitel 1: Sozialversicherung')
 add(A, 'c06', 'Rentenversicherung: 18,6 Prozent, deine Hälfte sind 9,3 Prozent, also 279 Euro. Arbeitslosenversicherung: 2,6 Prozent, deine Hälfte 1,3 Prozent, 39 Euro.',
@@ -47,23 +47,23 @@ add(A, 'c10', 'Und das Geld ist nicht einfach weg: Daraus entstehen Rentenpunkte
     dict(type='list', title='Was du dafür bekommst', items=['Rentenansprüche', 'Kranken- & Pflegeschutz', 'Arbeitslosengeld-Anspruch']))
 add(A, 'c11', 'Jetzt zur Lohnsteuer. Sie ist komplizierter, weil sie nicht einfach ein Prozentsatz vom Brutto ist.',
     dict(type='chapter', no=2, title='Lohnsteuer'), 'Kapitel 2: Lohnsteuer')
-add(A, 'c12', 'Zuerst wird vom Jahresbrutto einiges abgezogen: 1.230 Euro Arbeitnehmer-Pauschbetrag, 36 Euro Sonderausgaben-Pauschale und die sogenannte Vorsorgepauschale. Die bildet deine Sozialbeiträge ab, hier 7.722 Euro.',
+add(A, 'c12', 'Zuerst wird vom Jahresbrutto einiges abgezogen: 1.230 Euro Arbeitnehmer-Pauschbetrag, 36 Euro Sonderausgaben-Pauschale und die sogenannte Vorsorgepauschale. Die bildet deine Sozialbeiträge ab, hier 7.254 Euro. Die Arbeitslosenversicherung zählt dabei nur bis zu einer Höchstgrenze mit.',
     dict(type='waterfall', title='VOM BRUTTO ZUM STEUERPFLICHTIGEN', width=1100, basis='Modell Lohnsteuerabzug 2026 (vereinfacht) · Vorsorgepauschale inkl. AV ab 2026 [PRÜFEN Details]', items=[
       dict(label='Jahresbrutto', value=36000, kind='start'), dict(label='Arbeitnehmer-Pauschbetrag', value=1230, kind='minus'), dict(label='Sonderausgaben-Pauschale', value=36, kind='minus'),
       dict(label='Vorsorgepauschale', value=n3['vorsorgepauschale'], kind='minus'), dict(label='zu versteuern', value=n3['zve_jahr'], kind='total')]))
-add(A, 'c13', 'Auf diese 27.012 Euro wird der Einkommensteuertarif angewendet. Die ersten 12.348 Euro, der Grundfreibetrag, sind steuerfrei. Das sind gut 1.000 Euro im Monat.',
+add(A, 'c13', 'Auf diese 27.480 Euro wird der Einkommensteuertarif angewendet. Die ersten 12.348 Euro, der Grundfreibetrag, sind steuerfrei. Das sind gut 1.000 Euro im Monat.',
     dict(type='compare', left=dict(label='zu versteuern (Jahr)', value=n3['zve_jahr'], suffix=' €'), right=dict(label='davon steuerfrei', value=12348, suffix=' €', dark=True), delta='Grundfreibetrag 2026', deltaTone='plus'))
 add(A, 'c14', 'Danach steigt der Steuersatz stufenlos, von 14 Prozent bis 42 Prozent. Wichtig sind zwei Kurven: der Grenzsteuersatz, also die Steuer auf den nächsten Euro, und der Durchschnittssteuersatz auf alles.',
     dict(type='line', title='Steuersatz nach zu versteuerndem Einkommen', unit='', yFormat='pct', yMax=45, xTicks=[10000, 30000, 50000, 70000, 90000], xFormat='{x}', xLabel='zu versteuerndes Einkommen (€/Jahr)', basis='§ 32a EStG 2026 · ohne Soli',
          series=[dict(name='Grenzsteuersatz', color='minus', points=L1['kurve_grenz']), dict(name='Durchschnitt', color='plus', points=L1['kurve_avg'])]))
-add(A, 'c15', f"In unserem Beispiel liegt der Grenzsteuersatz bei 27 Prozent. Der Durchschnitt aber nur bei 12,6 Prozent: 3.390 Euro Steuer im Jahr, also 282,50 Euro im Monat.",
+add(A, 'c15', f"In unserem Beispiel liegt der Grenzsteuersatz bei 27 Prozent. Der Durchschnitt aber nur bei 12,8 Prozent: 3.517 Euro Steuer im Jahr, also gut 293 Euro im Monat.",
     dict(type='steps', title='Lohnsteuer bei 3.000 €', basis='Modell, weicht vom amtlichen Programmablaufplan um wenige Euro ab', lines=[dict(t='zu versteuern', v=eur(n3['zve_jahr'])), dict(t='Steuer laut Tarif (Jahr)', v=eur(n3['est_jahr'])), dict(t='÷ 12 Monate', v=eur(n3['lohnsteuer'], 2), total=True, tone='minus'), dict(t='Durchschnitt auf zvE', v=f"{de(n3['durchschnittsteuersatz_zve'],1)} %")]))
 add(A, 'c16', 'Genau diese Lücke zwischen Grenz- und Durchschnittssteuersatz erklärt gleich zwei Mythen. Aber vorher: Wie sieht das bei anderen Gehältern aus?',
     dict(type='title', title='Grenzsteuersatz ≠ Durchschnittssteuersatz', size=84, note='merken – kommt gleich wieder'))
-add(A, 'c17', 'Vier Beispiele. Ein Azubi mit 1.100 Euro zahlt keine Lohnsteuer, weil er unter dem Grundfreibetrag bleibt. Ihm bleiben 867,35 Euro. Bei 2.000 Euro bleiben 1.483, bei 3.000 bleiben 2.065, bei 4.000 sind es 2.621 Euro.',
+add(A, 'c17', 'Vier Beispiele. Ein Azubi mit 1.100 Euro zahlt keine Lohnsteuer, weil er unter dem Grundfreibetrag bleibt. Ihm bleiben 867,35 Euro. Bei 2.000 Euro bleiben 1.477, bei 3.000 bleiben 2.054, bei 4.000 sind es 2.606 Euro.',
     dict(type='bars', title='Netto im Vergleich (Klasse I)', suffix=' €', decimals=2, basis='1.100 €: Azubi unter 23 (kein Kinderlos-Zuschlag) · übrige: kinderlos ab 23', items=[
       dict(label='1.100 € brutto', value=n1['netto']), dict(label='2.000 € brutto', value=n2['netto']), dict(label='3.000 € brutto', value=n3['netto'], highlight=True), dict(label='4.000 € brutto', value=n4['netto'])]), 'Kapitel 3: 1.100 bis 4.000 € im Vergleich')
-add(A, 'c18', f"Die Abzugsquote steigt mit dem Gehalt: von 21 Prozent beim Azubi über 25,9 und 31,2 bis 34,5 Prozent bei 4.000 Euro. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich.",
+add(A, 'c18', f"Die Abzugsquote steigt mit dem Gehalt: von 21 Prozent beim Azubi über 26,2 und 31,5 bis 34,9 Prozent bei 4.000 Euro. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich.",
     dict(type='bars', title='Abzüge in % vom Brutto', suffix=' %', decimals=1, max=40, items=[dict(label='1.100 €', value=round((1100 - n1['netto']) / 1100 * 100, 1)), dict(label='2.000 €', value=round((2000 - n2['netto']) / 2000 * 100, 1)),
       dict(label='3.000 €', value=round((3000 - n3['netto']) / 3000 * 100, 1), highlight=True), dict(label='4.000 €', value=round((4000 - n4['netto']) / 4000 * 100, 1))]))
 add(A, 'c19', 'Jetzt die andere Seite. Dein Arbeitgeber zahlt auf dein Brutto noch einmal seinen Anteil obendrauf.',
@@ -72,24 +72,24 @@ add(A, 'c20', 'Rente 279, Krankenversicherung 262,50, Pflege 54, Arbeitslosenver
     dict(type='waterfall', title='ARBEITGEBER-KOSTEN', width=1100, decimals=2, basis='2026 · ohne Umlagen U1–U3, Insolvenzgeld, Unfallversicherung', items=[dict(label='Dein Brutto', value=3000, kind='start'),
       dict(label='+ Rente (AG)', value=ag['rv'], kind='plus'), dict(label='+ Kranken (AG)', value=ag['kv'], kind='plus'), dict(label='+ Pflege (AG)', value=ag['pv'], kind='plus'), dict(label='+ Arbeitslos (AG)', value=ag['av'], kind='plus'),
       dict(label='Kosten gesamt', value=3000 + ag['summe'], kind='total')]))
-add(A, 'c21', 'Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat. Bei dir kommen 2.065 an. Von jedem Euro, den du kostest, landen rund 57 Cent auf deinem Konto.',
+add(A, 'c21', 'Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat. Bei dir kommen 2.054 an. Von jedem Euro, den du kostest, landen rund 57 Cent auf deinem Konto.',
     dict(type='compare', left=dict(label='Kosten Arbeitgeber', value=3000 + ag['summe'], decimals=2, suffix=' €'), right=dict(label='bei dir netto', value=n3['netto'], suffix=' €', dark=True), delta='≈ 57 Cent pro Euro', deltaTone='minus'))
 add(A, 'c22', 'Zwei Mythen, die du sicher schon gehört hast.',
     dict(type='chapter', no=5, title='Zwei Gehalts-Mythen'), 'Kapitel 5: Zwei Mythen')
 g = L1['grenz_3000_3100']
-add(A, 'c23', f"Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir 56,83 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.",
+add(A, 'c23', f"Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir gut 56 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.",
     dict(type='myth', no='#1', myth='Mit einer Gehaltserhöhung hast du weniger Netto.', verdict='FALSCH', fact=f"+100 € brutto = +{eur(g['plus_netto'],2)} netto", note='Ausnahme: wegfallende Sozialleistungen'), None)
 w = Z['S06']
-add(A, 'c24', 'Mythos zwei: Weihnachtsgeld wird fast komplett weggesteuert. Auch falsch. Von 1.500 Euro bleiben 851,75 Euro. Es fühlt sich nur nach mehr an, weil auf die Einmalzahlung dein Grenzsteuersatz wirkt, nicht dein Durchschnitt.',
-    dict(type='myth', no='#2', myth='Weihnachtsgeld wird fast komplett weggesteuert.', verdict='FALSCH', fact=f"Von 1.500 € bleiben {eur(w['netto'],2)} ({de(w['netto_quote'],0)} %)"))
+add(A, 'c24', 'Mythos zwei: Weihnachtsgeld wird höher besteuert. Halb wahr. Von 1.500 Euro bleiben rund 844 Euro. Auf die Einmalzahlung wirkt die Progression wie auf jeden zusätzlichen Euro, hier 22 Prozent Lohnsteuer statt knapp 10 im Durchschnitt. Einen Sondertarif gibt es aber nicht.',
+    dict(type='myth', no='#2', myth='Weihnachtsgeld wird höher besteuert.', verdict='HALB WAHR', fact=f"Von 1.500 € bleiben {eur(w['netto'],2)} ({de(w['netto_quote'],0)} %)"))
 add(A, 'c25', 'Zum Schluss: Was ändert sich ab Januar 2027? Hier trennen wir sauber zwischen beschlossen und geplant. Stand dieses Videos ist der 9. Dezember 2026.',
     dict(type='chapter', no=6, title='2027: fest oder geplant?'), 'Kapitel 6: 2027 – fest oder geplant?')
 add(A, 'c26', 'Fest sind: Der Mindestlohn steigt auf 14,60 Euro, die Minijob-Grenze auf 633 Euro. Die Beitragsbemessungsgrenzen steigen, in der Rentenversicherung auf 8.850 Euro im Monat. Das betrifft nur Gutverdiener.',
     dict(type='list', title='Beschlossen', items=['Mindestlohn 14,60 € (statt 13,90 €)', 'Minijob-Grenze 633 € (statt 603 €)', 'BBG Rente 8.850 €/Monat (statt 8.450 €)', 'BBG Kranken 6.375 €/Monat (laut Bericht)']))
 add(A, 'c27', 'Geplant, aber noch nicht beschlossen: eine Einkommensteuerreform mit höherem Grundfreibetrag von 12.564 Euro und ein höherer Pflegezuschlag für Kinderlose. Kommt die Reform nicht, gilt der Tarif von 2026 weiter, und unsere Rechnung bleibt die Basis.',
     dict(type='list', title='Nur geplant (Stand 09.12.2026)', items=['Grundfreibetrag 12.564 € (Entwurf)', 'AN-Pauschbetrag 1.430 € (Entwurf)', 'Pflege-Kinderlosenzuschlag 0,9 % (Entwurf)'], note='vor Upload Stand prüfen'))
-add(A, 'c28', 'Zusammengefasst: Von 3.000 Euro brutto bleiben 2.065. Rund 70 Prozent der Abzüge sind Sozialversicherung, nur 30 Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros.',
-    dict(type='list', title='Merken', items=['3.000 € brutto → 2.065 € netto', '≈ 70 % der Abzüge: Sozialversicherung', 'Höherer Satz nur auf zusätzliche Euros', 'Arbeitgeber zahlt ≈ 21 % obendrauf']), 'Zusammenfassung')
+add(A, 'c28', 'Zusammengefasst: Von 3.000 Euro brutto bleiben 2.054. Rund 70 Prozent der Abzüge sind Sozialversicherung, nur 30 Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros.',
+    dict(type='list', title='Merken', items=['3.000 € brutto → 2.054 € netto', '≈ 70 % der Abzüge: Sozialversicherung', 'Höherer Satz nur auf zusätzliche Euros', 'Arbeitgeber zahlt ≈ 21 % obendrauf']), 'Zusammenfassung')
 add(A, 'c29', 'Deine eigene Zahl kannst du mit dem offiziellen Abgabenrechner des Finanzministeriums prüfen. Alle Quellen und unseren Rechenweg findest du in der Beschreibung.',
     dict(type='sources', lines=['§ 32a EStG (Tarif 2026)', 'Beitragssätze SV 2026 (DRV, GKV-Spitzenverband)', 'SV-Rechengrößen 2027 (laut DRV-Bericht)', 'Eigene Modellrechnung, Rechenweg in der Beschreibung', 'Keine Steuerberatung · Beispielrechnung']))
 add(A, 'c30', 'Welche Zeile auf deinem Gehaltszettel hat dich am meisten überrascht? Schreib es in die Kommentare. Im nächsten Video rechnen wir nach, was aus 100 Euro im Monat wirklich wird.',
