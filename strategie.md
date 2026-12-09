@@ -26,19 +26,20 @@ Für neue Kanäle: 1.000 Abos plus **8.000 Wiedergabestunden in 365 Tagen** oder
 | Haushalt/Sparquote/Fixkosten | 6 | 5 | 7 | 8 | 5 | 9 | 7 | 47 |
 | „Deutschland in Zahlen“ (Geld) | 5 | 7 | 10 | 6 | 4 | 9 | 6 | 47 |
 
-Hinweis: In der Recherche ergibt eine **gewichtete** Summe (Nachfrage und Monetarisierung doppelt) eine andere Reihenfolge: Brutto-Netto 70, ETF 68, Nachgerechnet 62. Das spricht gegen eine reine Format-Wahl. Deshalb verbindet die Entscheidung unten das Format mit dem Brutto-Netto-Thema.
+Gewichtete Rechnung zur Kontrolle (Nachfrage und Monetarisierung doppelt; Brutto-Netto mit der korrigierten Nachfrage 8): **ETF 68, Brutto-Netto 66, Kaufkraft 66, Nachgerechnet 62**. ETF liegt also gewichtet vorn, hat aber die schlechtesten Werte bei Wettbewerb (2) und Risiko (4). Für einen neuen gesichtslosen Kanal ohne Reputation ist das der falsche Einstieg. Wir nehmen deshalb die zwei gleichauf folgenden Themen mit gutem Wettbewerbs- und Risikoprofil und verbinden sie mit dem Format.
 
 ### Entscheidung: EIN Winkel
 **Positionierung: „Wir rechnen nach, was dir über Geld erzählt wird.“** Format vor Thema.
 Kern ist das Format **„Nachgerechnet“**: Behauptung → Annahme → Ergebnis → Quelle. Die Themen sind Säulen, die das Format trägt.
-- **Säulen (Rangfolge):**
-  1. Gehalt & Steuern: Brutto-Netto, Abzüge, Weihnachtsgeld, Minijob.
-  2. Kaufkraft im Alltag der Zielgruppe: Mindestlohn, Warenkorb seit 2020, Inflation. Keine DM-Nostalgie.
-  3. Zinseszins-Mathematik als Baustein: Zeit, Rate, Verdopplung. Keine Produkte, keine Strategien, keine Aufforderung „spar jetzt in X“.
-  4. Mythen & Spar-Fehler: nur Behauptungen widerlegen, nie Personen.
+- **3 Säulen (Rangfolge):**
+  1. **Gehalt & Steuern:** Brutto-Netto (auch Azubi-Gehalt um 1.100 €), Abzüge, Weihnachtsgeld, Minijob.
+  2. **Kaufkraft & Sparen:** Inflation im Alltag der Zielgruppe (Mindestlohn, Warenkorb seit 2020). Zinseszins dient hier nur als Werkzeug: Zeit, Rate, Verdopplung, immer als „Modellwert“, nie „Depot“, keine Produkte.
+  3. **Mythen & Spar-Fehler:** Behauptungen widerlegen, nie Personen.
 - **Zielgruppe:** 18–30, Deutschland. Azubis, Studierende, erste Vollzeitstelle. Laut Postbank (10/2025) informieren sich 76 % der 18–34-Jährigen über Finanzthemen. Laut IU (2025) sagen 21 % der Gen Z, dass Social Media ihre Finanzentscheidungen beeinflusst, bei Gen X sind es 10 % [PRÜFEN: Originalstudie].
-- **Warum:** Brutto-Netto liegt gewichtet vorn, Kaufkraft ungewichtet. Beide sind code-tauglich und tragen das Format. „Nachgerechnet“ grenzt den Kanal von Meinungs-Finfluencern ab. Mit dem Förderende des VZ-NRW-„Faktencheck Finanzen“ wird ein formatnaher Platz frei. Das Risiko ist mittel (Matrix 7), nicht null, und Rechenfehler wären fatal. Deshalb rechnet jede Folge im Code (`scripts/calc/finanz.py`), und vor jedem Upload läuft ein unabhängiger Nachrechen-Check.
-- **Shorts vs. Langvideo:** Ein Short zeigt Behauptung, Ergebnis und höchstens EINE Rechenzeile. Der vollständige Rechenweg steht im angepinnten Kommentar und im Langvideo.
+- **Warum:** Brutto-Netto liegt gewichtet vorn, Kaufkraft ungewichtet. Beide sind code-tauglich und tragen das Format. „Nachgerechnet“ grenzt den Kanal von Meinungs-Finfluencern ab. Mythen-Checks gibt es schon (VZ NRW, Finanztip), deren Videos bleiben online. **Unser Unterschied:** Jede Folge hat einen offenen Rechenweg mit Quelle, dazu Zuschauer-Einsendungen von Behauptungen („Rechnet das nach!“). Eingesendet werden nur allgemeine Behauptungen, nie persönliche Steuerfälle. Das Risiko ist mittel (Matrix 7), nicht null, und Rechenfehler wären fatal. Deshalb rechnet jede Folge im Code (`scripts/calc/finanz.py`), und vor jedem Upload läuft ein unabhängiger Nachrechen-Check.
+- **Shorts vs. Langvideo:** Ein Short zeigt Behauptung, Ergebnis und höchstens EINE Rechenzeile. Der vollständige Rechenweg steht auf YouTube im angepinnten Kommentar und im Langvideo (Short per „Ähnliches Video“ verknüpft). Auf TikTok und Instagram erscheint er zusätzlich als **Foto-Karussell** (Rechenweg-Karte als Bild, siehe Phase 7).
+- **Hook-Bank:** Jeder Short beginnt mit einer Zahl oder einer verbreiteten Behauptung plus Widerspruch. Laufend gesammelt aus Kommentaren und „Stimmt es, dass…“-Suchen (`docs/hook-bank.md`).
+- **Sprechtempo:** A/B-Test mit 2 Tempi (ca. 150 vs. 170 Wörter/Min.) in Woche 3/4.
 - **Bewusst NICHT:** Einzelaktien, Krypto, Broker-Vergleiche, Trading, Kursprognosen. Gründe: MAR Art. 20, KWG und harte Konkurrenz.
 - **Später:** Österreich und Schweiz als eigene Reihe, weil dort anderes Steuerrecht gilt. Zum Start nur Deutschland, das steht auch im Profil.
 - **Taktung:** 6 Shorts + 1 Langvideo pro Woche sind fest vorgegeben. Der Kritiker riet zu 3–4 Shorts. Das prüft die Entscheidungsregel nach 2 Wochen (Phase 3).
@@ -104,7 +105,9 @@ Alternativen:
 | Textmarker | #FFE14D | Untertitel-Hinterlegung, Ergebnisse, Akzent |
 | Minus | #D7261E | Abzüge, Verluste, „FALSCH“ |
 | Plus | #0B7A4B | Wachstum, „STIMMT“ |
-| Nacht | #141414 | dunkle Serien |
+| Nacht | #141414 | Gehalts-Bon-Tisch |
+| Akten-Rot | #9E1B16 | Mythos-Akte-Fläche |
+| Manila | #EAD9B0 | Aktenmappe |
 
 ### Schriften (alle SIL Open Font License, lokal eingebunden)
 - **Archivo** (variabel, breit 108–120 %): Titel und große Zahlen
@@ -133,7 +136,15 @@ Alternativen:
 | **3 · Damals vs. Heute** | Textmarker-Gelb | zwei Preisschilder mit Loch und Faden, Untertitel schwarz mit gelber Schrift | Vorher/Nachher-Schilder, Balken | Kaufkraft, Inflation, Mindestlohn |
 | **4 · Mythos-Akte** | Akten-Rot (#9E1B16) | beige Aktenmappe mit Reiter, Stempel quer | Mythos-Zitat → Stempel FALSCH/STIMMT/JEIN → Fakt | Spar-Fehler, virale Behauptungen |
 
-**Gemeinsame Markenzeichen:**
+**Markenkern = drei Objekte:** Kassenbon, Preisschild, Aktenmappe. Karopapier ist nur die Nebenfläche für Kurven.
+**Der Rotstift korrigiert nur Behauptungen, nie den Zuschauer.**
+
+**Gemeinsame Markenzeichen (in jedem Bild):**
+- Gelber Textmarker-Untertitel. Auf gelbem Grund bekommt er einen schwarzen Rand.
+- Hook-Satz als erste Zeile in Sekunde 0, mindestens 80 px.
+- **Annahmen-Zeile** in jeder Rechen-Grafik (Jahr, Steuerklasse, Zinssatz, „keine Garantie“).
+- Die Fakt-Karte der Mythos-Akte zeigt immer eine Ergebnis-Zahl.
+- Weitere Elemente:
 - Kopfzeile „NACHGERECHNET“
 - in jeder Folge mindestens eine **Rotstift-Randnotiz** (Caveat), z. B. die Annahme
 - Textmarker-Untertitel mit unruhiger Kante
@@ -162,29 +173,31 @@ Alternativen:
 
 Starttermin (Annahme): **Montag, 14.12.2026**. Maschinenlesbar: `plan.csv`.
 
-| # | Datum | Serie | Thema | Hook | Ziel | YT / TT / IG | Langvideo-Bezug |
+| # | Datum | Serie | Thema | Hook | Hook-Typ | YT / TT / IG | Funnel |
 |---|---|---|---|---|---|---|---|
-| S01 | Mo 14.12. | Gehalts-Bon | Brutto-Netto bei 3.000 € (2026, SK I) | Von 3.000 € brutto bleiben dir 2.065 €. | Reichweite + Teaser LV1 | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 |
-| S02 | Di 15.12. | Mythos-Akte | Mythos: Gehaltserhöhung → weniger Netto | Mehr Brutto, weniger Netto? Nachgerechnet. | Kommentare/Diskussion | 17:00 / 18:30 / 19:30 | – |
-| S03 | Mi 16.12. | Damals vs. Heute | Mindestlohn 2015 vs. 2025, nominal vs. real | Mindestlohn plus 51 %? Real ist es weniger. | Teilen/Speichern | 17:00 / 18:30 / 19:30 | – |
-| S04 | Do 17.12. | Zinseszins-Uhr | Start mit 25 vs. 35 (Modell 100 €/Monat bis 67) | Zehn Jahre später starten kostet dich so viel. | Speichern + Abos | 17:00 / 18:30 / 19:30 | Teaser LV2 |
-| S05 | Fr 18.12. | Gehalts-Bon | Arbeitgeberkosten vs. Netto bei 3.000 € | Du kostest deinen Arbeitgeber mehr als dein Brutto. | Reichweite + Teaser LV1 | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 |
-| S06 | Sa 19.12. | Mythos-Akte | Weihnachtsgeld: Wie viel bleibt? (Einmalzahlung 1.500 €) | „Weihnachtsgeld wird fast komplett weggesteuert.“ | Saison-Reichweite | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
-| LV1 | So 20.12. | Gehalts-Bon + Mythos | Brutto-Netto 2026 komplett nachgerechnet (2.000/3.000/4.000 €, Ausblick 2027) | Von deinem Gehalt verschwinden ein Drittel – hier ist jeder Euro. | Wiedergabezeit + Abos | 10:00 / – / – | Hauptvideo Woche 1 |
-| S07 | Mo 21.12. | Zinseszins-Uhr | 100 € im Monat, 40 Jahre (Modell 5 % p. a.) | 100 € im Monat. 40 Jahre. Das Modell. | Teaser LV2 | 19:00 / 20:00 / 20:30 | Verwandtes Video → LV2 |
-| S08 | Di 22.12. | Damals vs. Heute | Kaufkraft 1.000 € von 2020 in Preisen von 2025 | Deine 1.000 € von 2020 sind heute 820 € wert. | Reichweite | 19:00 / 20:00 / 20:30 | – |
-| S09 | Mi 23.12. | Mythos-Akte | Mythos: Sparen lohnt sich erst ab viel Geld | „Mit 25 € im Monat bringt Sparen nichts.“ | Kommentare + Teaser LV2 | 19:00 / 20:00 / 20:30 | Verwandtes Video → LV2 |
-| S10 | Do 24.12. | Gehalts-Bon | Minijob-Grenze 2027: warum genau 633 € | Warum ist die Minijob-Grenze genau 633 €? | Evergreen/Suche | 11:00 / 12:00 / 12:30 | – |
-| S11 | Fr 25.12. | Zinseszins-Uhr | 72er-Regel: Verdopplung und Halbierung der Kaufkraft | Wann ist dein Geld nur noch halb so viel wert? | Speichern | 15:00 / 16:00 / 16:30 | Teaser LV2 |
-| S12 | Sa 26.12. | Gehalts-Bon | Was 2027 auf dem Gehaltszettel ändert: fest vs. geplant | Ab Januar ändert sich dein Gehaltszettel. | Saison-Reichweite | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
-| LV2 | So 27.12. | Zinseszins-Uhr + Damals vs. Heute | 100 € im Monat sparen: Zinseszins, Inflation, Steuern ehrlich nachgerechnet | 100 € im Monat – und was nach Inflation und Steuern wirklich bleibt. | Wiedergabezeit + Abos | 10:00 / – / – | Hauptvideo Woche 2 |
+| S01 | Mo 14.12. | Gehalts-Bon | Brutto-Netto bei 3.000 € (2026, SK I) | Von 3.000 € brutto bleiben dir 2.065 €. | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: Verwandtes Video → LV1 |
+| S02 | Di 15.12. | Mythos-Akte | Mythos: Gehaltserhöhung → weniger Netto | „Mehr Brutto bringt weniger Netto.“ Nachgerechnet. | Behauptung | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
+| S03 | Mi 16.12. | Damals vs. Heute | Mindestlohn 2015 vs. 2025 (letzter Jahreswert): nominal vs. real | Mindestlohn plus 51 %? Real nur plus 17 %. | Vergleich | 17:00 / 18:30 / 19:30 | – |
+| S04 | Do 17.12. | Zinseszins-Uhr | „Später anfangen ist egal“: Start 25 vs. 35 (Modell 50 €/Monat, 5 %) | „Zehn Jahre später anfangen ist egal.“ 36.777 € Unterschied. | Behauptung+Zahl | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
+| S05 | Fr 18.12. | Gehalts-Bon | Azubi-Netto: 1.100 € brutto (unter 23, SK I) | Von 1.100 € Azubi-Gehalt bleiben 867,35 €. | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
+| S06 | Sa 19.12. | Mythos-Akte | Weihnachtsgeld 1.500 €: wie viel bleibt? | „Weihnachtsgeld wird fast komplett weggesteuert.“ | Behauptung | 11:00 / 12:00 / 12:30 | nach LV1-Upload: → LV1 |
+| LV1 | So 20.12. | Gehalts-Bon + Mythos-Akte | Brutto-Netto nachgerechnet: 1.100 / 2.000 / 3.000 / 4.000 € – plus was 2027 feststeht | Von 3.000 € brutto kommen 2.065 € an. Hier ist jeder Euro. | Zahl | 10:00 / – / – | Hauptvideo Woche 1 |
+| S07 | Mo 21.12. | Zinseszins-Uhr | 100 € im Monat, 40 Jahre: 2 % vs. 5 % (Modell) | 48.000 € eingezahlt, 148.252 € im Modell? | Zahl+Frage | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 (bis LV2 online), dann → LV2 |
+| S08 | Di 22.12. | Damals vs. Heute | Kaufkraft 1.000 € von 2020, Stand 2025 | Deine 1.000 € von 2020 sind nur noch 820 € wert. | Zahl | 17:00 / 18:30 / 19:30 | – |
+| S09 | Mi 23.12. | Mythos-Akte | Mythos: Mit 25 € im Monat bringt Sparen nichts | „Mit 25 € im Monat bringt Sparen nichts.“ | Behauptung | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
+| S10 | Do 24.12. | Damals vs. Heute | Geldgeschenk: 50 € von 2015 in Preisen von 2025 | Dein 50-€-Geschenk von 2015 wäre heute 64,50 €. | Zahl | 11:00 / 12:00 / 12:30 | – |
+| S11 | Fr 25.12. | Zinseszins-Uhr | 72er-Regel: Halbierung der Kaufkraft bei Inflation | „Inflation von 2,6 % ist harmlos.“ Halbierung in 27 Jahren. | Behauptung+Zahl | 11:00 / 12:00 / 12:30 | nach LV2-Upload: → LV2 |
+| S12 | Sa 26.12. | Gehalts-Bon | Ab Januar: Minijob 633 €, Mindestlohn 14,60 € (fest) – Steuerreform (Stand prüfen) | Ab Januar: 30 € mehr im Minijob. | Zahl | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
+| LV2 | So 27.12. | Zinseszins-Uhr + Damals vs. Heute | 100 € im Monat sparen: Zinseszins, Inflation, Steuern ehrlich nachgerechnet | „100 € im Monat machen dich reich.“ Wir rechnen nach. | Behauptung | 10:00 / – / – | Hauptvideo Woche 2 |
 
-**Rotation:** Keine zwei Shorts derselben Serie hintereinander. Die Hook-Typen wechseln: Zahl (S01, S04, S08), Behauptung (S02, S06, S09), Frage (S10, S11), Vergleich (S03, S05, S07, S12).
+Plattformen: Shorts auf YouTube Shorts, TikTok und IG Reels; Langvideos auf YouTube. Länge der Shorts: **30–45 s**. Langvideos: 9–11 min.
 
-### Uhrzeiten = Hypothesen (A/B)
-- **Woche 1** werktags: YouTube 17:00, TikTok 18:30, Instagram 19:30. **Woche 2** (Feiertagswoche) werktags: 19:00 / 20:00 / 20:30. Samstag und Feiertage: Vormittag/Mittag.
-- Langvideo sonntags 10:00 (YouTube). Am Sonntagabend ein Community-Post mit Link zum Langvideo.
-- Auswertung: Aufrufe nach 24 h je Zeitfenster vergleichen. Die Weihnachtswoche verzerrt die Daten, deshalb erst nach Woche 3/4 festlegen.
+**Rotation:** Keine zwei Shorts derselben Serie hintereinander. Jede Serie läuft 3× in 2 Wochen. Zielgruppen-Beispiele: Azubi (S05), Mindestlohn (S03, S12), Geldgeschenk (S10).
+**Funnel-To-do:** Ein Langvideo existiert erst ab Sonntag. In der YouTube-App wird das „Verwandte Video“ der Shorts **nach** dem jeweiligen LV-Upload nachgetragen (Checkliste Phase 8).
+**Bewusste Abweichung von der Kritik:** „Was ändert sich 2027“ wird kein eigenes Langvideo am 27.12. Die Einkommensteuerreform 2027 ist mit Stand 09.12.2026 nicht beschlossen, ein Video darauf könnte beim Upload schon falsch sein. Stattdessen gibt es in LV1 ein Kapitel „Was 2027 sicher feststeht“ und S12. Ohne Reform gilt der Tarif 2026 einfach weiter, die 2026-Rechnung bleibt dann die Basis.
+
+### Uhrzeiten
+Wochen 1–4 **fest**: werktags YouTube 17:00, TikTok 18:30, Instagram 19:30. Samstags und an Feiertagen 11:00 / 12:00 / 12:30. Langvideo sonntags 10:00. Bei n = 6 und den Feiertagen wäre ein A/B-Test nicht auswertbar. Der **Uhrzeit-Test startet ab Woche 5**, abwechselnd früh (12:00) und spät (19:00), je 2 Wochen.
 
 ### Hashtag-Sets (max. 5 pro Post; die Plattformen gewichten wenige, passende Tags höher)
 | Set | TikTok / Instagram | YouTube Shorts |
@@ -204,24 +217,24 @@ Starttermin (Annahme): **Montag, 14.12.2026**. Maschinenlesbar: `plan.csv`.
 ### Kennzahlen fürs Wochen-Review (jeden Sonntag, Vorlage in `upload/wochen-review.md`)
 | Kennzahl | Wo | Zielwert Woche 1–2 (Hypothese) |
 |---|---|---|
-| Ø Sehdauer in % (Shorts) | YT Studio / TikTok Analytics | ≥ 70 % |
+| Ø Sehdauer in % (Shorts) | YT Studio / TikTok Analytics | ≥ 60 % |
 | Abbruchsekunde (Bindungskurve) | YT Studio | erster Einbruch nicht vor Sekunde 3 |
 | „Weiterwischen“-Anteil / Angesehen vs. Weggewischt | YT Studio (Shorts) | ≥ 60 % angesehen |
-| Abos pro 1.000 Aufrufe je Short | YT Studio | ≥ 2 |
+| Abos pro 1.000 Aufrufe je Short | YT Studio | ≥ 1 |
 | Klicks auf „Verwandtes Video“ → Langvideo | YT Studio (Traffic-Quellen des LV) | messbar > 0, Trend |
 | Langvideo: Ø Wiedergabedauer, CTR | YT Studio | ≥ 35 % / ≥ 4 % |
 | Speichern + Teilen pro Short | TikTok/IG | Vergleich der Serien |
 Auswertung je **Hook-Typ, Serie, Uhrzeit**: Welche Kombination hat die beste Sehdauer und die meisten Abos pro 1.000 Aufrufe?
 
-### Entscheidungsregel nach 2 Wochen
-Vergleich der Abos pro Woche und der Klicks aufs Langvideo, Woche 3 mit 4 Shorts gegen Woche 4 mit 6 Shorts (gleiche Uhrzeiten, ähnliche Themen):
-- Bringen 6 Shorts **weniger als 20 % mehr** Abos und LV-Klicks als 4 Shorts, oder sinkt die Ø Sehdauer pro Short um mehr als 5 Prozentpunkte, geht es auf **4 Shorts/Woche** zurück. Die freie Zeit fließt dann ins Langvideo.
-- Sonst bleibt es bei 6.
+### Entscheidungsregel 4 vs. 6 Shorts
+Woche 1–2 laufen fest mit 6 Shorts (Vorgabe). Danach wird im **Wechsel** getestet, damit Saison und Wachstum nicht verzerren: **W3: 4 · W4: 6 · W5: 4 · W6: 6**.
+- Verglichen wird der **Median** von „Abos pro Short“ und „Klicks aufs Langvideo pro Woche“, Wochen mit 4 gegen Wochen mit 6. Shorts mit mehr als dem 3-fachen Median (Viral-Ausreißer) fallen raus.
+- Zwischenblick nach W4, Entscheidung nach W6. Bringen 6 Shorts pro Woche **weniger als 20 % mehr** Abos und LV-Klicks als 4, oder sinkt die Ø-Sehdauer pro Short um mehr als 5 Prozentpunkte: auf **4/Woche** reduzieren und die Zeit ins Langvideo stecken.
 
 ### Plan Woche 3–4 (28.12.2026–10.01.2027)
 | Woche | Langvideo (So) | Shorts (Auswahl) | Test |
 |---|---|---|---|
-| 3 (28.12.–03.01.) | **„2027: Was sich bei deinem Geld ändert – nur was fest ist“** (03.01.) | Silvester-Kosten, „Sparvorsatz in Zahlen“, Deutschlandticket 66,80 € pro Jahr, Steuererklärung 2022 Fristende 31.12. [PRÜFEN], Mythos „Steuererklärung lohnt sich nicht“ | **4 Shorts** (Mo, Mi, Fr, Sa) |
+| 3 (28.12.–03.01.) | **„Steuererklärung als Berufseinsteiger: was bringt sie im Schnitt?“** (03.01.; Steuer-Saison Januar) | Silvester-Kosten, „Sparvorsatz in Zahlen“, Deutschlandticket 66,80 € pro Jahr, Steuererklärung 2022 Fristende 31.12. [PRÜFEN], Mythos „Steuererklärung lohnt sich nicht“ | **4 Shorts** (Mo, Mi, Fr, Sa) |
 | 4 (04.–10.01.) | **„Erste Gehaltsabrechnung 2027: Warum dein Netto anders ist“** (10.01.) | Vorabpauschale/Basiszins (sobald BMF veröffentlicht) als Rechnung, Jahresinflation 2026 (Destatis-Termin), Midijob-Rechnung, Mythos „Mit Steuerklasse 1 zahlt man am meisten“ | **6 Shorts** |
 
 ### Backlog (30 Ideen)

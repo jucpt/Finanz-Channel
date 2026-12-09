@@ -54,7 +54,7 @@ export const Compare: React.FC<VProps> = ({v, s, series, format}) => {
   return (
     <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 34 * s}}>
       {v.title && <div style={{fontFamily: F.head, fontWeight: 850, fontSize: 58 * s, color: fg(series), lineHeight: 1.1}}>{v.title}</div>}
-      <div style={{display: 'flex', flexDirection: vertical ? 'column' : 'row', gap: 40 * s}}>
+      <div style={{display: 'flex', flexDirection: vertical ? 'column' : 'row', gap: 40 * s, padding: `0 ${16 * s}px`}}>
         {tag(v.left, 0, a)}{tag(v.right, 1, b)}
       </div>
       {v.delta && <div style={{opacity: d}}><Kicker s={s * 1.25} bg={v.deltaTone === 'plus' ? C.plus : C.minus} color={C.white}>{v.delta}</Kicker></div>}

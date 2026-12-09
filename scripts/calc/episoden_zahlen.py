@@ -1,0 +1,122 @@
+"""Berechnet alle Zahlen fuer S01–S12, LV1, LV2 und schreibt sie nach scripts/calc/zahlen.json.
+Jede Zahl im Skript/Video muss hier entstehen."""
+import json, math
+from finanz import *
+
+Z = {}
+r2 = lambda x: round(x, 2)
+
+# S01: Brutto-Netto 3.000
+n = netto_monat(3000)
+Z['S01'] = {k: r2(v) for k, v in n.items()}
+Z['S01']['abzuege'] = r2(3000 - n['netto'])
+Z['S01']['abzug_quote'] = r2((3000 - n['netto']) / 3000 * 100)
+
+# S02: Mythos mehr Brutto weniger Netto: 3.000 -> 3.100
+n1, n2 = netto_monat(3000), netto_monat(3100)
+Z['S02'] = dict(netto_3000=r2(n1['netto']), netto_3100=r2(n2['netto']), plus_netto=r2(n2['netto'] - n1['netto']),
+               grenzbelastung=r2((100 - (n2['netto'] - n1['netto'])) / 100 * 100))
+
+# S03: Mindestlohn 2015 8,50 vs 2025 12,82, VPI 2015=94,5 2025=121,9
+ml15, ml25 = 8.50, 12.82
+vpi15, vpi25 = 94.5, 121.9
+real15_in_25 = ml15 * vpi25 / vpi15
+Z['S03'] = dict(ml2015=ml15, ml2025=ml25, nominal_plus=r2((ml25 / ml15 - 1) * 100), ml2015_in_preisen_2025=r2(real15_in_25),
+               real_plus=r2((ml25 / real15_in_25 - 1) * 100), preise_plus=r2((vpi25 / vpi15 - 1) * 100))
+
+# S04: Start 25 vs 35 bis 67, 50 €/Monat, 5 %
+a = sparplan(50, 0.05, 42); b = sparplan(50, 0.05, 32)
+Z['S04'] = dict(start25_eingezahlt=a[-1][1], start25_wert=r2(a[-1][2]), start35_eingezahlt=b[-1][1], start35_wert=r2(b[-1][2]),
+               differenz_wert=r2(a[-1][2] - b[-1][2]), differenz_eingezahlt=a[-1][1] - b[-1][1],
+               kurve25=[[j, round(w)] for j, e, w in a], kurve35=[[j + 10, round(w)] for j, e, w in b])
+
+# S05neu: Azubi 1.100 €
+Z['S05_azubi'] = {k: r2(v) for k, v in netto_monat(1100, kinderlos=False).items()}  # unter 23: kein Kinderlosenzuschlag
+Z['S05_azubi']['abzug_quote'] = r2((1100 - netto_monat(1100, kinderlos=False)['netto']) / 1100 * 100)
+Z['S05_azubi']['lst_grenze_hinweis'] = 'Lohnsteuer 0, weil zvE unter Grundfreibetrag'
+Z['S05_azubi']['zve'] = r2(1100 * 12 - 1230 - 36 - vorsorgepauschale_jahr(1100 * 12, kinderlos=False))
+# S10neu: Geldgeschenk 50 € von 2015
+Z['S10_geschenk'] = dict(betrag=50, vpi2015=94.5, vpi2025=121.9, noetig_2025=r2(50 * 121.9 / 94.5), wert_2015er_50_heute=r2(kaufkraft(50, 94.5, 121.9)))
+# S05alt: Arbeitgeberkosten (jetzt in LV1)
+ag = sv_ag(3000)
+Z['S05'] = dict(ag_rv=r2(ag['rv']), ag_av=r2(ag['av']), ag_kv=r2(ag['kv']), ag_pv=r2(ag['pv']), ag_summe=r2(ag['summe']),
+               ag_kosten=r2(3000 + ag['summe']), netto=r2(netto_monat(3000)['netto']),
+               netto_anteil=r2(netto_monat(3000)['netto'] / (3000 + ag['summe']) * 100))
+
+# S06: Weihnachtsgeld 1.500 bei 3.000/Monat (Jahresbrutto 36.000)
+wg = 1500
+lst = sonstiger_bezug_steuer(36000, wg)
+so = soli(lohnsteuer_jahr(36000 + wg)) - soli(lohnsteuer_jahr(36000))
+sv = sv_an(3000 + wg)['summe'] - sv_an(3000)['summe']  # unter BBG -> proportional
+netto_wg = wg - lst - so - sv
+Z['S06_quoten'] = dict(grenz=r2(lst / wg * 100), durchschnitt=r2(lohnsteuer_jahr(36000) / 36000 * 100))
+Z['S06'] = dict(weihnachtsgeld=wg, lohnsteuer=lst, soli=r2(so), sv=r2(sv), netto=r2(netto_wg), netto_quote=r2(netto_wg / wg * 100))
+
+# S07: 100 €/Monat 40 Jahre 5 %; Inflation 2 % -> Kaufkraft
+c = sparplan(100, 0.05, 40)
+c2 = sparplan(100, 0.02, 40)
+Z['S07'] = dict(wert_2pct=r2(c2[-1][2]), kurve_2pct=[[j, round(w)] for j, e, w in c2], eingezahlt=c[-1][1], wert=r2(c[-1][2]), zinsen=r2(c[-1][2] - c[-1][1]),
+               wert_heutige_kaufkraft_2pct=r2(c[-1][2] / 1.02 ** 40), kurve=[[j, round(w)] for j, e, w in c], eing=[[j, round(e)] for j, e, w in c])
+
+# S08: 1.000 € 2020 -> 2025
+Z['S08'] = dict(wert=r2(kaufkraft(1000, 100.0, 121.9)), preise_plus=r2((121.9 / 100 - 1) * 100),
+               reihe={y: VPI_2020[y] for y in VPI_2020}, wert_reihe={y: r2(kaufkraft(1000, 100.0, VPI_2020[y])) for y in VPI_2020})
+
+# S09: 25 €/Monat 40 Jahre 5 %
+d = sparplan(25, 0.05, 40)
+Z['S09'] = dict(eingezahlt=d[-1][1], wert=r2(d[-1][2]), faktor=r2(d[-1][2] / d[-1][1]), faktor_100=r2(c[-1][2] / c[-1][1]))
+
+# S10: Minijob 2027
+Z['S10'] = dict(mindestlohn=14.60, rechnung=r2(14.60 * 130 / 3), grenze=minijob_grenze(14.60), grenze_2026=minijob_grenze(13.90),
+               stunden=r2(633 / 14.60), jahr=633 * 12)
+
+# S11: 72er-Regel
+Z['S11'] = dict(verdopplung_5=dict(regel=r2(72 / 5), exakt=r2(verdopplung_exakt(0.05))),
+               halbierung_inflation_2_6=dict(regel=r2(72 / 2.6), exakt=r2(verdopplung_exakt(0.026))),
+               halbierung_inflation_2=dict(regel=36.0, exakt=r2(verdopplung_exakt(0.02))))
+
+Z['S11']['kurve_kaufkraft'] = [[y, r2(100 / 1.026 ** y)] for y in range(0, 41)]
+Z['S11']['ezb_ziel_2'] = r2(verdopplung_exakt(0.02))
+
+# S12: 2027 fest vs geplant
+Z['S12'] = dict(mindestlohn_alt=13.90, mindestlohn_neu=14.60, mindestlohn_plus_monat_40h=r2((14.60 - 13.90) * 40 * 52 / 12),
+               minijob_alt=603, minijob_neu=633, bbg_rv_alt=8450, bbg_rv_neu=8850, bbg_kv_alt=5812.50, bbg_kv_neu=6375,
+               grundfreibetrag_entwurf=12564, grundfreibetrag_2026=12348)
+
+# LV1: Brutto-Netto fuer 2.000/3.000/4.000 + Grenzbelastung + AG-Kosten
+Z['LV1'] = {str(b): {k: r2(v) for k, v in netto_monat(b).items()} for b in (2000, 2500, 3000, 3500, 4000)}
+for b in (2000, 3000, 4000):
+    zve = b * 12 - 1230 - 36 - vorsorgepauschale_jahr(b * 12)
+    Z['LV1'][str(b)]['zve_jahr'] = r2(zve)
+    Z['LV1'][str(b)]['est_jahr'] = est_2026(zve)
+    Z['LV1'][str(b)]['vorsorgepauschale'] = r2(vorsorgepauschale_jahr(b * 12))
+    Z['LV1'][str(b)]['durchschnittsteuersatz_zve'] = r2(est_2026(zve) / zve * 100)
+Z['LV1']['azubi_1100'] = {k: r2(v) for k, v in netto_monat(1100).items()}
+Z['LV1']['ag_3000'] = {k: r2(v) for k, v in sv_ag(3000).items()}
+Z['LV1']['grenz_3000_3100'] = Z['S02']
+Z['LV1']['kinder_vs_kinderlos_3000'] = r2(netto_monat(3000, kinderlos=False)['netto'] - netto_monat(3000)['netto'])
+
+# LV2: 100 €/Monat 40 J, Szenarien 3/5/7 %, Inflation 2 %, Steuer am Ende (vereinfachtes Modell)
+lv2 = {}
+for r in (0.03, 0.05, 0.07):
+    s = sparplan(100, r, 40)
+    lv2[f'{int(r*100)}pct'] = dict(wert=r2(s[-1][2]), eingezahlt=s[-1][1], kurve=[[j, round(w)] for j, e, w in s])
+s5 = sparplan(100, 0.05, 40)[-1]
+gewinn = s5[2] - s5[1]
+stpfl = gewinn * 0.7 - 1000  # Teilfreistellung 30 % (Aktienfonds), Sparerpauschbetrag einmalig im Verkaufsjahr
+steuer = max(0, stpfl) * 0.26375
+lv2['steuer_modell_5pct'] = dict(gewinn=r2(gewinn), steuerpflichtig=r2(stpfl), steuer=r2(steuer), nach_steuer=r2(s5[2] - steuer),
+                                 nach_steuer_real_2pct=r2((s5[2] - steuer) / 1.02 ** 40))
+lv2['nur_sparen_0pct'] = dict(wert=48000, real_2pct=r2(48000 / 1.02 ** 40))
+tg = sparplan(100, 0.005, 40)[-1]
+lv2['tagesgeld_0_5pct'] = dict(wert=r2(tg[2]))
+lv2['verdopplung_5'] = r2(verdopplung_exakt(0.05))
+Z['LV2'] = lv2
+
+json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
+for k, v in Z.items():
+    if k in ('S04', 'S07', 'S08', 'LV2'):
+        print(k, {a: b for a, b in v.items() if not isinstance(b, (list, dict))} if isinstance(v, dict) else v)
+    else:
+        print(k, v)
+print('LV2', {k: (v if not isinstance(v, dict) else {a: b for a, b in v.items() if a != 'kurve'}) for k, v in Z['LV2'].items()})

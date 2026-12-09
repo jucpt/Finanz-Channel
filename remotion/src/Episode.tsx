@@ -34,7 +34,7 @@ const Captions: React.FC<{scene: Scene; format: 'short' | 'long'; series: string
   return (
     <div style={{position: 'absolute', left: L.left, right: L.right, bottom: short ? L.bottom + 20 : 36, height: short ? 230 : 120, display: 'flex', alignItems: 'flex-end', justifyContent: 'center'}}>
       <div style={{textAlign: 'center', transform: `scale(${pop})`, lineHeight: 1.32}}>
-        <span style={{fontFamily: F.head, fontWeight: 800, fontSize: short ? 58 : 46, color: series === 'kaufkraft' ? C.marker : C.ink, background: series === 'kaufkraft' ? C.ink : C.marker, padding: '2px 16px', borderRadius: '3px 12px 4px 14px / 10px 4px 12px 5px', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone' as any, display: 'inline', transform: 'rotate(-0.6deg)'}}>{cap.text}</span>
+        <span style={{fontFamily: F.head, fontWeight: 800, fontSize: short ? 58 : 46, color: C.ink, background: C.marker, outline: series === 'kaufkraft' ? `5px solid ${C.ink}` : undefined, padding: '2px 16px', borderRadius: '3px 12px 4px 14px / 10px 4px 12px 5px', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone' as any, display: 'inline', transform: 'rotate(-0.6deg)'}}>{cap.text}</span>
       </div>
     </div>
   );
@@ -58,7 +58,7 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
   const format: 'short' | 'long' = height > width ? 'short' : 'long';
   const L = layout(format);
   const short = format === 'short';
-  const capH = short ? 250 : 130;
+  const capH = short ? 300 : 150;
   const brandH = short ? 76 : 60;
   const box = {W: L.W - L.left - L.right, H: L.H - L.top - L.bottom - capH - brandH - 20};
   return (
@@ -77,6 +77,9 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
             <div style={{position: 'absolute', left: L.left, top: L.top + brandH + 20, width: box.W, height: box.H}}>
               <Comp v={sc.visual} dur={sc.durationInFrames} format={format} series={ser} box={box} s={L.s} />
             </div>
+            {sc.visual.basis && (
+              <div style={{position: 'absolute', left: L.left, width: box.W, top: L.top + brandH + 20 + box.H + 6, fontFamily: F.mono, fontWeight: 500, fontSize: short ? 30 : 24, lineHeight: 1.25, color: dark ? '#EDEDED' : '#2A2A2A'}}>{sc.visual.basis}</div>
+            )}
             {props.showCaptions !== false && <Captions scene={sc} format={format} series={ser} />}
             {sc.audio ? <Audio src={staticFile(sc.audio)} /> : null}
           </Sequence>
