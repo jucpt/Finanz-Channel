@@ -1,0 +1,303 @@
+{
+ "format": "short",
+ "series": "wachstum",
+ "episodeId": "DEMO",
+ "title": "#00 Demo",
+ "fps": 30,
+ "durationInFrames": 870,
+ "scenes": [
+  {
+   "id": "s01",
+   "startFrame": 0,
+   "durationInFrames": 126,
+   "audio": null,
+   "visual": {
+    "type": "title",
+    "kicker": "NACHGERECHNET",
+    "title": "100 € im Monat. 30 Jahre lang.",
+    "sub": "Modellrechnung, 5 % p. a. angenommen"
+   },
+   "captions": [
+    {
+     "text": "Du sparst 100 Euro im",
+     "from": 4,
+     "to": 50
+    },
+    {
+     "text": "Monat. Was wird daraus?",
+     "from": 50,
+     "to": 126
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "startFrame": 126,
+   "durationInFrames": 186,
+   "audio": null,
+   "visual": {
+    "type": "line",
+    "title": "Eingezahlt vs. Depotwert",
+    "series": [
+     {
+      "name": "Eingezahlt",
+      "color": "muted",
+      "dash": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        12000
+       ],
+       [
+        20,
+        24000
+       ],
+       [
+        30,
+        36000
+       ]
+      ]
+     },
+     {
+      "name": "Depot",
+      "color": "plus",
+      "fill": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        6829
+       ],
+       [
+        10,
+        15528
+       ],
+       [
+        15,
+        26729
+       ],
+       [
+        20,
+        41103
+       ],
+       [
+        25,
+        59551
+       ],
+       [
+        30,
+        83226
+       ]
+      ]
+     }
+    ],
+    "xTicks": [
+     0,
+     10,
+     20,
+     30
+    ],
+    "xFormat": "Jahr {x}"
+   },
+   "captions": [
+    {
+     "text": "Eingezahlt hast du 36.000 Euro.",
+     "from": 4,
+     "to": 72
+    },
+    {
+     "text": "Das Depot zeigt in diesem",
+     "from": 72,
+     "to": 118
+    },
+    {
+     "text": "Modell rund 83.000 Euro.",
+     "from": 118,
+     "to": 186
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "startFrame": 312,
+   "durationInFrames": 114,
+   "audio": null,
+   "visual": {
+    "type": "waterfall",
+    "title": "GEHALT · STEUERKLASSE I",
+    "items": [
+     {
+      "label": "Brutto",
+      "value": 3500,
+      "kind": "start"
+     },
+     {
+      "label": "Lohnsteuer",
+      "value": 420,
+      "kind": "minus"
+     },
+     {
+      "label": "Sozialabgaben",
+      "value": 730,
+      "kind": "minus"
+     },
+     {
+      "label": "Netto",
+      "value": 2350,
+      "kind": "total"
+     }
+    ],
+    "note": "Beispielwerte"
+   },
+   "captions": [
+    {
+     "text": "So sieht ein Gehalt von",
+     "from": 4,
+     "to": 52
+    },
+    {
+     "text": "3.500 brutto aus.",
+     "from": 52,
+     "to": 114
+    }
+   ],
+   "series": "wasserfall"
+  },
+  {
+   "id": "s04",
+   "startFrame": 426,
+   "durationInFrames": 126,
+   "audio": null,
+   "visual": {
+    "type": "myth",
+    "myth": "Sparen lohnt sich erst ab viel Geld",
+    "verdict": "FALSCH",
+    "fact": "Entscheidend sind Dauer und Regelmäßigkeit, nicht die Startsumme."
+   },
+   "captions": [
+    {
+     "text": "Mythos: Sparen lohnt sich erst",
+     "from": 4,
+     "to": 57
+    },
+    {
+     "text": "ab viel Geld.",
+     "from": 57,
+     "to": 90
+    },
+    {
+     "text": "Falsch.",
+     "from": 90,
+     "to": 126
+    }
+   ],
+   "series": "mythos"
+  },
+  {
+   "id": "s05",
+   "startFrame": 552,
+   "durationInFrames": 102,
+   "audio": null,
+   "visual": {
+    "type": "compare",
+    "title": "Kaufkraft",
+    "left": {
+     "label": "2015",
+     "value": 100,
+     "suffix": " €",
+     "sub": "Warenkorb"
+    },
+    "right": {
+     "label": "2025",
+     "value": 128,
+     "suffix": " €",
+     "sub": "gleicher Korb",
+     "dark": true
+    },
+    "delta": "+28 %",
+    "deltaTone": "minus"
+   },
+   "captions": [
+    {
+     "text": "Was kostet ein Döner 2015",
+     "from": 4,
+     "to": 56
+    },
+    {
+     "text": "und heute?",
+     "from": 56,
+     "to": 102
+    }
+   ],
+   "series": "kaufkraft"
+  },
+  {
+   "id": "s06",
+   "startFrame": 654,
+   "durationInFrames": 66,
+   "audio": null,
+   "visual": {
+    "type": "steps",
+    "title": "Rechenweg",
+    "lines": [
+     {
+      "t": "Rate",
+      "v": "100 €"
+     },
+     {
+      "t": "Monate",
+      "v": "360"
+     },
+     {
+      "t": "Eingezahlt",
+      "v": "36.000 €",
+      "total": true
+     }
+    ]
+   },
+   "captions": [
+    {
+     "text": "Rechenweg Schritt für Schritt.",
+     "from": 4,
+     "to": 66
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "startFrame": 720,
+   "durationInFrames": 150,
+   "audio": null,
+   "visual": {
+    "type": "cta",
+    "question": "Wie viel legst du monatlich zurück?",
+    "sub": "Langvideo: Link im Kanal"
+   },
+   "captions": [
+    {
+     "text": "Wie viel sparst du im",
+     "from": 4,
+     "to": 49
+    },
+    {
+     "text": "Monat? Schreib es in die",
+     "from": 49,
+     "to": 100
+    },
+    {
+     "text": "Kommentare.",
+     "from": 100,
+     "to": 150
+    }
+   ]
+  }
+ ],
+ "showCaptions": true
+}
