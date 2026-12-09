@@ -1,0 +1,448 @@
+{
+ "id": "S04",
+ "format": "short",
+ "series": "wachstum",
+ "tag": "Zinseszins-Uhr",
+ "hooks": [
+  [
+   "„Zehn Jahre später anfangen ist egal.“ 36.777 € Unterschied.",
+   9
+  ],
+  [
+   "Start mit 35 statt 25: 36.777 € weniger.",
+   8
+  ],
+  [
+   "Nur 6.000 € weniger eingezahlt – 36.777 € weniger.",
+   8
+  ],
+  [
+   "Wann du anfängst, kostet dich so viel.",
+   6
+  ],
+  [
+   "50 € im Monat: 25 vs. 35.",
+   6
+  ],
+  [
+   "Zehn Jahre warten – was kostet das?",
+   7
+  ],
+  [
+   "Früh anfangen lohnt sich? Nachgerechnet.",
+   6
+  ],
+  [
+   "Der teuerste Fehler beim Sparen?",
+   4
+  ],
+  [
+   "Das Modell, das keiner zeigt.",
+   3
+  ],
+  [
+   "Mit 25 oder 35 – rate mal.",
+   5
+  ]
+ ],
+ "question": "Mit wie vielen Jahren hast du angefangen?",
+ "sources": [
+  "Eigene Modellrechnung: monatl. Einzahlung am Monatsende, konformer Monatszins, ohne Kosten/Steuern/Inflation"
+ ],
+ "rechenweg": [
+  "Start 25 bis 67: 504 Monate × 50 € = 25.200 € eingezahlt → Modellwert 82.982,11 €",
+  "Start 35 bis 67: 384 Monate × 50 € = 19.200 € → 46.205,54 €",
+  "Differenz: 36.776,57 € bei nur 6.000 € weniger eingezahlt",
+  "Annahme 5 % p. a. konstant – keine Garantie"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "„Zehn Jahre später anfangen ist egal.“ Im Modell sind es 36.777 Euro Unterschied.",
+   "visual": {
+    "type": "title",
+    "kicker": "MODELLRECHNUNG",
+    "title": "Start mit 25 oder mit 35?",
+    "sub": "36.777 € Unterschied"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Zwei Leute legen 50 Euro im Monat zur Seite, bis 67. Die eine ab 25, der andere ab 35. Angenommen sind 5 Prozent im Jahr, keine Garantie.",
+   "visual": {
+    "type": "line",
+    "title": "50 € im Monat bis 67",
+    "xTicks": [
+     25,
+     35,
+     45,
+     55,
+     67
+    ],
+    "xLabel": "Alter",
+    "basis": "Modell: 5 % p. a. konstant · ohne Kosten, Steuern, Inflation · keine Garantie",
+    "series": [
+     {
+      "name": "Start 35",
+      "color": "muted",
+      "dash": true,
+      "points": [
+       [
+        35,
+        0
+       ],
+       [
+        36,
+        614
+       ],
+       [
+        37,
+        1258
+       ],
+       [
+        38,
+        1934
+       ],
+       [
+        39,
+        2645
+       ],
+       [
+        40,
+        3391
+       ],
+       [
+        41,
+        4174
+       ],
+       [
+        42,
+        4996
+       ],
+       [
+        43,
+        5860
+       ],
+       [
+        44,
+        6766
+       ],
+       [
+        45,
+        7718
+       ],
+       [
+        46,
+        8718
+       ],
+       [
+        47,
+        9767
+       ],
+       [
+        48,
+        10869
+       ],
+       [
+        49,
+        12026
+       ],
+       [
+        50,
+        13241
+       ],
+       [
+        51,
+        14517
+       ],
+       [
+        52,
+        15856
+       ],
+       [
+        53,
+        17263
+       ],
+       [
+        54,
+        18740
+       ],
+       [
+        55,
+        20290
+       ],
+       [
+        56,
+        21918
+       ],
+       [
+        57,
+        23628
+       ],
+       [
+        58,
+        25423
+       ],
+       [
+        59,
+        27308
+       ],
+       [
+        60,
+        29287
+       ],
+       [
+        61,
+        31365
+       ],
+       [
+        62,
+        33547
+       ],
+       [
+        63,
+        35838
+       ],
+       [
+        64,
+        38243
+       ],
+       [
+        65,
+        40769
+       ],
+       [
+        66,
+        43421
+       ],
+       [
+        67,
+        46206
+       ]
+      ]
+     },
+     {
+      "name": "Start 25",
+      "color": "plus",
+      "fill": true,
+      "points": [
+       [
+        25,
+        0
+       ],
+       [
+        26,
+        614
+       ],
+       [
+        27,
+        1258
+       ],
+       [
+        28,
+        1934
+       ],
+       [
+        29,
+        2645
+       ],
+       [
+        30,
+        3391
+       ],
+       [
+        31,
+        4174
+       ],
+       [
+        32,
+        4996
+       ],
+       [
+        33,
+        5860
+       ],
+       [
+        34,
+        6766
+       ],
+       [
+        35,
+        7718
+       ],
+       [
+        36,
+        8718
+       ],
+       [
+        37,
+        9767
+       ],
+       [
+        38,
+        10869
+       ],
+       [
+        39,
+        12026
+       ],
+       [
+        40,
+        13241
+       ],
+       [
+        41,
+        14517
+       ],
+       [
+        42,
+        15856
+       ],
+       [
+        43,
+        17263
+       ],
+       [
+        44,
+        18740
+       ],
+       [
+        45,
+        20290
+       ],
+       [
+        46,
+        21918
+       ],
+       [
+        47,
+        23628
+       ],
+       [
+        48,
+        25423
+       ],
+       [
+        49,
+        27308
+       ],
+       [
+        50,
+        29287
+       ],
+       [
+        51,
+        31365
+       ],
+       [
+        52,
+        33547
+       ],
+       [
+        53,
+        35838
+       ],
+       [
+        54,
+        38243
+       ],
+       [
+        55,
+        40769
+       ],
+       [
+        56,
+        43421
+       ],
+       [
+        57,
+        46206
+       ],
+       [
+        58,
+        49129
+       ],
+       [
+        59,
+        52200
+       ],
+       [
+        60,
+        55423
+       ],
+       [
+        61,
+        58808
+       ],
+       [
+        62,
+        62362
+       ],
+       [
+        63,
+        66094
+       ],
+       [
+        64,
+        70012
+       ],
+       [
+        65,
+        74126
+       ],
+       [
+        66,
+        78446
+       ],
+       [
+        67,
+        82982
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Start mit 25: rund 82.982 Euro Modellwert. Start mit 35: 46.206. Nur 6.000 Euro weniger eingezahlt, aber 36.777 Euro weniger am Ende.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Start 25",
+     "value": 82982.11,
+     "suffix": " €",
+     "sub": "eingezahlt 25.200 €"
+    },
+    "right": {
+     "label": "Start 35",
+     "value": 46205.54,
+     "suffix": " €",
+     "sub": "eingezahlt 19.200 €",
+     "dark": true
+    },
+    "delta": "−36.776,57 €",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Der Grund: Die ersten Euros haben am längsten Zeit, sich zu vermehren.",
+   "visual": {
+    "type": "title",
+    "title": "Die ersten Euros arbeiten am längsten.",
+    "size": 88,
+    "note": "Zeit schlägt Betrag – im Modell"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Mit wie vielen Jahren hast du angefangen? Und wenn noch gar nicht: kein Druck, das ist nur Mathe.",
+   "visual": {
+    "type": "cta",
+    "question": "Mit wie vielen Jahren hast du angefangen?",
+    "sub": "Modellrechnung · keine Anlageberatung"
+   }
+  }
+ ]
+}

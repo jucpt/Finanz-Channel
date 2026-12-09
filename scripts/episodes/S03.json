@@ -1,0 +1,139 @@
+{
+ "id": "S03",
+ "format": "short",
+ "series": "kaufkraft",
+ "tag": "Damals vs. Heute",
+ "hooks": [
+  [
+   "Mindestlohn plus 51 %? Real nur plus 17 %.",
+   9
+  ],
+  [
+   "8,50 € von 2015 sind heute 10,96 €.",
+   8
+  ],
+  [
+   "Der Mindestlohn ist kaum gestiegen?",
+   6
+  ],
+  [
+   "Mindestlohn: Schlagzeile vs. Kaufkraft.",
+   6
+  ],
+  [
+   "Plus 51 % – oder doch nicht?",
+   7
+  ],
+  [
+   "Wie viel mehr ist der Mindestlohn wirklich wert?",
+   6
+  ],
+  [
+   "Mindestlohn 2015 vs. 2025, nachgerechnet.",
+   6
+  ],
+  [
+   "Inflation frisst den Mindestlohn auf?",
+   6
+  ],
+  [
+   "Real ist es ein Drittel davon.",
+   5
+  ],
+  [
+   "12,82 € klingt nach viel. Ist es?",
+   7
+  ]
+ ],
+ "question": "Was ist bei dir am stärksten teurer geworden?",
+ "sources": [
+  "Destatis, Verbraucherpreisindex 2020 = 100 (Jahreswerte; 2025 = 121,9)",
+  "MiLoG / Mindestlohnanpassungsverordnungen (8,50 € 2015, 12,82 € 2025)"
+ ],
+ "rechenweg": [
+  "Nominal: 12,82 ÷ 8,50 − 1 = +50,8 %",
+  "Preise: 121,9 ÷ 94,5 − 1 = +29,0 %",
+  "8,50 € × 121,9 ÷ 94,5 = 10,96 € (in Preisen 2025)",
+  "Real: 12,82 ÷ 10,96 − 1 = +16,9 %"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Der Mindestlohn ist seit 2015 um 51 Prozent gestiegen. Real ist es deutlich weniger.",
+   "visual": {
+    "type": "title",
+    "kicker": "2015 → 2025",
+    "title": "Mindestlohn: plus 51 %?",
+    "sub": "2025 = letzter vollständiger Jahreswert"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "2015 waren es 8,50 Euro pro Stunde, 2025 dann 12,82 Euro. Nominal ein Plus von 50,8 Prozent.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "2015",
+     "value": 8.5,
+     "decimals": 2,
+     "suffix": " €/h"
+    },
+    "right": {
+     "label": "2025",
+     "value": 12.82,
+     "decimals": 2,
+     "suffix": " €/h",
+     "dark": true
+    },
+    "delta": "+50,8 % nominal",
+    "deltaTone": "plus"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Aber im selben Zeitraum sind die Verbraucherpreise um 29 Prozent gestiegen.",
+   "visual": {
+    "type": "bignum",
+    "label": "Verbraucherpreise 2015 → 2025",
+    "value": 28.99,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": " %",
+    "tone": "minus",
+    "basis": "VPI 2020 = 100: 2015 = 94,5 · 2025 = 121,9 (Destatis)"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Die 8,50 Euro von 2015 entsprechen in Preisen von 2025 rund 10,96 Euro. Real bleibt ein Plus von 16,9 Prozent.",
+   "visual": {
+    "type": "compare",
+    "title": "In Preisen von 2025",
+    "left": {
+     "label": "2015 (umgerechnet)",
+     "value": 10.96,
+     "decimals": 2,
+     "suffix": " €/h"
+    },
+    "right": {
+     "label": "2025",
+     "value": 12.82,
+     "decimals": 2,
+     "suffix": " €/h",
+     "dark": true
+    },
+    "delta": "+16,9 % real",
+    "deltaTone": "plus",
+    "note": "Real gestiegen – aber nur ein Drittel der Schlagzeile"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Was ist bei dir am stärksten teurer geworden? Schreib es in die Kommentare.",
+   "visual": {
+    "type": "cta",
+    "question": "Was ist bei dir am stärksten teurer geworden?"
+   }
+  }
+ ]
+}

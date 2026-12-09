@@ -1,0 +1,131 @@
+{
+ "id": "S02",
+ "format": "short",
+ "series": "mythos",
+ "tag": "Mythos-Akte #1",
+ "hooks": [
+  [
+   "„Mehr Brutto bringt weniger Netto.“ Nachgerechnet.",
+   9
+  ],
+  [
+   "Gehaltserhöhung – und weniger Netto?",
+   8
+  ],
+  [
+   "100 € mehr brutto. Was bleibt?",
+   7
+  ],
+  [
+   "Lohnt sich die Gehaltserhöhung überhaupt?",
+   6
+  ],
+  [
+   "Höhere Steuerstufe = weniger Geld?",
+   7
+  ],
+  [
+   "Der Steuer-Mythos, den jeder glaubt.",
+   5
+  ],
+  [
+   "Nein, du rutschst nicht in die Falle.",
+   4
+  ],
+  [
+   "Warum dein Netto immer mitwächst.",
+   5
+  ],
+  [
+   "Steuerprogression in 30 Sekunden.",
+   3
+  ],
+  [
+   "Mehr verdienen kann sich nicht lohnen?",
+   6
+  ]
+ ],
+ "question": "Welchen Geld-Mythos sollen wir als Nächstes nachrechnen?",
+ "sources": [
+  "§ 32a EStG (Tarif 2026, Steuerfortentwicklungsgesetz)",
+  "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)"
+ ],
+ "rechenweg": [
+  "Netto bei 3.000 €: 2.065,00 €",
+  "Netto bei 3.100 €: 2.121,83 €",
+  "Plus netto: 56,83 € von 100 € brutto",
+  "Abgaben auf die Erhöhung: 43,17 %"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "„Mehr Brutto bringt weniger Netto.“ Hört man ständig. Nachgerechnet.",
+   "visual": {
+    "type": "title",
+    "kicker": "MYTHOS-AKTE #1",
+    "title": "„Mehr Brutto bringt weniger Netto.“",
+    "size": 96
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Falsch, zumindest beim Lohn. Beispiel: 3.000 auf 3.100 Euro brutto. Netto steigt um 56,83 Euro.",
+   "visual": {
+    "type": "myth",
+    "no": "#1",
+    "myth": "Durch eine Gehaltserhöhung hast du am Ende weniger Netto.",
+    "verdict": "FALSCH",
+    "fact": "+100 € brutto = +56,83 € netto",
+    "factSize": 72,
+    "note": "Ausnahme: wegfallende Sozialleistungen (z. B. Wohngeld)"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Der Grund: Der höhere Steuersatz gilt nur für die zusätzlichen Euros, nicht für dein ganzes Gehalt.",
+   "visual": {
+    "type": "steps",
+    "title": "Nachgerechnet",
+    "basis": "Modell 2026 · Steuerklasse I · kinderlos · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 %",
+    "lines": [
+     {
+      "t": "Netto bei 3.000 €",
+      "v": "2.065,00 €"
+     },
+     {
+      "t": "Netto bei 3.100 €",
+      "v": "2.121,83 €"
+     },
+     {
+      "t": "Plus",
+      "v": "+56,83 €",
+      "total": true,
+      "tone": "plus"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Von der Erhöhung gehen 43 Prozent an Steuer und Sozialabgaben. Weniger als vorher wird es dadurch nie.",
+   "visual": {
+    "type": "bignum",
+    "label": "Abgaben auf die 100 € Erhöhung",
+    "value": 43.17,
+    "decimals": 2,
+    "suffix": " %",
+    "tone": "minus",
+    "sub": "Rest bleibt bei dir: 56,83 €"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Welchen Geld-Mythos sollen wir als Nächstes nachrechnen? Schreib ihn in die Kommentare.",
+   "visual": {
+    "type": "cta",
+    "question": "Welchen Mythos rechnen wir als Nächstes nach?",
+    "sub": "Schreib ihn in die Kommentare"
+   }
+  }
+ ]
+}

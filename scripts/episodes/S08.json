@@ -1,0 +1,170 @@
+{
+ "id": "S08",
+ "format": "short",
+ "series": "kaufkraft",
+ "tag": "Damals vs. Heute",
+ "hooks": [
+  [
+   "Deine 1.000 € von 2020 sind nur noch 820 € wert.",
+   9
+  ],
+  [
+   "1.000 € von 2020: 180 € Kaufkraft weg.",
+   8
+  ],
+  [
+   "Seit 2020 ist alles 21,9 % teurer.",
+   7
+  ],
+  [
+   "Was 2020 1.000 € kostete, kostet jetzt 1.219 €.",
+   7
+  ],
+  [
+   "Inflation seit 2020 in einer Zahl.",
+   6
+  ],
+  [
+   "Wie viel ist dein Geld noch wert?",
+   6
+  ],
+  [
+   "5 Jahre Inflation, nachgerechnet.",
+   5
+  ],
+  [
+   "Dein Erspartes schrumpft. So viel.",
+   6
+  ],
+  [
+   "Kaufkraft-Check: 2020 vs. 2025.",
+   5
+  ],
+  [
+   "Rate: Was sind 1.000 € heute wert?",
+   6
+  ]
+ ],
+ "question": "Wofür gibst du heute mehr aus als 2020?",
+ "sources": [
+  "Destatis, Verbraucherpreisindex 2020 = 100 (Jahreswerte; 2025 = 121,9)"
+ ],
+ "rechenweg": [
+  "Kaufkraft = Betrag × Index alt ÷ Index neu",
+  "1.000 € × 100 ÷ 121,9 = 820,34 €",
+  "Umgekehrt: 1.000 € × 121,9 ÷ 100 = 1.219 €",
+  "Durchschnittlicher Warenkorb – dein persönlicher kann abweichen"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Deine 1.000 Euro von 2020 sind nur noch 820 Euro wert. Stand 2025.",
+   "visual": {
+    "type": "title",
+    "kicker": "KAUFKRAFT · STAND 2025",
+    "title": "1.000 € von 2020 = 820 € heute",
+    "size": 96
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Jedes Jahr ein Stück weniger. Am stärksten 2022 und 2023, mit 6,9 und 5,9 Prozent Inflation.",
+   "visual": {
+    "type": "bars",
+    "title": "Was 1.000 € von 2020 wert sind",
+    "suffix": " €",
+    "max": 1000,
+    "basis": "VPI 2020 = 100 (Destatis): 2021 103,1 · 2022 110,2 · 2023 116,7 · 2024 119,3 · 2025 121,9",
+    "items": [
+     {
+      "label": "2020",
+      "value": 1000.0,
+      "highlight": false
+     },
+     {
+      "label": "2021",
+      "value": 969.93,
+      "highlight": false
+     },
+     {
+      "label": "2022",
+      "value": 907.44,
+      "highlight": false
+     },
+     {
+      "label": "2023",
+      "value": 856.9,
+      "highlight": false
+     },
+     {
+      "label": "2024",
+      "value": 838.22,
+      "highlight": false
+     },
+     {
+      "label": "2025",
+      "value": 820.34,
+      "highlight": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Die Rechnung: 1.000 mal 100, geteilt durch 121,9. Macht 820,34 Euro.",
+   "visual": {
+    "type": "steps",
+    "title": "Rechenweg",
+    "lines": [
+     {
+      "t": "Betrag 2020",
+      "v": "1.000 €"
+     },
+     {
+      "t": "× Index 2020",
+      "v": "100,0"
+     },
+     {
+      "t": "÷ Index 2025",
+      "v": "121,9"
+     },
+     {
+      "t": "= Kaufkraft",
+      "v": "820,34 €",
+      "total": true,
+      "tone": "minus"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Umgekehrt: Was 2020 im Schnitt 1.000 Euro gekostet hat, kostet 2025 rund 1.219 Euro.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Warenkorb 2020",
+     "value": 1000,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "derselbe Korb 2025",
+     "value": 1219,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "+21,9 %",
+    "deltaTone": "minus",
+    "note": "Durchschnitt – dein Korb kann abweichen"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Wofür gibst du heute am meisten mehr aus als 2020?",
+   "visual": {
+    "type": "cta",
+    "question": "Wofür gibst du heute mehr aus als 2020?"
+   }
+  }
+ ]
+}

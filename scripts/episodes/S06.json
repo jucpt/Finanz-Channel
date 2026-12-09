@@ -1,0 +1,149 @@
+{
+ "id": "S06",
+ "format": "short",
+ "series": "mythos",
+ "tag": "Mythos-Akte #2",
+ "hooks": [
+  [
+   "„Weihnachtsgeld wird fast komplett weggesteuert.“",
+   9
+  ],
+  [
+   "Von 1.500 € Weihnachtsgeld bleiben 851,75 €.",
+   8
+  ],
+  [
+   "Warum dein Weihnachtsgeld so klein wirkt.",
+   7
+  ],
+  [
+   "Weihnachtsgeld: 43 % weg?",
+   7
+  ],
+  [
+   "Wird Weihnachtsgeld höher besteuert?",
+   7
+  ],
+  [
+   "Das passiert mit deinem Weihnachtsgeld.",
+   5
+  ],
+  [
+   "Weihnachtsgeld nachgerechnet.",
+   4
+  ],
+  [
+   "Der Staat feiert mit.",
+   3
+  ],
+  [
+   "Weniger als die Hälfte bleibt? Falsch.",
+   6
+  ],
+  [
+   "1.500 € Bonus – rate mal, was bleibt.",
+   6
+  ]
+ ],
+ "question": "Bekommst du Weihnachtsgeld?",
+ "sources": [
+  "§ 32a EStG (Tarif 2026, Steuerfortentwicklungsgesetz)",
+  "Beitragssätze SV 2026: DRV, GKV-Spitzenverband, BMG (docs/recherche-werte.md)",
+  "§ 39b Abs. 3 EStG (sonstige Bezüge, Jahreslohnsteuer-Prinzip)"
+ ],
+ "rechenweg": [
+  "Lohnsteuer Jahr ohne WG (36.000 €):",
+  "Lohnsteuer auf WG = LSt(37.500 €) − LSt(36.000 €) = 322 €",
+  "Sozialabgaben 21,75 % von 1.500 € = 326,25 €",
+  "Netto: 1.500 − 322 € − 326,25 € = 851,75 €",
+  "Steuersatz auf das WG: 21,5 % vs. Durchschnitt auf das Gehalt: 9,4 %"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "„Weihnachtsgeld wird fast komplett weggesteuert.“ Stimmt das?",
+   "visual": {
+    "type": "title",
+    "kicker": "MYTHOS-AKTE #2",
+    "title": "„Weihnachtsgeld wird fast komplett weggesteuert.“",
+    "size": 88
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Falsch. Beispiel: 3.000 Euro im Monat, dazu 1.500 Euro Weihnachtsgeld. Es bleiben 851,75 Euro, also 57 Prozent.",
+   "visual": {
+    "type": "myth",
+    "no": "#2",
+    "myth": "Weihnachtsgeld wird fast komplett weggesteuert.",
+    "verdict": "FALSCH",
+    "fact": "Von 1.500 € bleiben 851,75 € – 57 %",
+    "factSize": 66
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Lohnsteuer 322 Euro, Sozialabgaben 326,25 Euro. Der Rest landet bei dir.",
+   "visual": {
+    "type": "waterfall",
+    "title": "WEIHNACHTSGELD",
+    "basis": "Modell 2026 · Klasse I · kinderlos · ohne KiSt · Jahresbrutto 36.000 €",
+    "decimals": 2,
+    "items": [
+     {
+      "label": "Weihnachtsgeld",
+      "value": 1500,
+      "kind": "start"
+     },
+     {
+      "label": "Lohnsteuer",
+      "value": 322,
+      "kind": "minus"
+     },
+     {
+      "label": "Sozialabgaben",
+      "value": 326.25,
+      "kind": "minus"
+     },
+     {
+      "label": "NETTO",
+      "value": 851.75,
+      "kind": "total"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Warum es sich nach mehr anfühlt: Auf die Extra-Zahlung wirkt dein höchster Steuersatz, hier 21,5 Prozent, statt deines Durchschnitts von 9,4.",
+   "visual": {
+    "type": "steps",
+    "title": "Warum es mehr wirkt",
+    "lines": [
+     {
+      "t": "Steuer aufs Gehalt (Ø)",
+      "v": "9,4 %"
+     },
+     {
+      "t": "Steuer aufs Weihnachtsgeld",
+      "v": "21,5 %",
+      "tone": "minus"
+     },
+     {
+      "t": "Grund: Progression",
+      "v": "",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Bekommst du Weihnachtsgeld? Schreib es in die Kommentare.",
+   "visual": {
+    "type": "cta",
+    "question": "Bekommst du Weihnachtsgeld?"
+   }
+  }
+ ]
+}

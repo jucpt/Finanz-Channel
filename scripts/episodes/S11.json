@@ -1,0 +1,308 @@
+{
+ "id": "S11",
+ "format": "short",
+ "series": "wachstum",
+ "tag": "Zinseszins-Uhr",
+ "hooks": [
+  [
+   "„Inflation von 2,6 % ist harmlos.“ Halbierung in 27 Jahren.",
+   9
+  ],
+  [
+   "In 27 Jahren ist dein Geld halb so viel wert.",
+   8
+  ],
+  [
+   "Die 72er-Regel in 30 Sekunden.",
+   6
+  ],
+  [
+   "72 geteilt durch Inflation – rechne mit.",
+   6
+  ],
+  [
+   "Wann verdoppelt sich Geld? Wann halbiert es sich?",
+   7
+  ],
+  [
+   "2,6 % klingen klein. Sind sie nicht.",
+   8
+  ],
+  [
+   "Eine Rechnung für den Kopf: die 72.",
+   5
+  ],
+  [
+   "So schnell schrumpft Kaufkraft.",
+   6
+  ],
+  [
+   "Der Trick mit der Zahl 72.",
+   6
+  ],
+  [
+   "Inflation über 30 Jahre, nachgerechnet.",
+   5
+  ]
+ ],
+ "question": "Kanntest du die 72er-Regel?",
+ "sources": [
+  "Inflation Nov. 2026: 2,6 % (Destatis, vorläufig)",
+  "EZB-Inflationsziel: 2 % mittelfristig",
+  "Mathematik: exakt ln 2 ÷ ln(1 + r)"
+ ],
+ "rechenweg": [
+  "72 ÷ 5 = 14,4 Jahre (exakt 14,2)",
+  "72 ÷ 2,6 = 27,7 Jahre (exakt 27,0)",
+  "72 ÷ 2 = 36 Jahre (exakt 35,0)",
+  "Annahme: Rate bleibt konstant"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "„2,6 Prozent Inflation sind harmlos.“ Dann halbiert sich dein Geld in 27 Jahren.",
+   "visual": {
+    "type": "title",
+    "kicker": "72ER-REGEL",
+    "title": "2,6 % klingen klein.",
+    "sub": "Halbierung in 27 Jahren"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Die 72er-Regel: 72 geteilt durch den Prozentsatz ergibt grob die Jahre bis zur Verdopplung. Bei 5 Prozent sind das gut 14 Jahre.",
+   "visual": {
+    "type": "steps",
+    "title": "72 ÷ Prozent = Jahre",
+    "lines": [
+     {
+      "t": "Verdopplung bei 5 %",
+      "v": "14,4 J."
+     },
+     {
+      "t": "exakt gerechnet",
+      "v": "14,2 J."
+     },
+     {
+      "t": "Faustregel passt",
+      "v": "✓",
+      "total": true,
+      "tone": "plus"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Bei Inflation funktioniert sie umgekehrt. Mit 2,6 Prozent, der vorläufigen Rate vom November, halbiert sich die Kaufkraft in etwa 27 Jahren.",
+   "visual": {
+    "type": "line",
+    "title": "Kaufkraft von 100 €",
+    "xTicks": [
+     0,
+     10,
+     20,
+     27,
+     40
+    ],
+    "xLabel": "Jahre",
+    "unit": "€",
+    "yMax": 100,
+    "basis": "Inflation 2,6 % p. a. konstant angenommen (Nov. 2026, Destatis, vorläufig)",
+    "series": [
+     {
+      "name": "Kaufkraft",
+      "color": "minus",
+      "fill": true,
+      "points": [
+       [
+        0,
+        100.0
+       ],
+       [
+        1,
+        97.47
+       ],
+       [
+        2,
+        95.0
+       ],
+       [
+        3,
+        92.59
+       ],
+       [
+        4,
+        90.24
+       ],
+       [
+        5,
+        87.96
+       ],
+       [
+        6,
+        85.73
+       ],
+       [
+        7,
+        83.55
+       ],
+       [
+        8,
+        81.44
+       ],
+       [
+        9,
+        79.37
+       ],
+       [
+        10,
+        77.36
+       ],
+       [
+        11,
+        75.4
+       ],
+       [
+        12,
+        73.49
+       ],
+       [
+        13,
+        71.63
+       ],
+       [
+        14,
+        69.81
+       ],
+       [
+        15,
+        68.04
+       ],
+       [
+        16,
+        66.32
+       ],
+       [
+        17,
+        64.64
+       ],
+       [
+        18,
+        63.0
+       ],
+       [
+        19,
+        61.4
+       ],
+       [
+        20,
+        59.85
+       ],
+       [
+        21,
+        58.33
+       ],
+       [
+        22,
+        56.85
+       ],
+       [
+        23,
+        55.41
+       ],
+       [
+        24,
+        54.01
+       ],
+       [
+        25,
+        52.64
+       ],
+       [
+        26,
+        51.31
+       ],
+       [
+        27,
+        50.01
+       ],
+       [
+        28,
+        48.74
+       ],
+       [
+        29,
+        47.5
+       ],
+       [
+        30,
+        46.3
+       ],
+       [
+        31,
+        45.13
+       ],
+       [
+        32,
+        43.98
+       ],
+       [
+        33,
+        42.87
+       ],
+       [
+        34,
+        41.78
+       ],
+       [
+        35,
+        40.72
+       ],
+       [
+        36,
+        39.69
+       ],
+       [
+        37,
+        38.69
+       ],
+       [
+        38,
+        37.71
+       ],
+       [
+        39,
+        36.75
+       ],
+       [
+        40,
+        35.82
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Selbst beim EZB-Ziel von 2 Prozent sind es 35 Jahre. Für dein Rentenalter ist das sehr relevant.",
+   "visual": {
+    "type": "bignum",
+    "label": "Halbierung bei 2 % Inflation (EZB-Ziel)",
+    "value": 35.0,
+    "suffix": " Jahre",
+    "tone": "minus",
+    "sub": "72 ÷ 2 = 36 (Faustregel)"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Kanntest du die 72er-Regel? Rechne sie mit deinem Sparzins nach.",
+   "visual": {
+    "type": "cta",
+    "question": "Kanntest du die 72er-Regel?"
+   }
+  }
+ ]
+}

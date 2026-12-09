@@ -1,0 +1,142 @@
+{
+ "id": "S10",
+ "format": "short",
+ "series": "kaufkraft",
+ "tag": "Damals vs. Heute",
+ "hooks": [
+  [
+   "Dein 50-€-Geschenk von 2015 wäre heute 64,50 €.",
+   9
+  ],
+  [
+   "Oma schenkt immer noch 50 €? Rechne nach.",
+   8
+  ],
+  [
+   "50 € von 2015 = 38,76 € heute.",
+   8
+  ],
+  [
+   "Das Geldgeschenk schrumpft jedes Jahr.",
+   6
+  ],
+  [
+   "Warum 50 € nicht mehr 50 € sind.",
+   7
+  ],
+  [
+   "Weihnachtsgeld vom Patenonkel, nachgerechnet.",
+   4
+  ],
+  [
+   "50 € unterm Baum – wie viel wert?",
+   6
+  ],
+  [
+   "Inflation unterm Weihnachtsbaum.",
+   5
+  ],
+  [
+   "Gleiches Geschenk, weniger wert.",
+   6
+  ],
+  [
+   "Rate: Was sind 50 € von 2015 heute?",
+   6
+  ]
+ ],
+ "question": "Gibt es bei euch Geld zu Weihnachten?",
+ "sources": [
+  "Destatis, Verbraucherpreisindex 2020 = 100 (Jahreswerte; 2025 = 121,9)",
+  "VPI 2015 = 94,5 (Basis 2020 = 100), Sekundärquelle → docs/recherche-vpi-zinsen.md [PRÜFEN]"
+ ],
+ "rechenweg": [
+  "Gleiche Kaufkraft: 50 € × 121,9 ÷ 94,5 = 64,50 €",
+  "Wert der 50 € heute: 50 € × 94,5 ÷ 121,9 = 38,76 €",
+  "Stand: Jahresdurchschnitt 2025"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "Dein 50-Euro-Geschenk von 2015 müsste heute 64,50 Euro sein. Sonst ist es weniger wert.",
+   "visual": {
+    "type": "title",
+    "kicker": "GELDGESCHENK · 2015 → 2025",
+    "title": "50 € von damals = 64,50 € heute.",
+    "size": 96
+   }
+  },
+  {
+   "id": "s02",
+   "text": "Seit 2015 sind die Verbraucherpreise um 29 Prozent gestiegen. Wer jedes Jahr gleich viel schenkt, schenkt real weniger.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "2015",
+     "value": 50,
+     "suffix": " €",
+     "sub": "im Umschlag"
+    },
+    "right": {
+     "label": "2025 nötig",
+     "value": 64.5,
+     "decimals": 2,
+     "suffix": " €",
+     "sub": "für dieselbe Kaufkraft",
+     "dark": true
+    },
+    "delta": "+29 % Preise",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Andersrum: Die gleichen 50 Euro kaufen heute nur noch so viel wie 38,76 Euro im Jahr 2015.",
+   "visual": {
+    "type": "bignum",
+    "label": "50 € heute, in Preisen von 2015",
+    "value": 38.76,
+    "decimals": 2,
+    "suffix": " €",
+    "tone": "minus",
+    "basis": "VPI 2020 = 100: 2015 = 94,5 · 2025 = 121,9"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Die Formel für jeden Betrag: Betrag mal Index heute, geteilt durch Index damals.",
+   "visual": {
+    "type": "steps",
+    "title": "Selbst nachrechnen",
+    "lines": [
+     {
+      "t": "Betrag damals",
+      "v": "50 €"
+     },
+     {
+      "t": "× Index 2025",
+      "v": "121,9"
+     },
+     {
+      "t": "÷ Index 2015",
+      "v": "94,5"
+     },
+     {
+      "t": "= nötig heute",
+      "v": "64,50 €",
+      "total": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Gibt es bei euch Geld zu Weihnachten? Und wird es mehr? Frohe Feiertage.",
+   "visual": {
+    "type": "cta",
+    "question": "Gibt es bei euch Geld zu Weihnachten?",
+    "sub": "Frohe Feiertage"
+   }
+  }
+ ]
+}

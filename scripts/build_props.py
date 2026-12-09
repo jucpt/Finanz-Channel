@@ -102,7 +102,10 @@ def build(path, captions_on=True):
             speech = dur_of(ap)
             sec = lead + speech + sc.get('tail', 0.35)
         else:
-            speech = len(text.split()) / (wpm / 60.0)
+            # Schaetzung ohne Audio: Zeichen-basiert, Ziffern zaehlen mehr (werden ausgesprochen)
+            digits = len(re.findall(r'\d', text))
+            chars = len(re.sub(r'\d', '', text)) + digits * 5
+            speech = max(len(text.split()) / (wpm / 60.0), chars / c.get('chars_per_sec', 15.0))
             sec = lead + speech + sc.get('tail', 0.45)
         sec = max(sec, sc.get('minSec', 2.0))
         n = int(round(sec * FPS))

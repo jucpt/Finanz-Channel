@@ -1,0 +1,644 @@
+{
+ "id": "S07",
+ "format": "short",
+ "series": "wachstum",
+ "tag": "Zinseszins-Uhr",
+ "hooks": [
+  [
+   "48.000 € eingezahlt, 148.252 € im Modell?",
+   9
+  ],
+  [
+   "100 € im Monat. 40 Jahre. Rate mal.",
+   7
+  ],
+  [
+   "Woher kommen 100.000 € extra?",
+   8
+  ],
+  [
+   "100 € im Monat – das Modell.",
+   4
+  ],
+  [
+   "2 % oder 5 %: 75.000 € Unterschied.",
+   8
+  ],
+  [
+   "So rechnet Zinseszins wirklich.",
+   5
+  ],
+  [
+   "Eingezahlt vs. Modellwert: der Unterschied.",
+   5
+  ],
+  [
+   "Was 100 € im Monat werden könnten.",
+   6
+  ],
+  [
+   "Der Zinseszins-Effekt in Zahlen.",
+   4
+  ],
+  [
+   "Warum am Ende alles explodiert.",
+   5
+  ]
+ ],
+ "question": "Wie viel legst du monatlich zurück?",
+ "sources": [
+  "Eigene Modellrechnung (s. Rechenweg)",
+  "Inflationsannahme 2 % = EZB-Zielwert"
+ ],
+ "rechenweg": [
+  "Einzahlung: 480 Monate × 100 € = 48.000 €",
+  "Modellwert bei 5 % p. a.: 148.252,46 €",
+  "Modellwert bei 2 % p. a.: 73.144,43 €",
+  "5 %-Wert in heutiger Kaufkraft (2 % Inflation): 148.252,46 € ÷ 1,02^40 = 67.142,12 €",
+  "Modellrechnung, keine Anlageberatung, keine Garantie"
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "text": "48.000 Euro eingezahlt, 148.252 Euro im Modell. Woher kommt der Rest?",
+   "visual": {
+    "type": "title",
+    "kicker": "100 € × 40 JAHRE",
+    "title": "48.000 € rein. 148.252 € raus?",
+    "sub": "Modellrechnung"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "100 Euro im Monat, 40 Jahre lang. Bei angenommenen 2 Prozent im Jahr werden daraus 73.144 Euro, bei 5 Prozent 148.252.",
+   "visual": {
+    "type": "line",
+    "title": "100 € im Monat",
+    "xTicks": [
+     0,
+     10,
+     20,
+     30,
+     40
+    ],
+    "xLabel": "Jahre",
+    "basis": "Modell: Zins konstant · ohne Kosten & Steuern · keine Garantie",
+    "series": [
+     {
+      "name": "Eingezahlt",
+      "color": "muted",
+      "dash": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1200
+       ],
+       [
+        2,
+        2400
+       ],
+       [
+        3,
+        3600
+       ],
+       [
+        4,
+        4800
+       ],
+       [
+        5,
+        6000
+       ],
+       [
+        6,
+        7200
+       ],
+       [
+        7,
+        8400
+       ],
+       [
+        8,
+        9600
+       ],
+       [
+        9,
+        10800
+       ],
+       [
+        10,
+        12000
+       ],
+       [
+        11,
+        13200
+       ],
+       [
+        12,
+        14400
+       ],
+       [
+        13,
+        15600
+       ],
+       [
+        14,
+        16800
+       ],
+       [
+        15,
+        18000
+       ],
+       [
+        16,
+        19200
+       ],
+       [
+        17,
+        20400
+       ],
+       [
+        18,
+        21600
+       ],
+       [
+        19,
+        22800
+       ],
+       [
+        20,
+        24000
+       ],
+       [
+        21,
+        25200
+       ],
+       [
+        22,
+        26400
+       ],
+       [
+        23,
+        27600
+       ],
+       [
+        24,
+        28800
+       ],
+       [
+        25,
+        30000
+       ],
+       [
+        26,
+        31200
+       ],
+       [
+        27,
+        32400
+       ],
+       [
+        28,
+        33600
+       ],
+       [
+        29,
+        34800
+       ],
+       [
+        30,
+        36000
+       ],
+       [
+        31,
+        37200
+       ],
+       [
+        32,
+        38400
+       ],
+       [
+        33,
+        39600
+       ],
+       [
+        34,
+        40800
+       ],
+       [
+        35,
+        42000
+       ],
+       [
+        36,
+        43200
+       ],
+       [
+        37,
+        44400
+       ],
+       [
+        38,
+        45600
+       ],
+       [
+        39,
+        46800
+       ],
+       [
+        40,
+        48000
+       ]
+      ]
+     },
+     {
+      "name": "2 %",
+      "color": "#B35C00",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1211
+       ],
+       [
+        2,
+        2446
+       ],
+       [
+        3,
+        3706
+       ],
+       [
+        4,
+        4991
+       ],
+       [
+        5,
+        6302
+       ],
+       [
+        6,
+        7639
+       ],
+       [
+        7,
+        9003
+       ],
+       [
+        8,
+        10394
+       ],
+       [
+        9,
+        11812
+       ],
+       [
+        10,
+        13260
+       ],
+       [
+        11,
+        14736
+       ],
+       [
+        12,
+        16242
+       ],
+       [
+        13,
+        17777
+       ],
+       [
+        14,
+        19344
+       ],
+       [
+        15,
+        20942
+       ],
+       [
+        16,
+        22571
+       ],
+       [
+        17,
+        24234
+       ],
+       [
+        18,
+        25929
+       ],
+       [
+        19,
+        27659
+       ],
+       [
+        20,
+        29423
+       ],
+       [
+        21,
+        31223
+       ],
+       [
+        22,
+        33058
+       ],
+       [
+        23,
+        34930
+       ],
+       [
+        24,
+        36840
+       ],
+       [
+        25,
+        38787
+       ],
+       [
+        26,
+        40774
+       ],
+       [
+        27,
+        42801
+       ],
+       [
+        28,
+        44868
+       ],
+       [
+        29,
+        46976
+       ],
+       [
+        30,
+        49126
+       ],
+       [
+        31,
+        51320
+       ],
+       [
+        32,
+        53557
+       ],
+       [
+        33,
+        55839
+       ],
+       [
+        34,
+        58167
+       ],
+       [
+        35,
+        60541
+       ],
+       [
+        36,
+        62963
+       ],
+       [
+        37,
+        65433
+       ],
+       [
+        38,
+        67953
+       ],
+       [
+        39,
+        70523
+       ],
+       [
+        40,
+        73144
+       ]
+      ]
+     },
+     {
+      "name": "5 %",
+      "color": "plus",
+      "fill": true,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1227
+       ],
+       [
+        2,
+        2516
+       ],
+       [
+        3,
+        3869
+       ],
+       [
+        4,
+        5290
+       ],
+       [
+        5,
+        6781
+       ],
+       [
+        6,
+        8348
+       ],
+       [
+        7,
+        9992
+       ],
+       [
+        8,
+        11719
+       ],
+       [
+        9,
+        13532
+       ],
+       [
+        10,
+        15436
+       ],
+       [
+        11,
+        17435
+       ],
+       [
+        12,
+        19534
+       ],
+       [
+        13,
+        21738
+       ],
+       [
+        14,
+        24053
+       ],
+       [
+        15,
+        26482
+       ],
+       [
+        16,
+        29034
+       ],
+       [
+        17,
+        31713
+       ],
+       [
+        18,
+        34526
+       ],
+       [
+        19,
+        37479
+       ],
+       [
+        20,
+        40580
+       ],
+       [
+        21,
+        43837
+       ],
+       [
+        22,
+        47256
+       ],
+       [
+        23,
+        50846
+       ],
+       [
+        24,
+        54615
+       ],
+       [
+        25,
+        58573
+       ],
+       [
+        26,
+        62729
+       ],
+       [
+        27,
+        67093
+       ],
+       [
+        28,
+        71675
+       ],
+       [
+        29,
+        76486
+       ],
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        40,
+        148252
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "text": "Bei 5 Prozent sind gut 100.000 Euro davon Zinsen auf Zinsen. Der größte Teil entsteht in den letzten zehn Jahren.",
+   "visual": {
+    "type": "bignum",
+    "label": "Zinsen & Zinseszins (5 %-Modell)",
+    "value": 100252.46,
+    "suffix": " €",
+    "tone": "plus",
+    "sub": "eingezahlt: 48.000 €"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "Aber: Bei 2 Prozent Inflation sind die 148.252 Euro in heutiger Kaufkraft nur etwa 67.142 Euro.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "label": "Modellwert in 40 Jahren",
+     "value": 148252.46,
+     "suffix": " €"
+    },
+    "right": {
+     "label": "in heutiger Kaufkraft",
+     "value": 67142.12,
+     "suffix": " €",
+     "dark": true
+    },
+    "delta": "Inflation 2 % p. a. angenommen",
+    "deltaTone": "minus"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "Wie viel legst du monatlich zurück? Steuern und Inflation rechnen wir Sonntag komplett durch.",
+   "visual": {
+    "type": "cta",
+    "question": "Wie viel legst du monatlich zurück?",
+    "sub": "Langvideo Sonntag: inkl. Steuern"
+   }
+  }
+ ]
+}
