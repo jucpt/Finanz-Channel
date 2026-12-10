@@ -4,6 +4,8 @@ import {C, F, fmt} from '../theme';
 import {VProps, useAppear, Count, toneColor, Kicker, Note, ease} from './common';
 
 const fg = (series: string) => (series === 'mythos' || series === 'wasserfall' ? C.white : C.ink);
+const noteCol = (series: string) => (series === 'mythos' || series === 'wasserfall' ? C.marker : C.minus);
+const toneOn = (tone: string | undefined, series: string) => (series === 'mythos' && (tone === 'minus' || tone === 'plus') ? C.marker : toneColor(tone, fg(series)));
 
 const Countdown: React.FC<{n: number; s: number; dur: number}> = ({n, s, dur}) => {
   const frame = useCurrentFrame();
@@ -25,23 +27,25 @@ export const TitleCard: React.FC<VProps> = ({v, s, series, dur}) => {
       <div style={{fontFamily: F.head, fontWeight: 850, fontStretch: '108%', fontSize: (v.size ?? 104) * s, lineHeight: 1.02, color: fg(series),
         transform: `translateY(${(1 - b) * 40}px)`, opacity: b, textWrap: 'balance' as any}}>{v.title}</div>
       {v.sub && <div style={{fontFamily: F.head, fontWeight: 500, fontSize: 48 * s, color: series === 'mythos' || series === 'wasserfall' ? '#CFCFCF' : C.muted, opacity: useAppear(22), lineHeight: 1.2}}>{v.sub}</div>}
-      {v.note && <Note s={s} delay={30}>{v.note}</Note>}
+      {v.note && <Note s={s} delay={30} color={noteCol(series)}>{v.note}</Note>}
       {v.countdown && <Countdown n={v.countdown} s={s} dur={dur} />}
     </div>
   );
 };
 
-export const BigNum: React.FC<VProps> = ({v, s, series, dur}) => {
+export const BigNum: React.FC<VProps> = ({v, s, series, dur, box}) => {
   const a = useAppear(0);
-  const col = toneColor(v.tone, fg(series));
+  const col = toneOn(v.tone, series);
+  const label = (v.prefix ?? '') + fmt(v.value, v.decimals ?? 0) + (v.suffix ?? '');
+  const fit = Math.min(v.size ?? 170, (box.W / s) / (label.length * 0.66));
   return (
     <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'center', height: '100%', gap: 28 * s}}>
       <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 52 * s, color: fg(series), opacity: a, lineHeight: 1.15}}>{v.label}</div>
-      <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '115%', fontSize: (v.size ?? 170) * s, color: col, lineHeight: 0.95, whiteSpace: 'nowrap'}}>
+      <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '115%', fontSize: fit * s, color: col, lineHeight: 0.95, whiteSpace: 'nowrap'}}>
         <Count value={v.value} from={v.from ?? 0} start={4} end={Math.min(dur * 0.4, 36)} decimals={v.decimals ?? 0} prefix={v.prefix ?? ''} suffix={v.suffix ?? ''} />
       </div>
       {v.sub && <div style={{fontFamily: F.head, fontWeight: 500, fontSize: 46 * s, color: series === 'mythos' || series === 'wasserfall' ? '#CFCFCF' : C.muted, opacity: useAppear(25), lineHeight: 1.25}}>{v.sub}</div>}
-      {v.note && <Note s={s} delay={40}>{v.note}</Note>}
+      {v.note && <Note s={s} delay={40} color={noteCol(series)}>{v.note}</Note>}
     </div>
   );
 };
@@ -70,7 +74,7 @@ export const Compare: React.FC<VProps> = ({v, s, series, format}) => {
         {tag(v.left, 0, a)}{tag(v.right, 1, b)}
       </div>
       {v.delta && <div style={{opacity: d}}><Kicker s={s * 1.25} bg={v.deltaTone === 'plus' ? C.plus : C.minus} color={C.white}>{v.delta}</Kicker></div>}
-      {v.note && <Note s={s} delay={50}>{v.note}</Note>}
+      {v.note && <Note s={s} delay={50} color={noteCol(series)}>{v.note}</Note>}
     </div>
   );
 };

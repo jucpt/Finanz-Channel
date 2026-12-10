@@ -175,18 +175,18 @@ Starttermin (Annahme): **Montag, 14.12.2026**. Maschinenlesbar: `plan.csv`.
 
 | # | Datum | Serie | Thema | Hook | Hook-Typ | YT / TT / IG | Funnel |
 |---|---|---|---|---|---|---|---|
-| S01 | Mo 14.12. | Gehalts-Bon | Brutto-Netto bei 3.000 € (2026, SK I) | Von 3.000 € brutto bleiben dir 2.065 €. | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: Verwandtes Video → LV1 |
-| S02 | Di 15.12. | Mythos-Akte | Mythos: Gehaltserhöhung → weniger Netto | „Mehr Brutto bringt weniger Netto.“ Nachgerechnet. | Behauptung | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
-| S03 | Mi 16.12. | Damals vs. Heute | Mindestlohn 2015 vs. 2025 (letzter Jahreswert): nominal vs. real | Mindestlohn plus 51 %? Real nur plus 17 %. | Vergleich | 17:00 / 18:30 / 19:30 | – |
-| S04 | Do 17.12. | Zinseszins-Uhr | „Später anfangen ist egal“: Start 25 vs. 35 (Modell 50 €/Monat, 5 %) | „Zehn Jahre später anfangen ist egal.“ 36.777 € Unterschied. | Behauptung+Zahl | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
-| S05 | Fr 18.12. | Gehalts-Bon | Azubi-Netto: 1.100 € brutto (unter 23, SK I) | Von 1.100 € Azubi-Gehalt bleiben 867,35 €. | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
-| S06 | Sa 19.12. | Mythos-Akte | Weihnachtsgeld 1.500 €: wie viel bleibt? | „Weihnachtsgeld wird fast komplett weggesteuert.“ | Behauptung | 11:00 / 12:00 / 12:30 | nach LV1-Upload: → LV1 |
-| LV1 | So 20.12. | Gehalts-Bon + Mythos-Akte | Brutto-Netto nachgerechnet: 1.100 / 2.000 / 3.000 / 4.000 € – plus was 2027 feststeht | Von 3.000 € brutto kommen 2.065 € an. Hier ist jeder Euro. | Zahl | 10:00 / – / – | Hauptvideo Woche 1 |
-| S07 | Mo 21.12. | Zinseszins-Uhr | 100 € im Monat, 40 Jahre: 2 % vs. 5 % (Modell) | 48.000 € eingezahlt, 148.252 € im Modell? | Zahl+Frage | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 (bis LV2 online), dann → LV2 |
-| S08 | Di 22.12. | Damals vs. Heute | Kaufkraft 1.000 € von 2020, Stand 2025 | Deine 1.000 € von 2020 sind nur noch 820 € wert. | Zahl | 17:00 / 18:30 / 19:30 | – |
-| S09 | Mi 23.12. | Mythos-Akte | Mythos: Mit 25 € im Monat bringt Sparen nichts | „Mit 25 € im Monat bringt Sparen nichts.“ | Behauptung | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
-| S10 | Do 24.12. | Damals vs. Heute | Geldgeschenk: 50 € von 2015 in Preisen von 2025 | Dein 50-€-Geschenk von 2015 wäre heute 64,50 €. | Zahl | 11:00 / 12:00 / 12:30 | – |
-| S11 | Fr 25.12. | Zinseszins-Uhr | 72er-Regel: Halbierung der Kaufkraft bei Inflation | „Inflation von 2,6 % ist harmlos.“ Halbierung in 27 Jahren. | Behauptung+Zahl | 11:00 / 12:00 / 12:30 | nach LV2-Upload: → LV2 |
+| S01 | Mo 14.12. | Gehalts-Bon | Brutto-Netto bei 3.000 € (2026, SK I) | Von 3.000 € brutto bleiben dir 2.054 €. | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: Verwandtes Video → LV1 |
+| S02 | Di 15.12. | Mythos-Akte | Mythos: Gehaltserhöhung → weniger Netto | „Mehr Brutto, weniger Netto?“ Falsch. | Behauptung | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
+| S03 | Mi 16.12. | Damals vs. Heute | Mindestlohn 2015 vs. 2025 (letzter Jahreswert): nominal vs. real | Mindestlohn 2015–2025: +51 %. Real ein Drittel. | Vergleich | 17:00 / 18:30 / 19:30 | – |
+| S04 | Do 17.12. | Zinseszins-Uhr | „Später anfangen ist egal“: Start 25 vs. 35 (Modell 50 €/Monat, 5 %) | Nur 6.000 € weniger eingezahlt – 36.777 € weniger. | Behauptung+Zahl | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
+| S05 | Fr 18.12. | Gehalts-Bon | Azubi-Netto: 1.100 € brutto (unter 23, SK I) | Azubi mit 1.100 € – null Lohnsteuer? | Zahl | 17:00 / 18:30 / 19:30 | nach LV1-Upload: → LV1 |
+| S06 | Sa 19.12. | Mythos-Akte | Weihnachtsgeld 1.500 €: wie viel bleibt? | Wird Weihnachtsgeld höher besteuert? | Behauptung | 11:00 / 12:00 / 12:30 | nach LV1-Upload: → LV1 |
+| LV1 | So 20.12. | Gehalts-Bon + Mythos-Akte | Brutto-Netto nachgerechnet: 1.100 / 2.000 / 3.000 / 4.000 € – plus was 2027 ansteht | Von 3.000 € brutto kommen 2.054 € an. Hier ist jeder Euro. | Zahl | 10:00 / – / – | Hauptvideo Woche 1 |
+| S07 | Mo 21.12. | Zinseszins-Uhr | 100 € im Monat, 40 Jahre: 2 % vs. 5 % (Modell) | 10 Jahre bringen mehr Zinsen als 30. | Zahl+Frage | 17:00 / 18:30 / 19:30 | Verwandtes Video → LV1 (bis LV2 online), dann → LV2 |
+| S08 | Di 22.12. | Damals vs. Heute | Kaufkraft 1.000 € von 2020, Stand 2025 | Schätz: Was sind 1.000 € von 2020 wert? | Zahl | 17:00 / 18:30 / 19:30 | – |
+| S09 | Mi 23.12. | Mythos-Akte | Mythos: Mit 25 € im Monat bringt Sparen nichts | „25 € im Monat bringen nichts.“ Jein. | Behauptung | 17:00 / 18:30 / 19:30 | nach LV2-Upload: → LV2 |
+| S10 | Do 24.12. | Damals vs. Heute | Geldgeschenk: 50 € von 2015 in Preisen von 2025 | Oma schenkt immer noch 50 €? Rechne nach. | Zahl | 11:00 / 12:00 / 12:30 | – |
+| S11 | Fr 25.12. | Zinseszins-Uhr | 72er-Regel: Halbierung der Kaufkraft bei Inflation | 2,6 % klingen klein. Sind sie nicht. | Behauptung+Zahl | 11:00 / 12:00 / 12:30 | nach LV2-Upload: → LV2 |
 | S12 | Sa 26.12. | Gehalts-Bon | Ab Januar: Minijob 633 €, Mindestlohn 14,60 € (fest) – Steuerreform (Stand prüfen) | Ab Januar: 30 € mehr im Minijob. | Zahl | 11:00 / 12:00 / 12:30 | Verwandtes Video → LV1 |
 | LV2 | So 27.12. | Zinseszins-Uhr + Damals vs. Heute | 100 € im Monat sparen: Zinseszins, Inflation, Steuern ehrlich nachgerechnet | „100 € im Monat machen dich reich.“ Wir rechnen nach. | Behauptung | 10:00 / – / – | Hauptvideo Woche 2 |
 
@@ -194,7 +194,7 @@ Plattformen: Shorts auf YouTube Shorts, TikTok und IG Reels; Langvideos auf YouT
 
 **Rotation:** Keine zwei Shorts derselben Serie hintereinander. Jede Serie läuft 3× in 2 Wochen. Zielgruppen-Beispiele: Azubi (S05), Mindestlohn (S03, S12), Geldgeschenk (S10).
 **Funnel-To-do:** Ein Langvideo existiert erst ab Sonntag. In der YouTube-App wird das „Verwandte Video“ der Shorts **nach** dem jeweiligen LV-Upload nachgetragen (Checkliste Phase 8).
-**Bewusste Abweichung von der Kritik:** „Was ändert sich 2027“ wird kein eigenes Langvideo am 27.12. Die Einkommensteuerreform 2027 ist mit Stand 09.12.2026 nicht beschlossen, ein Video darauf könnte beim Upload schon falsch sein. Stattdessen gibt es in LV1 ein Kapitel „Was 2027 sicher feststeht“ und S12. Ohne Reform gilt der Tarif 2026 einfach weiter, die 2026-Rechnung bleibt dann die Basis.
+**Bewusste Abweichung von der Kritik:** „Was ändert sich 2027“ wird kein eigenes Langvideo am 27.12. Die Einkommensteuerreform 2027 ist mit Stand 09.12.2026 nicht beschlossen, ein Video darauf könnte beim Upload schon falsch sein. Stattdessen gibt es in LV1 ein Kapitel „2027: beschlossen oder nur Entwurf?“ und S12. Ohne Reform gilt der Tarif 2026 einfach weiter, die 2026-Rechnung bleibt dann die Basis.
 
 ### Uhrzeiten
 Wochen 1–4 **fest**: werktags YouTube 17:00, TikTok 18:30, Instagram 19:30. Samstags und an Feiertagen 11:00 / 12:00 / 12:30. Langvideo sonntags 10:00. Bei n = 6 und den Feiertagen wäre ein A/B-Test nicht auswertbar. Der **Uhrzeit-Test startet ab Woche 5**, abwechselnd früh (12:00) und spät (19:00), je 2 Wochen.
@@ -209,7 +209,7 @@ Wochen 1–4 **fest**: werktags YouTube 17:00, TikTok 18:30, Instagram 19:30. Sa
 „#nachgerechnet“ ist der Marken-Tag auf allen Plattformen. Keine Tags wie #reichwerden oder #passiveseinkommen: sie passen nicht zur Marke und ziehen das Risiko-Image eines Finfluencers an.
 
 ### Kommentar-Strategie
-- **Angepinnter Kommentar** in jedem Short: (1) vollständiger Rechenweg in 3–5 Zeilen, (2) Quelle(n), (3) Outro-Frage. Beispiel: „Rechenweg: Brutto 3.000 − RV 279 − AV 39 − KV 262,50 − PV 72 − LSt 282,50 = 2.065 € · Annahmen: 2026, SK I, kinderlos, ohne Kirchensteuer, Ø-Zusatzbeitrag 2,9 % · Modellrechnung. Was hättest du geschätzt?“
+- **Angepinnter Kommentar** in jedem Short: (1) vollständiger Rechenweg in 3–5 Zeilen, (2) Quelle(n), (3) Outro-Frage. Beispiel: „Rechenweg: Brutto 3.000 − RV 279 − AV 39 − KV 262,50 − PV 72 − LSt 293,08 = 2.054 € · Annahmen: 2026, SK I, kinderlos, ohne Kirchensteuer, Ø-Zusatzbeitrag 2,9 % · Modellrechnung. Was hättest du geschätzt?“
 - In der ersten Stunde nach dem Upload auf jeden Kommentar antworten. Rechenfragen mit einer Zahl beantworten, nie mit Anlagetipps.
 - Fragen nach individueller Beratung bekommen eine Standardantwort: „Wir rechnen nur Beispiele. Für deinen Fall: BMF-Abgabenrechner oder Lohnsteuerhilfe/Steuerberatung.“
 - Findet jemand einen Fehler: Danke sagen, Korrektur in den angepinnten Kommentar und im Kanal ein „Korrektur“-Community-Post. Das ist Teil der Marke.

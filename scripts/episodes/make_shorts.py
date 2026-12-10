@@ -109,7 +109,7 @@ E['S04'] = dict(id='S04', series='wachstum', tag='Zinseszins-Uhr', bauform='D',
          visual=dict(type='compare', left=dict(label='Start 25', value=z['start25_wert'], suffix=' €', sub='eingezahlt 25.200 €'), right=dict(label='Start 35', value=z['start35_wert'], suffix=' €', sub='eingezahlt 19.200 €', dark=True),
                      delta=f"−{eur(z['differenz_wert'])}", deltaTone='minus')),
     dict(id='s03', text='Um gleichzuziehen, müsstest du mit 35 fast 90 Euro im Monat zurücklegen statt 50. Zehn Jahre Vorsprung lassen sich nur mit mehr Geld aufholen.',
-         visual=dict(type='bignum', label='Nötige Rate bei Start mit 35', value=z['aufhol_rate_start35'], decimals=2, suffix=' €/Monat', tone='minus', sub='statt 50 € – für denselben Endwert')),
+         visual=dict(type='bignum', label='Nötige Rate bei Start mit 35', value=z['aufhol_rate_start35'], decimals=2, suffix=' €', tone='minus', sub='pro Monat statt 50 € – für denselben Endwert')),
     dict(id='s04', text='Das Verrückte: Wer zehn Jahre später startet, hat',
          visual=dict(type='title', title='Zeit schlägt Betrag.', size=100, note='Mit wie vielen Jahren hast du angefangen?')),
   ])
@@ -146,7 +146,7 @@ E['S06'] = dict(id='S06', series='mythos', tag='Mythos-Akte #2', bauform='C',
              f"Lohnsteuer-Satz auf das WG: {de(q['grenz'],1)} % (effektiv) vs. Durchschnitt auf das Gehalt: {de(q['durchschnitt'],1)} %"],
   scenes=[
     dict(id='s01', text='Wird Weihnachtsgeld höher besteuert? Halb wahr. Von 1.500 Euro bleiben dir rund 844 Euro.',
-         visual=dict(type='myth', no='#2', myth='Weihnachtsgeld wird höher besteuert.', verdict='HALB WAHR', stampFirst=True, fact=f"Von 1.500 € bleiben {eur(z['netto'],2)} – {de(z['netto_quote'],0)} %", factSize=64)),
+         visual=dict(type='myth', no='#2', myth='Weihnachtsgeld wird höher besteuert.', verdict='HALB WAHR', stampFirst=True, fact=f"Von 1.500 € bleiben {eur(z['netto'],2)} ({de(z['netto_quote'],0)} %)", factSize=64)),
     dict(id='s02', text='Lohnsteuer 330 Euro, Sozialabgaben 326 Euro. Beispiel: 3.000 Euro im Monat, Steuerklasse eins.',
          visual=dict(type='waterfall', title='WEIHNACHTSGELD', basis='Modell 2026 · Klasse I · kinderlos · ohne KiSt · Jahresbrutto 36.000 €', decimals=2, items=[
            dict(label='Weihnachtsgeld', value=1500, kind='start'), dict(label='Lohnsteuer', value=z['lohnsteuer'], kind='minus'), dict(label='Sozialabgaben', value=z['sv'], kind='minus'), dict(label='NETTO', value=z['netto'], kind='total')])),
