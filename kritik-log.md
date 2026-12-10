@@ -114,3 +114,30 @@ Format: Phase/Folge · Runde · Werte (Hook/Originalität/Klarheit/Fakten/Zielgr
 - Shorts 30–45 s, Sehdauer-Ziel ≥ 60 %, Abos ≥ 1/1.000.
 - Entscheidungsregel mit Wechsel W3–W6, Median, Ausreißer-Ausschluss.
 - 2-%-Szenario sichtbar.
+
+---
+
+## Phase 4 – Shorts (12 Skripte)
+
+### Faktencheck (unabhängig, eigenes Python-Nachrechnen) – docs/faktencheck-shorts.md
+- **Fehler gefunden:** Vorsorgepauschale 2026 setzte den AV-Anteil voll an; laut BMF-Schreiben 14.08.2025 (via Haufe/Deloitte) zählt er nur, soweit KV+PV+AV ≤ 1.900 €. Folge: Netto 3.000 € = 2.054,42 € statt 2.065 €, Weihnachtsgeld netto 843,75 € statt 851,75 €, Plus bei 3.100 € = 56,33 €.
+- S07 „100.000 € Zinsen auf Zinsen“ falsch (nur ~53.000 € Zinseszins); S03 „seit 2015“ → „2015 bis 2025“; S06 „höchster Steuersatz“ falscher Begriff.
+- **Geändert:** Rechenkern `finanz.py` (AV-Deckel), alle Zahlen neu aus `zahlen.json`, Texte korrigiert. [PRÜFEN: mit BMF-Abgabenrechner gegenprüfen]
+
+### Kritik Runde 1 – docs/kritik-shorts-r1.md
+- Mindestwerte: S01 4 · S02 5 · S03 7 · S04 3 · S05 6 · S06 6 · S07 4 · S08 5 · S09 4 · S10 6 · S11 5 · S12 5.
+- **Schwach:** alle 12 gleich gebaut (Titelkarte → 3 Grafiken → CTA), Mythen immer FALSCH, kein Loop, CTAs mit „Sonntag im Langvideo“ (passt nicht auf TikTok/Reels), 6 suboptimale Hooks, S09 dupliziert S07, S12 ohne Bon und mit Ablaufdatum.
+- **Geändert:** 4 Bauformen (A Cold Open in der Grafik, B Schätz-Open, C Urteil zuerst, D Loop), Stempel in Sekunde 1, Urteile FALSCH/HALB WAHR/JEIN, neue Hooks (S03–S07, S10–S12), plattformneutrale CTAs mit Zahl-Antworten, S12 als Minijob-Bon mit RV-Eigenanteil, S09 mit 2 % vs. 5 %.
+
+### Kritik Runde 2 – docs/kritik-shorts-r2.md
+- Mindestwerte: S01 5 · S02 6 · S03 7 · S04 5 · S05 7 · S06 6 · S07 6 · S08 5 · S09 5 · S10 6 · S11 5 · S12 7 (Ø 5,8, R1: 5,0). Alle Kernzahlen auf den Cent bestätigt.
+- **Schwach:** S11 „72 ÷ 2,6 = rund 27“ (richtig: knapp 28, exakt 27 J.), Loop-Sätze holprig; S09 verglich reale mit nominalen Euro (bei 2 % Zins = 2 % Inflation bleibt real null) → Urteil FALSCH nicht haltbar; S07-Moral widersprach S04; Bauform B ohne Pause/Zähler; S08/S10 Zwillinge; 5× „Nur die Zahl“; „heute“ = eigentlich 2025.
+- **Geändert (letzte Überarbeitung, keine Runde 3 laut Regel max. 2):** S09 → JEIN mit realem Vergleich (Barwert der Einzahlungen 8.281,60 €), S11-Zahl + Loop + „bis zur Rente mindestens einmal“, S07 „Zeit ist der Hebel“, S08 mit 3-s-Countdown, S10 → Bauform A, CTAs variiert, Zeitbezug „2025“ explizit, gesprochene Hooks ≤ 8 Wörter, Du-Ansprache in S03/S04/S07, S12 RV-Satz 18,6 % 2027 belegt (Rentenversicherungsbericht 2026).
+- **[SCHWACH]-Markierung:** Nach Runde 2 lag kein Short in allen 8 Kriterien ≥ 8. Hauptgrund in beiden Runden: Originalität 5–6 (Format „Zahl erklären“ ist im Markt verbreitet) und Plattform-Eignung (KI-Stimme, kein Gesicht). Alle 12 sind überarbeitet, aber **nicht erneut bewertet** → formal [SCHWACH]. Entscheidung: nicht streichen, sondern als Test-Charge posten und nach 14 Tagen über die Kennzahlen (Sehdauer, Swipe-Rate) entscheiden; schwächste Kandidaten laut Kritik: S04, S08, S11.
+
+## Phase 4 – Langvideos
+
+### Kritik Runde 1 + Faktencheck – docs/kritik-langvideos-r1.md
+- Scores (Hook/Orig./Klarheit/Fakten/Zielgr./Marke/Plattform/Risiko): LV1 6/5/7/9/7/8/6/8 · LV2 7/6/7/9/8/9/6/7. 136 Zahlen nachgerechnet, 3 kosmetische Abweichungen (Rundung 1 Cent, Grenzsteuer-Kurve ruckelt).
+- **Schwach:** [PRÜFEN]-Tags im Bild, „sicher“-Versprechen zu 2027 (Reform nur Entwurf), LV2 vergleicht nominal mit real und wirkt einseitig (kein Verlustbeispiel), 45 s Vorlauf in LV1, leere Kapitelansagen, Disclaimer vor CTA.
+- **Geändert:** siehe Runde 2 (Überarbeitung durch separaten Bearbeiter, Ergebnis unten).

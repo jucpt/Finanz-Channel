@@ -1,0 +1,46 @@
+# Aufnahme-Skript LV2 · 100 € im Monat, ehrlich
+
+So geht’s: iPhone-App „Sprachmemos“, ruhiger Raum (Kleiderschrank/Decke dämpft), 15–20 cm Abstand, eine Datei pro Szene.
+Dateiname exakt wie angegeben (WAV oder M4A), ablegen in `remotion/public/audio/LV2/`. M4A vorher umwandeln: `ffmpeg -i s01.m4a s01.wav`.
+Danach: `python3 scripts/build_props.py scripts/episodes/LV2.json` und neu rendern. Längen dürfen abweichen – das Video passt sich an.
+
+| Datei | Text (so sprechen) | KI-Länge |
+|---|---|---|
+| `c00.wav` | „100 Euro im Monat machen dich reich.“ Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Und am Ende stehen zwei Zahlen, die beide stimmen: 148.252 Euro und 58.879 Euro. | 17.4 s |
+| `c01.wav` | Vorab: Das ist eine Modellrechnung. Keine Anlageberatung, kein Produkt, keine Garantie. Wir zeigen nur die Mathematik dahinter, mit offenen Annahmen. | 8.7 s |
+| `c02.wav` | Kapitel eins: Wie Zinseszins rechnet. | 2.3 s |
+| `c03.wav` | Du legst jeden Monat 100 Euro zur Seite. Im Modell wächst das Geld mit 5 Prozent im Jahr, umgerechnet auf Monate. Nach einem Jahr hast du 1.200 Euro eingezahlt und 1.227 Euro Modellwert. | 14.8 s |
+| `c04.wav` | Zum Mitrechnen: 5 Prozent im Jahr heißen nicht einfach ein Zwölftel davon pro Monat. Der passende Monatszins ist 1,05 hoch ein Zwölftel minus eins, rund 0,407 Prozent. Im ersten Monat zahlst du 100 Euro ein, Zinsen gibt es noch keine. Im zweiten Monat bringen diese 100 Euro rund 41 Cent Zinsen. Danach wächst jeder Betrag weiter, auch die Cents. | 25.2 s |
+| `c05.wav` | Die Zinsen im ersten Jahr: rund 27 Euro. Klingt nach nichts, und das hat einen Grund. Dein Geld kommt ja erst nach und nach dazu. Jetzt spulen wir vor ins Jahr 40. Die Einzahlung ist dieselbe, wieder 1.200 Euro. Aber die Zinsen in diesem einen Jahr: rund 7.028 Euro. Ab Jahr 15 bringen die Zinsen im Modell jedes Jahr mehr, als du selbst einzahlst. | 24.4 s |
+| `c06.wav` | Zinsen auf Zinsen, Jahr für Jahr. Nach zehn Jahren stehen im Modell 15.436 Euro da. Nach 40 Jahren 148.252 Euro. Eingezahlt hast du davon 48.000. | 15.5 s |
+| `c07.wav` | Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. In den letzten zehn Jahren kommen fast 67.000 Euro dazu. Davon sind nur 12.000 Euro deine eigenen Einzahlungen. | 12.6 s |
+| `c08.wav` | Eine Faustregel zum Kopfrechnen: die 72er-Regel. 72 geteilt durch den Zinssatz ergibt grob die Jahre, bis sich Geld verdoppelt. Bei 3 Prozent sind das 24 Jahre. Bei 5 Prozent gut 14 Jahre. Bei 7 Prozent gut 10. Exakt gerechnet liegt die Regel jeweils nur wenige Monate daneben. | 19.0 s |
+| `c09.wav` | Kapitel zwei: Was wirkt stärker, früher anfangen oder mehr einzahlen? | 4.0 s |
+| `c10.wav` | Ein Beispiel mit 50 Euro im Monat, jeweils bis 67. Person A startet mit 25 und zahlt 25.200 Euro ein. Person B startet mit 35 und zahlt 19.200 Euro ein. Im 5-Prozent-Modell hat A am Ende rund 82.982 Euro. B kommt nur auf rund 46.206. | 25.3 s |
+| `c11.wav` | Der Unterschied beim Einzahlen: 6.000 Euro. Der Unterschied am Ende: rund 36.777 Euro. Die zehn Jahre Vorsprung arbeiten also kräftig mit. Um gleichzuziehen, bräuchte B knapp 90 Euro im Monat. Fast doppelt so viel. | 16.9 s |
+| `c12.wav` | Und die Rate? Die wirkt ganz linear. Doppelte Rate, doppelter Endwert. Aus 25 Euro im Monat werden im Modell rund 37.000 Euro. Aus 50 Euro rund 74.000. Aus 100 Euro rund 148.000. Zeit wirkt also exponentiell, die Rate nur linear. Kleine Raten folgen trotzdem derselben Mathematik. | 24.3 s |
+| `c13.wav` | Kapitel drei: Die Annahme entscheidet alles. | 2.4 s |
+| `c14.wav` | Kurz zu den Begriffen. Zins ist vorher fest vereinbart. Rendite ist das, was am Ende tatsächlich herauskommt, mit allen Gewinnen und Verlusten. Im Modell behandeln wir beides gleich: als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video. | 16.4 s |
+| `c15.wav` | Niemand weiß, welcher Zins oder welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien. Bei 3 Prozent werden daraus rund 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent sogar 247.154 Euro. | 22.1 s |
+| `c16.wav` | Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle. Unser Modell glättet das bewusst. | 9.4 s |
+| `c17.wav` | Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen 0,5 Prozent Zins, und zwar über die ganze Zeit. Dann werden aus 48.000 Euro rund 53.112 Euro. In heutiger Kaufkraft sind das bei 2 Prozent Inflation nur etwa 24.054 Euro. Weniger Schwankung heißt hier: deutlich weniger Wachstum. | 23.8 s |
+| `c18.wav` | Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir 1 Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus 5 Prozent dann effektiv 4. Das kostet im Modell 32.146 Euro Endwert. Rund 22 Prozent weniger, nur durch einen Prozentpunkt. Das sind rund zwei Drittel von allem, was du in 40 Jahren selbst einzahlst. | 27.8 s |
+| `c19.wav` | Kapitel vier: Inflation. | 1.8 s |
+| `c20.wav` | Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in 40 Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten. Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen. Sondern, was du dir davon kaufen kannst. | 15.7 s |
+| `c21.wav` | Diese 148.252 Euro gibt es erst in 40 Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro. | 16.6 s |
+| `c22.wav` | Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent halbiert sich die Kaufkraft nach rund 36 Jahren. | 22.2 s |
+| `c23.wav` | Zum Vergleich: Liegen die 48.000 Euro einfach unverzinst herum, sind sie am Ende nur noch rund 21.739 Euro heutige Kaufkraft wert. Zur Erinnerung: In den fünf Jahren bis 2025 stiegen die Preise um 21,9 Prozent. | 16.1 s |
+| `c24.wav` | Kapitel fünf: Steuern. | 1.4 s |
+| `c25.wav` | Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten 48.000 Euro stammen ja schon aus versteuertem Netto. | 20.0 s |
+| `c26.wav` | Für Aktienfonds gilt zusätzlich eine Teilfreistellung: 30 Prozent der Gewinne bleiben steuerfrei. Der Grund: Fonds zahlen auf einen Teil ihrer Erträge schon selbst Steuern. Rechnen wir mit. Im Modell wird alles nach 40 Jahren auf einmal verkauft. Gewinn: rund 100.252 Euro. Davon 30 Prozent steuerfrei, das sind rund 30.076 Euro. Dann noch der Sparerpauschbetrag. Steuerpflichtig bleiben rund 69.177 Euro. | 31.5 s |
+| `c27.wav` | Darauf 26,375 Prozent: rund 18.245 Euro Steuer. Das sind gut 18 Prozent des Gewinns. Nach Steuer bleiben rund 130.007 Euro. | 12.6 s |
+| `c28.wav` | Eine Sache haben wir vereinfacht ignoriert: die Vorabpauschale. Sie besteuert bei Fonds schon während der Laufzeit einen Teil der Erträge und wird beim Verkauf wieder vom Gewinn abgezogen. Sie verschiebt Steuer also eher nach vorn. Und das Tagesgeld-Szenario? Zinsen sind voll steuerpflichtig, ohne Teilfreistellung. Im Modell bleiben sie aber jedes Jahr unter dem Sparerpauschbetrag, höchstens rund 261 Euro. Vorausgesetzt, du hast sonst keine Kapitalerträge. | 27.9 s |
+| `c29.wav` | Kapitel sechs: Alles zusammen. Jetzt stapeln wir Zinseszins, Steuern und Inflation aufeinander, alles im 5-Prozent-Modell. | 7.8 s |
+| `c30.wav` | Eingezahlt 48.000 Euro. Modellwert 148.252. Nach Steuer 130.007. Und in heutiger Kaufkraft bei 2 Prozent Inflation: 58.879 Euro. Das ist die ehrlichste der vier Zahlen. | 19.0 s |
+| `c31.wav` | Also: Machen 100 Euro im Monat reich? Jein. Aus 48.000 eingezahlten Euro werden im Modell real etwa 59.000. Das ist ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real sogar weniger übrig, als du eingezahlt hast. Die Hebel, die du beeinflussen kannst, sind Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand. | 25.0 s |
+| `c32.wav` | Und noch einmal, was nicht im Modell steckt: Renditen schwanken, Verlustjahre kommen vor. Die Inflation ist nicht jedes Jahr gleich. Kosten hängen vom Produkt ab. Steuerregeln können sich in 40 Jahren ändern. Und deine persönliche Lage kennt dieses Video nicht. | 15.6 s |
+| `c33.wav` | Darum zum Schluss noch einmal klar: Das ist keine Anlageberatung und keine Empfehlung, sondern eine Rechnung zum Nachvollziehen. Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach. | 11.1 s |
+| `c34.wav` | Welche der vier Zahlen hättest du erwartet? Schreib es in die Kommentare. Und wie viel von deinem Gehalt überhaupt ankommt, haben wir im letzten Video nachgerechnet. | 8.3 s |
+| `c35.wav` | Nachgerechnet. | 0.8 s |
+
+Tipps: Zahlen deutlich, nach jeder Zahl minimal Pause. Hook (erste Zeile) mit Energie, nicht schreien. Lieber 3 Takes, den besten behalten.

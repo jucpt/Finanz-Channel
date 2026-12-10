@@ -1,0 +1,16 @@
+{
+ "S01": {"series": "wasserfall", "kicker": "BRUTTO → NETTO", "title": "Von 3.000 € brutto bleiben dir:", "big": "2.054 €", "bigTone": "ink"},
+ "S02": {"series": "mythos", "kicker": "MYTHOS-AKTE #1", "title": "„Mehr Brutto, weniger Netto?“", "verdict": "FALSCH"},
+ "S03": {"series": "kaufkraft", "kicker": "MINDESTLOHN 2015 → 2025", "title": "Plus 51 %. Real bleiben:", "big": "+17 %", "bigTone": "plus"},
+ "S04": {"series": "wachstum", "kicker": "MODELLRECHNUNG", "title": "10 Jahre später starten kostet:", "big": "36.777 €", "bigTone": "minus"},
+ "S05": {"series": "wasserfall", "kicker": "AZUBI · 1.100 € BRUTTO", "title": "Null Lohnsteuer. Netto trotzdem nur:", "big": "867 €", "bigTone": "ink"},
+ "S06": {"series": "mythos", "kicker": "MYTHOS-AKTE #2", "title": "Wird Weihnachtsgeld höher besteuert?", "verdict": "HALB WAHR"},
+ "S07": {"series": "wachstum", "kicker": "ZINSESZINS-UHR", "title": "10 Jahre bringen mehr Zinsen als 30.", "sub": "im Modell nachgerechnet"},
+ "S08": {"series": "kaufkraft", "kicker": "SCHÄTZ MAL", "title": "1.000 € von 2020 sind 2025 noch:", "big": "? €", "bigTone": "minus"},
+ "S09": {"series": "mythos", "kicker": "MYTHOS-AKTE #3", "title": "„25 € im Monat bringen nichts.“", "verdict": "JEIN"},
+ "S10": {"series": "kaufkraft", "kicker": "GELDGESCHENK 2015 → 2025", "title": "Oma schenkt immer noch 50 €? Fair wären:", "big": "64,50 €", "bigTone": "minus"},
+ "S11": {"series": "kaufkraft", "kicker": "72ER-REGEL", "title": "2,6 % Inflation halbieren deine Kaufkraft in", "big": "27 Jahren", "bigTone": "minus"},
+ "S12": {"series": "wasserfall", "kicker": "AB 01.01.2027", "title": "Minijob-Grenze steigt auf", "big": "633 €", "bigTone": "plus"},
+ "LV1": {"series": "wasserfall", "kicker": "3.000 € BRUTTO", "title": "Wo sind 946 €?", "big": "→ 2.054 €", "bigTone": "ink"},
+ "LV2": {"series": "wachstum", "kicker": "100 € IM MONAT · 40 JAHRE", "title": "148.252 € oder 58.879 €?", "sub": "", "verdict": "BEIDES STIMMT?"}
+}
