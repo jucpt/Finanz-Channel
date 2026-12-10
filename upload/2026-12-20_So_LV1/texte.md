@@ -22,14 +22,14 @@ KAPITEL
 00:00 Intro
 00:22 Die Abrechnung im Überblick
 01:01 Kapitel 1: Sozialversicherung
-03:00 Kapitel 2: Lohnsteuer
-05:06 Kapitel 3: Zum Mitrechnen – 2.000 €
-07:31 Kapitel 4: 1.100 bis 4.000 € im Vergleich
-08:09 Kapitel 5: Arbeitgeberseite
-08:46 Kapitel 6: Zwei Mythen
-09:26 Kapitel 7: 2027 – fest oder geplant?
-11:01 Zusammenfassung
-11:23 Endscreen
+02:59 Kapitel 2: Lohnsteuer
+05:03 Kapitel 3: Zum Mitrechnen – 2.000 €
+07:28 Kapitel 4: 1.100 bis 4.000 € im Vergleich
+08:05 Kapitel 5: Arbeitgeberseite
+08:42 Kapitel 6: Zwei Mythen
+09:21 Kapitel 7: 2027 – fest oder geplant?
+10:56 Zusammenfassung
+11:18 Endscreen
 
 RECHENWEG & ANNAHMEN
 Annahmen: Rechtsstand 2026, Steuerklasse I, kinderlos (ab 23), ohne Kirchensteuer, Ø-Zusatzbeitrag 2,9 %. Das Modell weicht vom amtlichen Programmablaufplan um wenige Euro ab.
@@ -93,11 +93,11 @@ Höchstens 4 Elemente. Die Abschlussfrage und das „=“-Stempel-Motiv nicht ve
 ## Karten (Info-Karten, max. 5)
 | Zeit | Szene | Ziel | Teaser-Text | Ab wann |
 |---|---|---|---|---|
-| 07:32 | c28 (Azubi, 1.100 €) | Short S05 | „Azubi: null Lohnsteuer?“ | sofort |
-| 08:54 | c35 (Mythos 1) | Short S02 | „Mythos-Akte #1“ | sofort |
-| 09:07 | c36 (Mythos 2) | Short S06 | „Weihnachtsgeld nachgerechnet“ | sofort |
-| 09:37 | c38 (Mindestlohn/Minijob 2027) | Short S12 | „Minijob ab Januar“ | ab Sa 26.12.2026 nachtragen |
-| 11:24 | c44 (Ausblick nächstes Video) | LV2 | „100 € im Monat, ehrlich“ | ab So 27.12.2026 nachtragen |
+| 07:29 | c28 (Azubi, 1.100 €) | Short S05 | „Azubi: null Lohnsteuer?“ | sofort |
+| 08:49 | c35 (Mythos 1) | Short S02 | „Mythos-Akte #1“ | sofort |
+| 09:02 | c36 (Mythos 2) | Short S06 | „Weihnachtsgeld nachgerechnet“ | sofort |
+| 09:32 | c38 (Mindestlohn/Minijob 2027) | Short S12 | „Minijob ab Januar“ | ab Sa 26.12.2026 nachtragen |
+| 11:19 | c44 (Ausblick nächstes Video) | LV2 | „100 € im Monat, ehrlich“ | ab So 27.12.2026 nachtragen |
 
 Ob Karten auf Shorts verlinken können, in YouTube Studio prüfen [PRÜFEN]. Sonst nur die LV2-Karte setzen.
 

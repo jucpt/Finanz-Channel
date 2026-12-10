@@ -21,13 +21,13 @@ Alle Zahlen stammen aus `scripts/md/LV2.md` (Quelle der Wahrheit: `scripts/episo
 KAPITEL
 00:00 Intro
 00:25 Kapitel 1: Zinseszins
-02:24 Kapitel 2: Zeit oder Rate?
-03:35 Kapitel 3: Szenarien, Schwankung & Kosten
-05:32 Kapitel 4: Inflation
-07:04 Kapitel 5: Steuern
-08:25 Kapitel 6: Ergebnis
-09:24 Grenzen des Modells
-09:35 Endscreen
+02:22 Kapitel 2: Zeit oder Rate?
+03:34 Kapitel 3: Szenarien, Schwankung & Kosten
+05:30 Kapitel 4: Inflation
+07:01 Kapitel 5: Steuern
+08:21 Kapitel 6: Ergebnis
+09:20 Grenzen des Modells
+09:30 Endscreen
 
 RECHENWEG & ANNAHMEN
 Modell: 100 € am Monatsende, 40 Jahre, 5 % p. a. konstant angenommen. Monatszins = 1,05^(1/12) − 1 ≈ 0,407 %. Ohne Kosten, wo nicht anders genannt. Keine Prognose, keine Garantie.
@@ -84,11 +84,11 @@ Höchstens 4 Elemente, die Abschlussfrage nicht verdecken. Plan.csv: „Endscree
 ## Karten (Info-Karten, max. 5)
 | Zeit | Szene | Ziel | Teaser-Text |
 |---|---|---|---|
-| 01:52 | c07 (Zuwachs in den letzten 10 Jahren) | Short S07 | „10 Jahre > 30 Jahre?“ |
-| 02:05 | c08 (72er-Regel) | Short S11 | „72er-Regel bei Inflation“ |
-| 02:54 | c11 (Start 25 vs. 35) | Short S04 | „Start mit 25 oder 35“ |
-| 03:12 | c12 (25 € im Monat) | Short S09 | „Mythos: 25 € bringen nichts“ |
-| 05:32 | Kapitel 4 (Inflation) | Short S08 | „1.000 € von 2020“ |
+| 01:51 | c07 (Zuwachs in den letzten 10 Jahren) | Short S07 | „10 Jahre > 30 Jahre?“ |
+| 02:04 | c08 (72er-Regel) | Short S11 | „72er-Regel bei Inflation“ |
+| 02:52 | c11 (Start 25 vs. 35) | Short S04 | „Start mit 25 oder 35“ |
+| 03:10 | c12 (25 € im Monat) | Short S09 | „Mythos: 25 € bringen nichts“ |
+| 05:31 | c20 (Kapitel 4: Inflation) | Short S08 | „1.000 € von 2020“ |
 
 Ob Karten auf Shorts verlinken können, in YouTube Studio prüfen [PRÜFEN]. LV1 hängt am Endscreen.
 
