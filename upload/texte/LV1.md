@@ -43,7 +43,7 @@ Beispiel 3.000 € brutto:
 Zum Mitrechnen, 2.000 € brutto:
 – Sozialversicherung 186 + 26 + 175 + 48 = 435 €
 – 24.000 € − Pauschalen − 4.836 € Vorsorgepauschale = 17.898 € zu versteuern → 1.058 € im Jahr, rund 88 € im Monat
-– Netto 1.476,83 €
+– Netto 1.476,84 € (Lohnsteuer wie im amtlichen Programmablaufplan auf den Cent abgerundet)
 
 Vergleich (Klasse I): 1.100 € (Azubi unter 23) → 867,35 € · 2.000 € → rund 1.477 € · 3.000 € → 2.054 € · 4.000 € → rund 2.606 €. Abzugsquote: 21 % beim Azubi, 34,9 % bei 4.000 €.
 

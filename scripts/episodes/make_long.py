@@ -30,7 +30,7 @@ def nid(ep):
 
 A = LV1
 vt2, vt3, bbg, e27 = L1['vsp_teile']['2000'], L1['vsp_teile']['3000'], L1['bbg'], L1['entwurf_2027']
-add(A, nid(A), 'Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Abzug ist nicht die Steuer. Wir rechnen jeden Euro nach.',
+add(A, nid(A), 'Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Block ist nicht die Steuer. Wir rechnen jeden Euro nach.',
     dict(type='title', kicker='BRUTTO 3.000 €', title=f"Netto {eur(p3['netto'], 0)}. Wo sind {eur(p3['abzuege'], 0)}?", sub='Jeder Euro, nachgerechnet'), 'Intro')
 add(A, nid(A), 'Unser Beispiel: Steuerklasse eins, also ledig, kinderlos, ohne Kirchensteuer, Rechtsstand 2026. Andere Klassen rechnen wir hier nicht. Alles sind Beispielrechnungen, keine Steuerberatung.',
     dict(type='steps', title='Annahmen', basis='Beispielrechnung · keine Steuerberatung', lines=[dict(t='Jahr', v='2026'), dict(t='Steuerklasse', v='I (ledig)'), dict(t='Kinder', v='keine'), dict(t='Kirchensteuer', v='nein'), dict(t='KV-Zusatzbeitrag', v='2,9 % (Ø)')]))
@@ -236,7 +236,7 @@ add(B, nid(B), 'Und die kosten dann mehr. Die Frage ist also nicht, wie viele Eu
 add(B, nid(B), 'Diese 148.252 Euro gibt es erst in 40 Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro.',
     dict(type='line', title='Nominal vs. heutige Kaufkraft (5 %-Modell)', xTicks=[0, 10, 20, 30, 40], xLabel='Jahre', basis='Inflation 2 % p. a. angenommen (EZB-Ziel)',
          series=[dict(name='nominal', color='plus', points=L2['5pct']['kurve']), dict(name='in heutiger Kaufkraft', color='minus', points=L2['real_kurve_5pct'])]))
-add(B, nid(B), 'Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent halbiert sich die Kaufkraft nach rund 36 Jahren.',
+add(B, nid(B), 'Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent sagt sie 36 Jahre. Exakt halbiert sich die Kaufkraft nach 35 Jahren.',
     dict(type='steps', title='2 % Inflation, 40 Jahre', basis='Inflation konstant angenommen', lines=[dict(t='1,02 ^ 40', v=de(L2['inflation_faktor_40j'], 2)), dict(t='1 € heute in 40 Jahren', v=eur(L2['kaufkraft_1eur_40j'], 2) + ' Kaufkraft', tone='minus'),
       dict(t='72 ÷ 2 = Halbierung nach', v=f"{de(Z['S11']['halbierung_inflation_2']['regel'], 0)} J. (exakt {de(Z['S11']['halbierung_inflation_2']['exakt'], 0)})", total=True)]))
 add(B, nid(B), 'Das gilt auch für deine Einzahlungen. Deine 48.000 Euro sind in heutiger Kaufkraft nur rund 33.000 Euro wert, denn jede spätere Rate kauft schon weniger. Liegt das Geld unverzinst herum, bleiben am Ende rund 21.739 Euro Kaufkraft. Im Tagesgeld-Szenario sind es etwa 24.054 Euro, also auch weniger als eingezahlt. Und 2 Prozent sind nur eine Annahme. In den fünf Jahren bis 2025 stiegen die Preise im Schnitt um rund 4 Prozent pro Jahr.',

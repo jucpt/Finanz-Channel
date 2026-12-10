@@ -37,7 +37,7 @@
 ## Skript
 | Szene | Sprechtext | Bild |
 |---|---|---|
-| c00 | Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Abzug ist nicht die Steuer. Wir rechnen jeden Euro nach. | title: Netto 2.054 €. Wo sind 946 €? |
+| c00 | Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Block ist nicht die Steuer. Wir rechnen jeden Euro nach. | title: Netto 2.054 €. Wo sind 946 €? |
 | c01 | Unser Beispiel: Steuerklasse eins, also ledig, kinderlos, ohne Kirchensteuer, Rechtsstand 2026. Andere Klassen rechnen wir hier nicht. Alles sind Beispielrechnungen, keine Steuerberatung. | steps: Annahmen · Annahmen: Beispielrechnung · keine Steuerberatung |
 | c02 | Erst das Gesamtbild. Vom Brutto gehen vier Sozialversicherungen ab und die Lohnsteuer. Solidaritätszuschlag fällt bei diesem Gehalt nicht an. | waterfall: GEHALT 3.000 € · KLASSE I · Annahmen: Modell 2026 · Steuerklasse I · kinderlos · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 % |
 | c03 | Zusammen sind das 946 Euro, also 31,5 Prozent. Und wie versprochen: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit 652,50 Euro. | bars: Wohin die 946 € gehen |

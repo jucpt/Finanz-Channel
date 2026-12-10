@@ -42,6 +42,9 @@ Modell: 100 € am Monatsende, 40 Jahre, 5 % p. a. konstant angenommen. Monatszi
 – Inflation 2 % p. a. (EZB-Ziel): 1,02^40 ≈ 2,2 → 148.252 € entsprechen rund 67.142 € heutiger Kaufkraft. 48.000 € unverzinst → rund 21.739 €
 – Steuern (Verkauf am Ende in einem Jahr): Gewinn rund 100.252 € − 30 % Teilfreistellung (rund 30.076 €) − 1.000 € Sparerpauschbetrag = rund 69.177 € steuerpflichtig × 26,375 % = rund 18.245 € Steuer → rund 130.007 € nach Steuer
 – Ergebnis: 48.000 € eingezahlt → 148.252 € Modellwert → 130.007 € nach Steuer → 58.879 € in heutiger Kaufkraft
+– Fairer Vergleich real gegen real: Einzahlungen in heutiger Kaufkraft rund 33.126 € → 58.879 € = knapp das 1,8-Fache
+– Ohne Teilfreistellung (z. B. Zinsprodukte) wären es rund 26.178 € Steuer
+– Risiko-Beispiel: Einbruch −30 % zu Beginn von Jahr 40 → Endwert rund 104.145 € statt 148.252 € (Beispiel, keine Prognose)
 
 Vereinfachungen: Rendite konstant (in der Realität schwankend, Verlustjahre möglich), Vorabpauschale ignoriert, keine Kirchensteuer, Inflation konstant, Steuerregeln können sich ändern.
 

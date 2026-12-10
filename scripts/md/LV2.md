@@ -1,6 +1,6 @@
 # LV2 · 100 € im Monat, ehrlich (Langvideo 16:9)
 
-**Wörter:** 1254 (≈ 9.0 min bei 140 W/Min, plus Pausen/Endscreen)
+**Wörter:** 1258 (≈ 9.0 min bei 140 W/Min, plus Pausen/Endscreen)
 
 ## Titel-Varianten (Score)
 - 100 € im Monat sparen: Was nach Inflation und Steuern wirklich bleibt (8/10)
@@ -58,7 +58,7 @@
 | c20 | Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in 40 Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten. | chapter: Inflation |
 | c21 | Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen, sondern was du dir davon kaufen kannst. | title: Nominal ≠ real |
 | c22 | Diese 148.252 Euro gibt es erst in 40 Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro. | line: Nominal vs. heutige Kaufkraft (5 %-Modell) · Annahmen: Inflation 2 % p. a. angenommen (EZB-Ziel) |
-| c23 | Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent halbiert sich die Kaufkraft nach rund 36 Jahren. | steps: 2 % Inflation, 40 Jahre · Annahmen: Inflation konstant angenommen |
+| c23 | Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent sagt sie 36 Jahre. Exakt halbiert sich die Kaufkraft nach 35 Jahren. | steps: 2 % Inflation, 40 Jahre · Annahmen: Inflation konstant angenommen |
 | c24 | Das gilt auch für deine Einzahlungen. Deine 48.000 Euro sind in heutiger Kaufkraft nur rund 33.000 Euro wert, denn jede spätere Rate kauft schon weniger. Liegt das Geld unverzinst herum, bleiben am Ende rund 21.739 Euro Kaufkraft. Im Tagesgeld-Szenario sind es etwa 24.054 Euro, also auch weniger als eingezahlt. Und 2 Prozent sind nur eine Annahme. In den fünf Jahren bis 2025 stiegen die Preise im Schnitt um rund 4 Prozent pro Jahr. | bars: In heutiger Kaufkraft (2 % Inflation, 40 Jahre) · Annahmen: Einzahlungen monatlich abgezinst · Ø-Inflation 2020–2025: 4,0 % p. a. (Destatis VPI) |
 | c25 | Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. | chapter: Steuern |
 | c26 | 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten 48.000 Euro stammen ja schon aus versteuertem Netto. | steps: Die Regeln (vereinfacht) · Annahmen: § 32d, § 20 EStG · § 20 InvStG |

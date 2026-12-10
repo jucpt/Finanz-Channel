@@ -141,3 +141,19 @@ Format: Phase/Folge · Runde · Werte (Hook/Originalität/Klarheit/Fakten/Zielgr
 - Scores (Hook/Orig./Klarheit/Fakten/Zielgr./Marke/Plattform/Risiko): LV1 6/5/7/9/7/8/6/8 · LV2 7/6/7/9/8/9/6/7. 136 Zahlen nachgerechnet, 3 kosmetische Abweichungen (Rundung 1 Cent, Grenzsteuer-Kurve ruckelt).
 - **Schwach:** [PRÜFEN]-Tags im Bild, „sicher“-Versprechen zu 2027 (Reform nur Entwurf), LV2 vergleicht nominal mit real und wirkt einseitig (kein Verlustbeispiel), 45 s Vorlauf in LV1, leere Kapitelansagen, Disclaimer vor CTA.
 - **Geändert:** siehe Runde 2 (Überarbeitung durch separaten Bearbeiter, Ergebnis unten).
+
+### Kritik Runde 2 – docs/kritik-langvideos-r2.md (separater Kritiker)
+- Scores (Hook/Orig./Klarheit/Fakten/Zielgr./Marke/Plattform/Risiko): LV1 7/6/7/9/7/9/7/9 (Ø 7,6; R1 7,0) · LV2 7/7/7/9/8/9/7/8 (Ø 7,75; R1 7,4). 43 Zahlen unabhängig nachgerechnet, keine echten Fehler.
+- **Schwach:** LV1-Hook „der größte Abzug ist nicht die Steuer“ (größte Einzelzeile ist die Lohnsteuer, nur als Block sind die Sozialabgaben größer); LV2 „halbiert nach rund 36 Jahren“ (exakt 35,0); LV2 Tagesgeld-Szenario 0,5 % einseitig; LV1-Kapitel 2027 mit „Stand 10. Dezember“, Upload erst nach der Bundesratssitzung am 18.12.
+- **Geändert (letzte Überarbeitung, max. 2 Runden):** Hook → „der größte Block“, LV2 → „Faustregel 36, exakt 35 Jahre“, beide neu vertont. Upload-Texte an die neuen Zahlen angepasst (Netto 1.476,84 €, real-gegen-real 1,8-Fach, Einbruch-Beispiel, Steuer ohne Teilfreistellung).
+- **[SCHWACH]:** Hook, Originalität, Klarheit und Plattform-Eignung bleiben bei 6–7 → beide Langvideos formal [SCHWACH]. Entscheidung: nicht streichen. Sie sind faktisch sauber und vertiefen die Shorts; Retention wird nach Upload über die Zuschauerbindungs-Kurve geprüft. Offen: LV1-Kapitel 2027 nach dem 18.12. aktualisieren (Szenen c37/c40/c41 neu vertonen, nur diese Chunks neu rendern).
+
+## Phase 6/7 – Standbild-Prüfung & Cover
+- **Shorts (alle 12, je 1 Bild pro Szene):** S12-Bon: Zeile „Rente (Eigenanteil 3,6 %)“ brach um, roter Balken überdeckte „€“ → Label „Rente 3,6 %“, neu gerendert. S09: „real genau nichts übrig“ missverständlich → „real genau das, was du eingezahlt hast. Kein Plus.“, neu vertont und gerendert. Rest: Safe-Zone eingehalten, aber ohne Puffer (rechts 2–10 px Überstand bei Stempeln/1 Untertitel-Chip, vernachlässigbar).
+- **Cover/Thumbnails:** Standard-Prop zeigte fälschlich „0 €“ (S02/S06/S07/S09), „Weihnachtsgeld“ lief rechts über, „3.000 / € brutto“ getrennt, LV2-Stempel überdeckte den Kicker, „HALB WAHR“ zweizeilig → behoben (kein Default, Auto-Schriftgröße, geschütztes Leerzeichen vor €/%, Stempel unter dem Titel, einzeilige Stempel). Neu gerendert und geprüft.
+
+## Gesamt-Review – docs/gesamt-review.md
+- **Würde ich folgen?** Vielleicht, aber nicht nach Woche 1: Zahlen sauber, Look hochwertig, es fehlt ein Grund zum Wiederkommen (keine Persönlichkeit, Zahlen-Recycling aus den Langvideos).
+- **Massenproduziert?** Inhaltlich nein, strukturell ja (Risiko mittel): innerhalb einer Serie fast deckungsgleich, gleiche End-Card, 4× derselbe Loop-Trick.
+- Stärkste: S02, S08, S04 · Schwächste: S10, S12, S11.
+- **Für Woche 3–4:** keine Zahl doppelt verwenden, pro Short ein Bildelement, das es nur dort gibt, Kommentar-Behauptungen als Mythos-Akte aufgreifen (sichtbare Kuratierung), End-Card variieren.

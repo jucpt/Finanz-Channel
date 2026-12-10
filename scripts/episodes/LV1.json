@@ -112,7 +112,7 @@
  "scenes": [
   {
    "id": "c00",
-   "text": "Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Abzug ist nicht die Steuer. Wir rechnen jeden Euro nach.",
+   "text": "Von 3.000 Euro brutto kommen bei dir 2.054 Euro an. Und der größte Block ist nicht die Steuer. Wir rechnen jeden Euro nach.",
    "visual": {
     "type": "title",
     "kicker": "BRUTTO 3.000 €",
