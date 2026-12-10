@@ -79,7 +79,8 @@ export const Compare: React.FC<VProps> = ({v, s, series, format}) => {
   );
 };
 
-export const Myth: React.FC<VProps> = ({v, s}) => {
+export const Myth: React.FC<VProps> = ({v, s, series}) => {
+  const dark = series === 'mythos' || series === 'wasserfall';
   const a = useAppear(0);
   const stamp = useAppear(v.stampFirst ? 3 : 22, 10);
   const f = useAppear(v.stampFirst ? 30 : 40);
@@ -94,10 +95,10 @@ export const Myth: React.FC<VProps> = ({v, s}) => {
         <div style={{position: 'absolute', right: 10 * s, bottom: -46 * s, transform: `rotate(-11deg) scale(${interpolate(stamp, [0, 1], [2.2, 1])})`, opacity: stamp,
           border: `${9 * s}px solid ${vc}`, color: vc, fontFamily: F.head, fontWeight: 900, fontStretch: '120%', fontSize: (v.verdict.length > 7 ? 66 : 92) * s, padding: `${2 * s}px ${26 * s}px`, background: 'rgba(234,217,176,0.92)'}}>{v.verdict}</div>
       </div>
-      <div style={{opacity: f, transform: `translateY(${(1 - f) * 30}px)`, color: C.white}}>
-        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40 * s, color: C.marker}}>FAKT</div>
+      <div style={{opacity: f, transform: `translateY(${(1 - f) * 30}px)`, color: dark ? C.white : C.ink}}>
+        <div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40 * s, color: dark ? C.marker : C.ink, background: dark ? 'transparent' : C.marker, display: 'inline-block', padding: dark ? 0 : `0 ${10 * s}px`}}>FAKT</div>
         <div style={{fontFamily: F.head, fontWeight: 650, fontSize: (v.factSize ?? 54) * s, lineHeight: 1.2, marginTop: 10 * s}}>{v.fact}</div>
-        {v.note && <div style={{marginTop: 22 * s}}><Note s={s} delay={60} color={C.marker}>{v.note}</Note></div>}
+        {v.note && <div style={{marginTop: 22 * s}}><Note s={s} delay={60} color={dark ? C.marker : C.minus}>{v.note}</Note></div>}
       </div>
     </div>
   );
