@@ -6,43 +6,43 @@
  "titles": [
   [
    "100 € im Monat sparen: Was nach Inflation und Steuern wirklich bleibt",
-   9
+   8
   ],
   [
    "„100 € im Monat machen dich reich“ – nachgerechnet",
-   9
+   8
   ],
   [
    "Zinseszins ehrlich gerechnet: 48.000 € eingezahlt, und dann?",
-   8
-  ],
-  [
-   "100 € sparen für 40 Jahre: 3 Szenarien, Inflation, Steuern",
-   8
-  ],
-  [
-   "Was aus 100 € im Monat wird (mit Rechenweg)",
    7
   ],
   [
-   "Die Zinseszins-Rechnung, die dir keiner zeigt",
+   "100 € sparen für 40 Jahre: 3 Szenarien, Inflation, Steuern",
+   6
+  ],
+  [
+   "Was aus 100 € im Monat wird (mit Rechenweg)",
+   6
+  ],
+  [
+   "Zinseszins nachgerechnet: Was von 100 € im Monat real bleibt",
    6
   ],
   [
    "Sparen mit wenig Geld: Modellrechnung ohne Schönfärben",
-   7
+   5
   ],
   [
    "148.252 € oder 58.879 €? Beides stimmt.",
-   8
+   5
   ],
   [
    "Zinseszins, Inflation, Abgeltungsteuer – einfach erklärt",
-   7
+   5
   ],
   [
-   "Lohnt sich 100 € im Monat zu sparen? Nachgerechnet",
-   8
+   "Lohnt es sich, 100 € im Monat zu sparen? Nachgerechnet",
+   5
   ]
  ],
  "thumbs": [
@@ -57,7 +57,7 @@
   "§ 32d, § 20 EStG (Abgeltungsteuer 25 % + Soli, Sparerpauschbetrag 1.000 €)",
   "§ 20 InvStG (Teilfreistellung 30 % Aktienfonds)",
   "EZB-Inflationsziel 2 %",
-  "Destatis: Inflation 2020–2025"
+  "Destatis: VPI 2020 = 100, 2025 = 121,9 (Ø 4,0 % pro Jahr)"
  ],
  "chapters": [
   {
@@ -74,22 +74,22 @@
   },
   {
    "scene": "c13",
-   "title": "Kapitel 3: Szenarien & Kosten"
+   "title": "Kapitel 3: Szenarien, Schwankung & Kosten"
   },
   {
-   "scene": "c19",
+   "scene": "c20",
    "title": "Kapitel 4: Inflation"
   },
   {
-   "scene": "c24",
+   "scene": "c25",
    "title": "Kapitel 5: Steuern"
   },
   {
-   "scene": "c29",
+   "scene": "c30",
    "title": "Kapitel 6: Ergebnis"
   },
   {
-   "scene": "c32",
+   "scene": "c33",
    "title": "Grenzen des Modells"
   },
   {
@@ -100,7 +100,7 @@
  "scenes": [
   {
    "id": "c00",
-   "text": "„100 Euro im Monat machen dich reich.“ Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Und am Ende stehen zwei Zahlen, die beide stimmen: 148.252 Euro und 58.879 Euro.",
+   "text": "„100 Euro im Monat machen dich reich.“ Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Am Ende stehen zwei Zahlen, die beide stimmen: rund 148.000 Euro und knapp 59.000 Euro.",
    "visual": {
     "type": "title",
     "kicker": "MODELLRECHNUNG",
@@ -124,7 +124,7 @@
   },
   {
    "id": "c02",
-   "text": "Kapitel eins: Wie Zinseszins rechnet.",
+   "text": "Du legst jeden Monat 100 Euro zur Seite. Im Modell wächst das Geld mit 5 Prozent Rendite pro Jahr, gleichmäßig. Das gibt es so nicht, aber es macht die Mathematik sichtbar.",
    "visual": {
     "type": "chapter",
     "no": 1,
@@ -133,7 +133,7 @@
   },
   {
    "id": "c03",
-   "text": "Du legst jeden Monat 100 Euro zur Seite. Im Modell wächst das Geld mit 5 Prozent im Jahr, umgerechnet auf Monate. Nach einem Jahr hast du 1.200 Euro eingezahlt und 1.227 Euro Modellwert.",
+   "text": "Umgerechnet auf Monate heißt das: Nach einem Jahr hast du 1.200 Euro eingezahlt und rund 1.227 Euro Modellwert.",
    "visual": {
     "type": "steps",
     "title": "Jahr 1",
@@ -624,7 +624,7 @@
   },
   {
    "id": "c09",
-   "text": "Kapitel zwei: Was wirkt stärker, früher anfangen oder mehr einzahlen?",
+   "text": "Was wirkt stärker: früher anfangen oder mehr einzahlen? Ein Beispiel mit 50 Euro im Monat, jeweils bis 67.",
    "visual": {
     "type": "chapter",
     "no": 2,
@@ -633,7 +633,7 @@
   },
   {
    "id": "c10",
-   "text": "Ein Beispiel mit 50 Euro im Monat, jeweils bis 67. Person A startet mit 25 und zahlt 25.200 Euro ein. Person B startet mit 35 und zahlt 19.200 Euro ein. Im 5-Prozent-Modell hat A am Ende rund 82.982 Euro. B kommt nur auf rund 46.206.",
+   "text": "Person A startet mit 25 und zahlt 25.200 Euro ein. Person B startet mit 35 und zahlt 19.200 Euro ein. Im 5-Prozent-Modell hat A am Ende rund 82.982 Euro. B kommt nur auf rund 46.206.",
    "visual": {
     "type": "line",
     "title": "50 € im Monat bis 67: Start mit 25 vs. 35",
@@ -1013,7 +1013,7 @@
   },
   {
    "id": "c13",
-   "text": "Kapitel drei: Die Annahme entscheidet alles.",
+   "text": "Kurz zu den Begriffen: Ein Zins ist vorher fest vereinbart. Eine Rendite steht erst am Ende fest, mit allen Gewinnen und Verlusten.",
    "visual": {
     "type": "chapter",
     "no": 3,
@@ -1022,7 +1022,7 @@
   },
   {
    "id": "c14",
-   "text": "Kurz zu den Begriffen. Zins ist vorher fest vereinbart. Rendite ist das, was am Ende tatsächlich herauskommt, mit allen Gewinnen und Verlusten. Im Modell behandeln wir beides gleich: als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video.",
+   "text": "Im Modell behandeln wir beides gleich, als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video.",
    "visual": {
     "type": "title",
     "title": "Zins ≠ Rendite",
@@ -1032,7 +1032,7 @@
   },
   {
    "id": "c15",
-   "text": "Niemand weiß, welcher Zins oder welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien. Bei 3 Prozent werden daraus rund 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent sogar 247.154 Euro.",
+   "text": "Niemand weiß, welche Rendite in 40 Jahren herauskommt. Deshalb drei Szenarien. Bei 3 Prozent werden daraus rund 91.719 Euro. Bei 5 Prozent 148.252. Bei 7 Prozent sogar 247.154 Euro.",
    "visual": {
     "type": "line",
     "title": "Drei Annahmen, 100 € im Monat",
@@ -1561,7 +1561,7 @@
   },
   {
    "id": "c16",
-   "text": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle. Unser Modell glättet das bewusst.",
+   "text": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle.",
    "visual": {
     "type": "title",
     "title": "Echte Renditen schwanken.",
@@ -1571,13 +1571,135 @@
   },
   {
    "id": "c17",
-   "text": "Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen 0,5 Prozent Zins, und zwar über die ganze Zeit. Dann werden aus 48.000 Euro rund 53.112 Euro. In heutiger Kaufkraft sind das bei 2 Prozent Inflation nur etwa 24.054 Euro. Weniger Schwankung heißt hier: deutlich weniger Wachstum.",
+   "text": "Ein Beispiel: Fällt der Wert zu Beginn des letzten Jahres um 30 Prozent, sind auf einen Schlag rund 42.000 Euro weg. Danach wächst es im Modell wieder mit 5 Prozent. Trotzdem stehen am Ende nur rund 104.000 statt 148.000 Euro da. Und ein echter Einbruch kann länger dauern oder sich wiederholen.",
+   "visual": {
+    "type": "line",
+    "title": "Einbruch −30 % zu Beginn von Jahr 40 (Modell)",
+    "xTicks": [
+     30,
+     35,
+     40
+    ],
+    "xLabel": "Jahre",
+    "basis": "Modell: 5 % p. a., einmaliger Einbruch −30 % · vor Steuern · Beispiel, keine Prognose",
+    "note": "−44.108 € am Ende (30 % weniger)",
+    "series": [
+     {
+      "name": "ohne Einbruch",
+      "color": "plus",
+      "points": [
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        40,
+        148252
+       ]
+      ]
+     },
+     {
+      "name": "mit Einbruch",
+      "color": "minus",
+      "points": [
+       [
+        30,
+        81538
+       ],
+       [
+        31,
+        86842
+       ],
+       [
+        32,
+        92411
+       ],
+       [
+        33,
+        98259
+       ],
+       [
+        34,
+        104399
+       ],
+       [
+        35,
+        110846
+       ],
+       [
+        36,
+        117616
+       ],
+       [
+        37,
+        124724
+       ],
+       [
+        38,
+        132187
+       ],
+       [
+        39,
+        140024
+       ],
+       [
+        39.05,
+        98017
+       ],
+       [
+        40,
+        104145
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "text": "Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen 0,5 Prozent Zins über die ganze Zeit. Dann werden aus 48.000 Euro rund 53.000 Euro. Tagesgeld schwankt nicht, wächst aber deutlich weniger. Eine schwankende Anlage kann mehr bringen, aber auch genau dann tief stehen, wenn du das Geld brauchst. Was davon zu dir passt, kann dieses Video nicht sagen.",
    "visual": {
     "type": "bars",
-    "title": "Nach 40 Jahren, 100 € im Monat (Modell)",
+    "title": "Nach 40 Jahren, 100 € im Monat (Modell, nominal)",
     "suffix": " €",
     "decimals": 0,
-    "basis": "Zinssätze über 40 Jahre konstant angenommen · keine Garantie",
+    "basis": "Zinssätze über 40 Jahre konstant angenommen · keine Garantie · keine Empfehlung",
     "items": [
      {
       "label": "0 % (unverzinst)",
@@ -1604,8 +1726,8 @@
    }
   },
   {
-   "id": "c18",
-   "text": "Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir 1 Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus 5 Prozent dann effektiv 4. Das kostet im Modell 32.146 Euro Endwert. Rund 22 Prozent weniger, nur durch einen Prozentpunkt. Das sind rund zwei Drittel von allem, was du in 40 Jahren selbst einzahlst.",
+   "id": "c19",
+   "text": "Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir 1 Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus 5 Prozent dann effektiv 4. Das kostet im Modell 32.146 Euro Endwert. Rund 22 Prozent weniger, nur durch einen Prozentpunkt. Und selbst diese Zahlen sind geschönt, denn in 40 Jahren kostet alles mehr.",
    "visual": {
     "type": "compare",
     "left": {
@@ -1625,8 +1747,8 @@
    }
   },
   {
-   "id": "c19",
-   "text": "Kapitel vier: Inflation.",
+   "id": "c20",
+   "text": "Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in 40 Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten.",
    "visual": {
     "type": "chapter",
     "no": 4,
@@ -1634,8 +1756,8 @@
    }
   },
   {
-   "id": "c20",
-   "text": "Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in 40 Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten. Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen. Sondern, was du dir davon kaufen kannst.",
+   "id": "c21",
+   "text": "Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen, sondern was du dir davon kaufen kannst.",
    "visual": {
     "type": "title",
     "title": "Nominal ≠ real",
@@ -1644,7 +1766,7 @@
    }
   },
   {
-   "id": "c21",
+   "id": "c22",
    "text": "Diese 148.252 Euro gibt es erst in 40 Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der EZB von 2 Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa 67.142 Euro.",
    "visual": {
     "type": "line",
@@ -2003,7 +2125,7 @@
    }
   },
   {
-   "id": "c22",
+   "id": "c23",
    "text": "Was heißen 2 Prozent über 40 Jahre? Rechne 1,02 hoch 40. Ergebnis: rund 2,2. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in 40 Jahren nur noch so viel wie heute etwa 45 Cent. Auch die Faustregel von vorhin passt: Bei 2 Prozent halbiert sich die Kaufkraft nach rund 36 Jahren.",
    "visual": {
     "type": "steps",
@@ -2028,28 +2150,34 @@
    }
   },
   {
-   "id": "c23",
-   "text": "Zum Vergleich: Liegen die 48.000 Euro einfach unverzinst herum, sind sie am Ende nur noch rund 21.739 Euro heutige Kaufkraft wert. Zur Erinnerung: In den fünf Jahren bis 2025 stiegen die Preise um 21,9 Prozent.",
+   "id": "c24",
+   "text": "Das gilt auch für deine Einzahlungen. Deine 48.000 Euro sind in heutiger Kaufkraft nur rund 33.000 Euro wert, denn jede spätere Rate kauft schon weniger. Liegt das Geld unverzinst herum, bleiben am Ende rund 21.739 Euro Kaufkraft. Im Tagesgeld-Szenario sind es etwa 24.054 Euro, also auch weniger als eingezahlt. Und 2 Prozent sind nur eine Annahme. In den fünf Jahren bis 2025 stiegen die Preise im Schnitt um rund 4 Prozent pro Jahr.",
    "visual": {
-    "type": "compare",
-    "left": {
-     "label": "48.000 € ohne Zins",
-     "value": 48000,
-     "suffix": " €"
-    },
-    "right": {
-     "label": "heutige Kaufkraft",
-     "value": 21738.74,
-     "suffix": " €",
-     "dark": true
-    },
-    "delta": "2 % Inflation, 40 Jahre",
-    "deltaTone": "minus"
+    "type": "bars",
+    "title": "In heutiger Kaufkraft (2 % Inflation, 40 Jahre)",
+    "suffix": " €",
+    "decimals": 0,
+    "basis": "Einzahlungen monatlich abgezinst · Ø-Inflation 2020–2025: 4,0 % p. a. (Destatis VPI)",
+    "items": [
+     {
+      "label": "deine Einzahlungen (100 €/Monat)",
+      "value": 33126.41,
+      "highlight": true
+     },
+     {
+      "label": "0 % (unverzinst) nach 40 Jahren",
+      "value": 21738.74
+     },
+     {
+      "label": "0,5 % (Tagesgeld-Szenario) nach 40 Jahren",
+      "value": 24053.89
+     }
+    ]
    }
   },
   {
-   "id": "c24",
-   "text": "Kapitel fünf: Steuern.",
+   "id": "c25",
+   "text": "Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer.",
    "visual": {
     "type": "chapter",
     "no": 5,
@@ -2057,8 +2185,8 @@
    }
   },
   {
-   "id": "c25",
-   "text": "Auf Kapitalerträge fallen in Deutschland 25 Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen 26,375 Prozent, ohne Kirchensteuer. 1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten 48.000 Euro stammen ja schon aus versteuertem Netto.",
+   "id": "c26",
+   "text": "1.000 Euro Gewinn pro Jahr bleiben steuerfrei, der Sparerpauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten 48.000 Euro stammen ja schon aus versteuertem Netto.",
    "visual": {
     "type": "steps",
     "title": "Die Regeln (vereinfacht)",
@@ -2080,7 +2208,7 @@
    }
   },
   {
-   "id": "c26",
+   "id": "c27",
    "text": "Für Aktienfonds gilt zusätzlich eine Teilfreistellung: 30 Prozent der Gewinne bleiben steuerfrei. Der Grund: Fonds zahlen auf einen Teil ihrer Erträge schon selbst Steuern. Rechnen wir mit. Im Modell wird alles nach 40 Jahren auf einmal verkauft. Gewinn: rund 100.252 Euro. Davon 30 Prozent steuerfrei, das sind rund 30.076 Euro. Dann noch der Sparerpauschbetrag. Steuerpflichtig bleiben rund 69.177 Euro.",
    "visual": {
     "type": "waterfall",
@@ -2113,11 +2241,12 @@
    }
   },
   {
-   "id": "c27",
-   "text": "Darauf 26,375 Prozent: rund 18.245 Euro Steuer. Das sind gut 18 Prozent des Gewinns. Nach Steuer bleiben rund 130.007 Euro.",
+   "id": "c28",
+   "text": "Darauf 26,375 Prozent: rund 18.245 Euro Steuer. Das sind gut 18 Prozent des Gewinns. Nach Steuer bleiben rund 130.007 Euro. Ohne Teilfreistellung, etwa bei Zinsprodukten, wären es rund 26.178 Euro Steuer.",
    "visual": {
     "type": "steps",
     "title": "Nach Steuer",
+    "note": "ohne Teilfreistellung: 26.178 € Steuer",
     "lines": [
      {
       "t": "steuerpflichtig",
@@ -2141,8 +2270,8 @@
    }
   },
   {
-   "id": "c28",
-   "text": "Eine Sache haben wir vereinfacht ignoriert: die Vorabpauschale. Sie besteuert bei Fonds schon während der Laufzeit einen Teil der Erträge und wird beim Verkauf wieder vom Gewinn abgezogen. Sie verschiebt Steuer also eher nach vorn. Und das Tagesgeld-Szenario? Zinsen sind voll steuerpflichtig, ohne Teilfreistellung. Im Modell bleiben sie aber jedes Jahr unter dem Sparerpauschbetrag, höchstens rund 261 Euro. Vorausgesetzt, du hast sonst keine Kapitalerträge.",
+   "id": "c29",
+   "text": "Die Vorabpauschale haben wir ignoriert. Sie verschiebt Steuer vor allem nach vorn, Details stehen in der Beschreibung.",
    "visual": {
     "type": "list",
     "title": "Vereinfacht & angenommen",
@@ -2150,14 +2279,14 @@
      "Vorabpauschale: ignoriert",
      "Kirchensteuer: nicht eingerechnet",
      "Verkauf komplett im Jahr 40",
-     "Tagesgeld-Zinsen: max. 261 €/Jahr < 1.000 €"
+     "Tagesgeld-Zinsen: max. 261 €/Jahr < 1.000 € (ohne andere Kapitalerträge)"
     ],
     "note": "Keine Steuerberatung"
    }
   },
   {
-   "id": "c29",
-   "text": "Kapitel sechs: Alles zusammen. Jetzt stapeln wir Zinseszins, Steuern und Inflation aufeinander, alles im 5-Prozent-Modell.",
+   "id": "c30",
+   "text": "Jetzt stapeln wir alles aufeinander, im 5-Prozent-Modell. Eingezahlt hast du 48.000 Euro, der Modellwert liegt bei 148.252.",
    "visual": {
     "type": "chapter",
     "no": 6,
@@ -2165,14 +2294,15 @@
    }
   },
   {
-   "id": "c30",
-   "text": "Eingezahlt 48.000 Euro. Modellwert 148.252. Nach Steuer 130.007. Und in heutiger Kaufkraft bei 2 Prozent Inflation: 58.879 Euro. Das ist die ehrlichste der vier Zahlen.",
+   "id": "c31",
+   "text": "Nach Steuer bleiben 130.007. Und in heutiger Kaufkraft bei 2 Prozent Inflation: 58.879 Euro. Das ist die ehrlichste der vier Zahlen. Mit 3 Prozent Inflation wären es nur knapp 40.000 Euro.",
    "visual": {
     "type": "waterfall",
     "title": "100 € × 40 JAHRE · 5 %-MODELL",
     "width": 1100,
     "decimals": 0,
     "basis": "5 % p. a., 2 % Inflation, Steuer-Vereinfachung wie oben · keine Garantie",
+    "note": "bei 3 % Inflation: 39.855 €",
     "items": [
      {
       "label": "Modellwert",
@@ -2203,44 +2333,30 @@
    }
   },
   {
-   "id": "c31",
-   "text": "Also: Machen 100 Euro im Monat reich? Jein. Aus 48.000 eingezahlten Euro werden im Modell real etwa 59.000. Das ist ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real sogar weniger übrig, als du eingezahlt hast. Die Hebel, die du beeinflussen kannst, sind Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand.",
+   "id": "c32",
+   "text": "Also: Machen 100 Euro im Monat reich? Jein. Fair ist nur der Vergleich real mit real. Deine Einzahlungen sind heute rund 33.000 Euro Kaufkraft wert. Daraus werden im Modell real knapp 59.000, also knapp das 1,8-Fache. Ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real weniger übrig, als du eingezahlt hast. Beeinflussen kannst du Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand.",
    "visual": {
     "type": "myth",
-    "no": "#LV2",
+    "no": "",
     "myth": "100 € im Monat machen dich reich.",
     "verdict": "JEIN",
-    "fact": "48.000 € rein → ≈ 58.879 € heutige Kaufkraft (Modell)",
-    "factSize": 48,
-    "note": "Tagesgeld-Szenario real: 24.053,89 €"
-   }
-  },
-  {
-   "id": "c32",
-   "text": "Und noch einmal, was nicht im Modell steckt: Renditen schwanken, Verlustjahre kommen vor. Die Inflation ist nicht jedes Jahr gleich. Kosten hängen vom Produkt ab. Steuerregeln können sich in 40 Jahren ändern. Und deine persönliche Lage kennt dieses Video nicht.",
-   "visual": {
-    "type": "list",
-    "title": "Nicht im Modell",
-    "items": [
-     "Schwankungen & Verlustjahre",
-     "Schwankende Inflation",
-     "Produktkosten",
-     "Vorabpauschale & künftige Steuerregeln",
-     "Deine persönliche Lage"
-    ]
+    "fact": "33.126 € rein → 58.879 € (beides heutige Kaufkraft, Modell)",
+    "factSize": 44,
+    "note": "Tagesgeld-Szenario real: 24.054 €"
    }
   },
   {
    "id": "c33",
-   "text": "Darum zum Schluss noch einmal klar: Das ist keine Anlageberatung und keine Empfehlung, sondern eine Rechnung zum Nachvollziehen. Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach.",
+   "text": "Nicht im Modell stecken echte Verlustphasen, schwankende Inflation, Produktkosten, neue Steuerregeln und deine persönliche Lage, darum ist das eine Rechnung zum Nachvollziehen und keine Empfehlung.",
    "visual": {
     "type": "sources",
+    "title": "Grenzen & Quellen",
     "lines": [
-     "Eigene Modellrechnung: konformer Monatszins, Einzahlung Monatsende",
-     "§ 32d, § 20 EStG; § 20 InvStG",
-     "EZB-Inflationsziel 2 %",
-     "Destatis VPI 2020 = 100 (2025: 121,9)",
-     "Keine Anlageberatung · keine Garantie"
+     "Nicht im Modell: Verlustphasen, schwankende Inflation, Produktkosten",
+     "Nicht im Modell: künftige Steuerregeln, deine persönliche Lage",
+     "Modell: konformer Monatszins, Einzahlung Monatsende",
+     "§ 32d, § 20 EStG · § 20 InvStG",
+     "EZB-Inflationsziel 2 % · Destatis VPI (2020 = 100)"
     ]
    }
   },

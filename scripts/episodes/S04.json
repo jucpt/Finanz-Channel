@@ -425,9 +425,9 @@
     "label": "Nötige Rate bei Start mit 35",
     "value": 89.8,
     "decimals": 2,
-    "suffix": " €/Monat",
+    "suffix": " €",
     "tone": "minus",
-    "sub": "statt 50 € – für denselben Endwert"
+    "sub": "pro Monat statt 50 € – für denselben Endwert"
    }
   },
   {

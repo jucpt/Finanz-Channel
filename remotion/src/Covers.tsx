@@ -25,10 +25,19 @@ const Logo: React.FC<{size: number; inverse?: boolean}> = ({size, inverse}) => (
   </div>
 );
 
-const Stamp: React.FC<{text: string; size: number}> = ({text, size}) => {
+const Stamp: React.FC<{text: string; size: number}> = ({text, size: s0}) => {
+  const size = text.length > 7 ? Math.round(s0 * 0.8) : s0;
   const col = text === 'STIMMT' ? C.plus : text === 'FALSCH' ? C.minus : C.jein;
   return <div style={{display: 'inline-block', border: `${size * 0.1}px solid ${col}`, color: col, background: 'rgba(234,217,176,0.95)', fontFamily: F.head, fontWeight: 900, fontStretch: '120%',
-    fontSize: size, padding: `0 ${size * 0.3}px`, transform: 'rotate(-9deg)'}}>{text}</div>;
+    fontSize: size, padding: `0 ${size * 0.3}px`, transform: 'rotate(-9deg)', whiteSpace: 'nowrap'}}>{text}</div>;
+};
+
+// Zahl und Einheit nie trennen
+const nb = (t?: string) => (t ?? '').replace(/(\d) (€|%|Jahre)/g, '$1\u00a0$2');
+// Schriftgröße so wählen, dass das längste Wort in die Breite passt (Archivo Black breit ~0,66 em pro Zeichen)
+const fitWord = (t: string, width: number, max: number) => {
+  const longest = Math.max(...t.split(/[\s]+/).map((w) => w.length));
+  return Math.min(max, Math.floor(width / (longest * 0.66)));
 };
 
 // 1080x1920 · Safe-Zone oben 300, rechts 150, unten 420
@@ -39,8 +48,8 @@ export const Cover: React.FC<CoverProps> = (p) => {
       <Bg series={p.series} />
       <div style={{position: 'absolute', left: 72, right: 150, top: 300, bottom: 420, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 44}}>
         {p.kicker && <div style={{alignSelf: 'flex-start', background: C.marker, color: C.ink, fontFamily: F.mono, fontWeight: 700, fontSize: 40, padding: '6px 18px', border: `3px solid ${C.ink}`}}>{p.kicker}</div>}
-        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '108%', fontSize: 112, lineHeight: 1.0, color: fg, textWrap: 'balance' as any}}>{p.title}</div>
-        {p.big && <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '115%', fontSize: 168, lineHeight: 0.95, color: tone(p.bigTone, p.series), whiteSpace: 'nowrap'}}>{p.big}</div>}
+        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '108%', fontSize: fitWord(p.title, 858, 112), lineHeight: 1.0, color: fg, textWrap: 'balance' as any}}>{nb(p.title)}</div>
+        {p.big && <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '115%', fontSize: Math.min(168, Math.floor(858 / (p.big.length * 0.74))), lineHeight: 0.95, color: tone(p.bigTone, p.series), whiteSpace: 'nowrap'}}>{nb(p.big)}</div>}
         {p.verdict && <div><Stamp text={p.verdict} size={110} /></div>}
         {p.sub && <div style={{fontFamily: F.hand, fontWeight: 700, fontSize: 66, color: p.series === 'mythos' ? C.marker : C.minus, transform: 'rotate(-2deg)'}}>{p.sub}</div>}
       </div>
@@ -57,10 +66,10 @@ export const Thumb: React.FC<CoverProps> = (p) => {
       <Bg series={p.series} scale={1.3} />
       <div style={{position: 'absolute', left: 90, top: 80, right: 90, bottom: 150, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 30}}>
         {p.kicker && <div style={{alignSelf: 'flex-start', background: C.marker, color: C.ink, fontFamily: F.mono, fontWeight: 700, fontSize: 46, padding: '6px 20px', border: `4px solid ${C.ink}`}}>{p.kicker}</div>}
-        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '112%', fontSize: 150, lineHeight: 0.98, color: fg, maxWidth: 1350}}>{p.title}</div>
+        <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '112%', fontSize: 150, lineHeight: 0.98, color: fg, maxWidth: 1350}}>{nb(p.title)}</div>
         {p.big && <div style={{fontFamily: F.head, fontWeight: 900, fontStretch: '118%', fontSize: 200, lineHeight: 0.9, color: tone(p.bigTone, p.series), whiteSpace: 'nowrap'}}>{p.big}</div>}
+        {p.verdict && <div style={{marginTop: 20}}><Stamp text={p.verdict} size={110} /></div>}
       </div>
-      {p.verdict && <div style={{position: 'absolute', right: 110, top: 120}}><Stamp text={p.verdict} size={130} /></div>}
       <div style={{position: 'absolute', right: 90, bottom: 60}}><Logo size={80} inverse={fg === C.white} /></div>
     </AbsoluteFill>
   );

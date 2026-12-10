@@ -273,7 +273,7 @@ E['S12'] = dict(id='S12', series='wasserfall', tag='Minijob 2027', bauform='A',
   scenes=[
     dict(id='s01', text='Ab Januar: 30 Euro mehr im Minijob. Die Grenze steigt auf 633 Euro. Davon gehen knapp 23 Euro in die Rente, außer du lässt dich befreien.',
          visual=dict(type='waterfall', title='MINIJOB · JAN 2027', basis='Rentenversicherungspflicht mit Befreiungsmöglichkeit · AG zahlt Pauschalen extra', decimals=2, items=[
-           dict(label='Minijob-Lohn', value=633, kind='start'), dict(label='Rente (Eigenanteil 3,6 %)', value=z['minijob_rv_eigenanteil'], kind='minus'), dict(label='AUSZAHLUNG', value=z['minijob_netto_mit_rv'], kind='total')])),
+           dict(label='Minijob-Lohn', value=633, kind='start'), dict(label='Rente 3,6 %', value=z['minijob_rv_eigenanteil'], kind='minus'), dict(label='AUSZAHLUNG', value=z['minijob_netto_mit_rv'], kind='total')])),
     dict(id='s02', text='Die Grenze hängt am Mindestlohn: 14,60 Euro mal 130, geteilt durch 3, aufgerundet. Macht 633 Euro.',
          visual=dict(type='steps', title='Minijob-Formel', basis='§ 8 Abs. 1a SGB IV · Mindestlohn 2027: 14,60 €', lines=[dict(t='Mindestlohn 2027', v='14,60 €'), dict(t='× 130 ÷ 3', v=de(Z['S10']['rechnung'],2) + ' €'), dict(t='aufgerundet', v='633 €', total=True, tone='plus')])),
     dict(id='s03', text='Der Mindestlohn steigt von 13,90 auf 14,60 Euro. In Vollzeit sind das rund 121 Euro mehr brutto im Monat.',

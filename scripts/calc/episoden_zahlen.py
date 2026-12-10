@@ -122,14 +122,28 @@ for k, v in Z.items():
 print('LV2', {k: (v if not isinstance(v, dict) else {a: b for a, b in v.items() if a != 'kurve'}) for k, v in Z['LV2'].items()})
 
 # ---- Zusatz LV1: Steuerkurve (Durchschnitts- und Grenzsteuersatz auf zvE) ----
+def grenz_analytisch(x):
+    """Grenzsteuersatz in % = Ableitung der Tarifformel § 32a EStG 2026 (ohne Abrundung, daher keine Treppen)."""
+    if x <= 12348:
+        return 0.0
+    if x <= 17799:
+        return (2 * 914.51 * (x - 12348) / 10000 + 1400) / 100
+    if x <= 69878:
+        return (2 * 173.10 * (x - 17799) / 10000 + 2397) / 100
+    if x <= 277825:
+        return 42.0
+    return 45.0
 kurve_avg, kurve_grenz = [], []
 for x in range(10000, 90001, 2000):
     st = est_2026(x)
     kurve_avg.append([x, r2(st / x * 100)])
-    kurve_grenz.append([x, r2((est_2026(x + 100) - st) / 100 * 100)])
+    kurve_grenz.append([x, r2(grenz_analytisch(x))])
+# Sprung am Grundfreibetrag sichtbar machen (0 % bis 12.348 €, ab 12.349 € 14 %)
+kurve_grenz += [[12348, 0.0], [12349, r2(grenz_analytisch(12349))]]
+kurve_grenz.sort()
 Z['LV1']['kurve_avg'] = kurve_avg
 Z['LV1']['kurve_grenz'] = kurve_grenz
-Z['LV1']['grenz_bei_zve'] = r2((est_2026(Z['LV1']['3000']['zve_jahr'] + 100) - est_2026(Z['LV1']['3000']['zve_jahr'])) / 100 * 100)
+Z['LV1']['grenz_bei_zve'] = r2(grenz_analytisch(Z['LV1']['3000']['zve_jahr']))
 Z['LV1']['monatlich_grundfreibetrag'] = r2(12348 / 12)
 # ---- Zusatz LV2: Kosten-Szenario 4 % (5 % minus 1 % Kosten, vereinfachend) ----
 s4 = sparplan(100, 0.04, 40)
@@ -175,7 +189,7 @@ def _vsp_teile(brutto_jahr, p=_P, kinderlos=True):
 Z['LV1']['vsp_teile'] = {str(b): _vsp_teile(b * 12) for b in (2000, 3000)}
 assert abs(Z['LV1']['vsp_teile']['2000']['summe'] - Z['LV1']['2000']['vorsorgepauschale']) < 0.01
 assert abs(Z['LV1']['vsp_teile']['3000']['summe'] - Z['LV1']['3000']['vorsorgepauschale']) < 0.01
-Z['LV1']['grenz_bei_zve_2000'] = r2((_est(Z['LV1']['2000']['zve_jahr'] + 100) - _est(Z['LV1']['2000']['zve_jahr'])) / 100 * 100)
+Z['LV1']['grenz_bei_zve_2000'] = r2(grenz_analytisch(Z['LV1']['2000']['zve_jahr']))
 Z['LV1']['jahresbrutto_2000'] = 2000 * 12
 Z['LV1']['ueber_gfb_2000'] = r2(Z['LV1']['2000']['zve_jahr'] - 12348)
 _kv_an_satz = (_P['kv'] + _P['kv_zusatz']) / 2
@@ -218,3 +232,55 @@ _st['steuer_anteil_gewinn'] = r2(_st['steuer'] / _st['gewinn'] * 100)
 json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
 print('R3', Z['LV1']['vsp_teile'], Z['LV1']['grenz_bei_zve_2000'], Z['LV1']['bbg'], Z['LV1']['entwurf_2027'])
 print('R3', {k: Z['LV2'][k] for k in ('zinsen_jahr1', 'zinsen_jahr40', 'erstes_jahr_zinsen_ueber_1200', 'regel72', 'sparrate', 'tagesgeld_0_5pct', 'kosten_anteil_endwert', 'inflation_faktor_40j', 'kaufkraft_1eur_40j')}, _st)
+
+# --- Runde-4-Zusatzwerte (Kritik Langvideos R1) ---
+# LV1: Lohnsteuer/Monat wie im PAP = Jahressteuer / 12, auf Cent abgerundet; Netto entsprechend
+def _pap(b, kinderlos=True):
+    lst_j = lohnsteuer_jahr(b * 12, kinderlos=kinderlos)
+    lst = math.floor(round(lst_j / 12 * 100, 6)) / 100
+    so = math.floor(round(soli(lst_j) / 12 * 100, 6)) / 100
+    sv = sv_an(b, kinderlos=kinderlos)['summe']
+    nt = r2(b - sv - lst - so)
+    return dict(lohnsteuer=lst, soli=so, sv_summe=r2(sv), netto=nt, abzuege=r2(b - nt), abzug_quote=r2((b - nt) / b * 100))
+Z['LV1']['pap'] = {'1100': _pap(1100, kinderlos=False), '2000': _pap(2000), '3000': _pap(3000), '4000': _pap(4000),
+                   '3000_mit_kind': _pap(3000, kinderlos=False), '3100': _pap(3100)}
+_pp = Z['LV1']['pap']
+_pp['kind_plus_3000'] = r2(_pp['3000_mit_kind']['netto'] - _pp['3000']['netto'])
+_pp['plus_netto_3100'] = r2(_pp['3100']['netto'] - _pp['3000']['netto'])
+_pp['sv_zu_lst_2000'] = r2(_pp['2000']['sv_summe'] / _pp['2000']['lohnsteuer'])
+_pp['sv_anteil_abzuege_3000'] = r2(_pp['3000']['sv_summe'] / _pp['3000']['abzuege'] * 100)
+_pp['lst_anteil_abzuege_3000'] = r2(100 - _pp['sv_anteil_abzuege_3000'])
+Z['LV1']['midijob_obergrenze_2026'] = 2000  # docs/recherche-werte.md: Midijob-Obergrenze 2.000 € (amtlich belegt)
+Z['LV1']['grenz_analytisch_3000'] = r2(grenz_analytisch(Z['LV1']['3000']['zve_jahr']))
+# LV2: Einzahlungen in heutiger Kaufkraft (Barwert bei 2 % Inflation, monatlich konform abgezinst)
+_ri = 1.02 ** (1 / 12) - 1
+_bw = sum(100 / (1 + _ri) ** m for m in range(1, 481))
+assert abs(_bw - sparplan(100, 0.02, 40)[-1][2] / 1.02 ** 40) < 0.01
+_l2 = Z['LV2']; _st = _l2['steuer_modell_5pct']
+_l2['einzahlungen_real_2pct'] = r2(_bw)
+_l2['real_faktor_nach_steuer'] = r2(_st['nach_steuer_real_2pct'] / _bw)
+_l2['real_plus_nach_steuer'] = r2(_st['nach_steuer_real_2pct'] - _bw)
+_l2['tagesgeld_0_5pct']['real_minus_vs_einz'] = r2(_l2['tagesgeld_0_5pct']['real_2pct'] - _bw)
+_l2['real_5pct_vor_steuer'] = r2(_l2['5pct']['wert'] / 1.02 ** 40)
+# LV2: Schwankungs-Beispiel: Einbruch -30 % zu Beginn des letzten Jahres (Jahr 40), danach wieder 5 % p. a.
+_rm5 = 1.05 ** (1 / 12) - 1
+_w39 = sparplan(100, 0.05, 39)[-1][2]
+_w = _w39 * 0.7
+_pfad = [[39, round(_w39)], [39.05, round(_w)]]
+for _mo in range(1, 13):
+    _w = _w * (1 + _rm5) + 100
+_l2['einbruch'] = dict(prozent=30, wert_j39=r2(_w39), verlust_im_einbruch=r2(_w39 * 0.3), endwert=r2(_w),
+                       minus_vs_modell=r2(_l2['5pct']['wert'] - _w), minus_pct=r2((1 - _w / _l2['5pct']['wert']) * 100),
+                       kurve_modell=[[j, round(w)] for j, e, w in sparplan(100, 0.05, 40) if j >= 30],
+                       kurve_einbruch=[[j, round(w)] for j, e, w in sparplan(100, 0.05, 39) if j >= 30] + [[39.05, round(_w39 * 0.7)], [40, round(_w)]])
+_l2['einbruch']['endwert_vs_einzahlung'] = r2(_w / 48000)
+# LV2: Inflation 2020–2025 im Schnitt pro Jahr (VPI 2020 = 100, 2025 = 121,9) und Sensitivität 3 % Inflation
+_l2['inflation_schnitt_2020_2025'] = r2(((121.9 / 100) ** (1 / 5) - 1) * 100)
+_l2['nach_steuer_real_3pct'] = r2(_st['nach_steuer'] / 1.03 ** 40)
+# LV2: Steuer ohne Teilfreistellung (z. B. Zinsprodukt), sonst gleiche Vereinfachung
+_st['steuer_ohne_tfs'] = r2((_st['gewinn'] - 1000) * 0.26375)
+json.dump(Z, open('zahlen.json', 'w'), ensure_ascii=False, indent=1)
+print('R4', _pp, Z['LV1']['grenz_bei_zve'], Z['LV1']['grenz_bei_zve_2000'])
+print('R4', {k: _l2[k] for k in ('einzahlungen_real_2pct', 'real_faktor_nach_steuer', 'real_plus_nach_steuer', 'real_5pct_vor_steuer', 'inflation_schnitt_2020_2025', 'nach_steuer_real_3pct')},
+      {k: v for k, v in _l2['einbruch'].items() if 'kurve' not in k}, _l2['tagesgeld_0_5pct'], _st['steuer_ohne_tfs'])
+print('R4 kurve_grenz', Z['LV1']['kurve_grenz'])

@@ -1,825 +1,5 @@
 [
  {
-  "dauer": 12.84,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c00",
-  "zeichen": 231,
-  "sprechtext": "Von dreitausend Euro brutto kommen bei dir zweitausendvierundfünfzig Euro an. neunhundertsechsundvierzig Euro gehen vorher weg. In diesem Video rechnen wir jeden einzelnen Euro nach: wohin er geht, warum, und was davon zurückkommt."
- },
- {
-  "dauer": 13.1,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c01",
-  "zeichen": 249,
-  "sprechtext": "Dazu schauen wir uns Gehälter von eintausendeinhundert bis viertausend Euro an, die Arbeitgeberseite, zwei verbreitete Mythen und das, was sich ab Januar zweitausendsiebenundzwanzig sicher ändert. Alles sind Beispielrechnungen, keine Steuerberatung."
- },
- {
-  "dauer": 8.87,
-  "lufs": -16.3,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c02",
-  "zeichen": 165,
-  "sprechtext": "Unser Standardbeispiel: Steuerklasse eins, kinderlos, keine Kirchensteuer, durchschnittlicher Zusatzbeitrag der Krankenkasse, Rechtsstand zweitausendsechsundzwanzig."
- },
- {
-  "dauer": 21.3,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c03",
-  "zeichen": 371,
-  "sprechtext": "Kurz zur Steuerklasse. Eins ist die Klasse für Ledige, also für viele in deinem Alter. Zwei gilt für Alleinerziehende, drei, vier und fünf für Verheiratete, sechs für einen Zweitjob. Die Klasse steuert vor allem, wie viel Lohnsteuer jeden Monat einbehalten wird. Die anderen Klassen rechnen wir hier nicht durch. Und die Kirchensteuer ist in keinem Beispiel eingerechnet."
- },
- {
-  "dauer": 8.46,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c04",
-  "zeichen": 141,
-  "sprechtext": "Erst das Gesamtbild. Vom Brutto gehen vier Sozialversicherungen ab und die Lohnsteuer. Solidaritätszuschlag fällt bei diesem Gehalt nicht an."
- },
- {
-  "dauer": 14.0,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c05",
-  "zeichen": 242,
-  "sprechtext": "Zusammen sind das neunhundertsechsundvierzig Euro, also einunddreißig Komma fünf Prozent. Und jetzt kommt das, was viele überrascht: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit sechshundertzweiundfünfzig Euro fünfzig."
- },
- {
-  "dauer": 8.25,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c06",
-  "zeichen": 166,
-  "sprechtext": "Fangen wir mit der Sozialversicherung an. Das Prinzip: Für jede Versicherung gibt es einen Beitragssatz, und den teilen sich meist du und dein Arbeitgeber zur Hälfte."
- },
- {
-  "dauer": 16.59,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c07",
-  "zeichen": 270,
-  "sprechtext": "Rentenversicherung: achtzehn Komma sechs Prozent, davon trägst du die Hälfte. Das sind neun Komma drei Prozent, also zweihundertneunundsiebzig Euro. Arbeitslosenversicherung: zwei Komma sechs Prozent, deine Hälfte sind eins Komma drei Prozent. Macht neununddreißig Euro."
- },
- {
-  "dauer": 16.03,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c08",
-  "zeichen": 271,
-  "sprechtext": "Krankenversicherung: allgemeiner Satz vierzehn Komma sechs Prozent plus Zusatzbeitrag der Kasse. Im Schnitt sind das zwei Komma neun Prozent. Deine Hälfte: acht Komma sieben fünf Prozent, also zweihundertzweiundsechzig Euro fünfzig. Bei einer teureren Kasse wird es mehr."
- },
- {
-  "dauer": 13.68,
-  "lufs": -16.3,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c09",
-  "zeichen": 232,
-  "sprechtext": "Pflegeversicherung: drei Komma sechs Prozent, deine Hälfte eins Komma acht. Ab dreiundzwanzig und ohne Kinder kommen null Komma sechs Prozentpunkte dazu, die du allein trägst. Macht zwei Komma vier Prozent, also zweiundsiebzig Euro."
- },
- {
-  "dauer": 18.08,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c10",
-  "zeichen": 304,
-  "sprechtext": "Warum ab dreiundzwanzig? So steht es im Gesetz: Den Zuschlag zahlen Kinderlose ab dem dreiundzwanzigsten Geburtstag, vorher nicht. Mit Kind fällt er weg. Bei dreitausend Euro sind das achtzehn Euro weniger Pflegebeitrag. Netto bleiben aber nur rund dreizehn Euro mehr, weil die Lohnsteuer minimal steigt."
- },
- {
-  "dauer": 13.7,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c11",
-  "zeichen": 239,
-  "sprechtext": "Summe Sozialversicherung: sechshundertzweiundfünfzig Euro fünfzig, das sind einundzwanzig Komma sieben fünf Prozent. Diese Quote bleibt bis zur Beitrags-Bemessungs-Grenze fast gleich, egal ob du zweitausend oder viertausend Euro verdienst."
- },
- {
-  "dauer": 32.51,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c12",
-  "zeichen": 547,
-  "sprechtext": "Was heißt Beitrags-Bemessungs-Grenze? Bis zu dieser Grenze zahlst du Prozent vom Brutto, darüber nichts mehr. In der Kranken- und Pflegeversicherung liegt sie zweitausendsechsundzwanzig bei fünftausendachthundertzwölf Euro fünfzig im Monat. Mehr als rund fünfhundertneun Euro Krankenkassenbeitrag zahlst du also nicht, beim durchschnittlichen Zusatzbeitrag. In der Rente liegt die Grenze bei achttausendvierhundertfünfzig Euro. Deshalb sinkt die Quote bei hohen Gehältern. Bei siebentausend Euro brutto liegt sie schon knapp unter zwanzig Prozent."
- },
- {
-  "dauer": 6.82,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c13",
-  "zeichen": 137,
-  "sprechtext": "Und das Geld ist nicht einfach weg: Daraus entstehen Rentenpunkte, dein Krankenversicherungsschutz und ein Anspruch auf Arbeitslosengeld."
- },
- {
-  "dauer": 5.07,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c14",
-  "zeichen": 99,
-  "sprechtext": "Jetzt zur Lohnsteuer. Sie ist komplizierter, weil sie nicht einfach ein Prozentsatz vom Brutto ist."
- },
- {
-  "dauer": 16.95,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c15",
-  "zeichen": 289,
-  "sprechtext": "Zuerst wird vom Jahresbrutto einiges abgezogen: eintausendzweihundertdreißig Euro Arbeitnehmer-Pauschbetrag und sechsunddreißig Euro Sonderausgaben-Pauschale. Dazu kommt die sogenannte Vorsorgepauschale. Sie bildet deine Sozialbeiträge ab, hier siebentausendzweihundertvierundfünfzig Euro."
- },
- {
-  "dauer": 27.45,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c16",
-  "zeichen": 476,
-  "sprechtext": "Wie kommt diese Zahl zustande? Der Rentenbeitrag zählt voll. Bei der Krankenversicherung wird mit einem etwas niedrigeren Satz gerechnet, dazu kommt die Pflege. Die Arbeitslosenversicherung zählt seit zweitausendsechsundzwanzig nur, solange Kranken, Pflege und Arbeitslos zusammen eintausendneunhundert Euro im Jahr nicht übersteigen. Bei dreitausend Euro liegen Kranken und Pflege schon bei dreitausendneunhundertsechs Euro. Für die Arbeitslosenversicherung bleibt also null."
- },
- {
-  "dauer": 11.09,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c17",
-  "zeichen": 199,
-  "sprechtext": "Auf diese siebenundzwanzigtausendvierhundertachtzig Euro wird der Einkommensteuertarif angewendet. Die ersten zwölftausenddreihundertachtundvierzig Euro sind steuerfrei, das ist der Grund-Freibetrag."
- },
- {
-  "dauer": 28.3,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c18",
-  "zeichen": 464,
-  "sprechtext": "Warum gerade dieser Betrag? Der Grund-Freibetrag soll das Existenzminimum steuerfrei lassen, also das, was du mindestens zum Leben brauchst. Geteilt durch zwölf sind das rund eintausendneunundzwanzig Euro im Monat. Weil vorher noch Pauschalen und Vorsorgepauschale abgehen, darf dein Brutto sogar höher liegen. Der Azubi mit eintausendeinhundert Euro kommt nur auf rund neuntausendeinhundertzweiundachtzig Euro zu versteuerndes Einkommen im Jahr. Lohnsteuer: null."
- },
- {
-  "dauer": 11.44,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c19",
-  "zeichen": 217,
-  "sprechtext": "Danach steigt der Steuersatz stufenlos, von vierzehn Prozent bis zweiundvierzig Prozent. Wichtig sind zwei Kurven: der Grenzsteuersatz, also die Steuer auf den nächsten Euro, und der Durchschnittssteuersatz auf alles."
- },
- {
-  "dauer": 14.03,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c20",
-  "zeichen": 242,
-  "sprechtext": "In unserem Beispiel liegt der Grenzsteuersatz bei siebenundzwanzig Prozent. Der Durchschnitt aber nur bei zwölf Komma acht Prozent. Das sind dreitausendfünfhundertsiebzehn Euro Steuer im Jahr, also gut zweihundertdreiundneunzig Euro im Monat."
- },
- {
-  "dauer": 6.41,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c21",
-  "zeichen": 132,
-  "sprechtext": "Genau diese Lücke zwischen Grenz- und Durchschnittssteuersatz erklärt gleich zwei Mythen. Aber vorher rechnest du einmal selbst mit."
- },
- {
-  "dauer": 6.46,
-  "lufs": -15.8,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c22",
-  "zeichen": 105,
-  "sprechtext": "Stift raus. Wir rechnen zweitausend Euro brutto komplett von Hand durch, mit denselben Annahmen wie eben."
- },
- {
-  "dauer": 18.87,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c23",
-  "zeichen": 283,
-  "sprechtext": "Schritt eins, die Sozialversicherung. neun Komma drei Prozent Rente sind einhundertsechsundachtzig Euro. Arbeitslosenversicherung: sechsundzwanzig Euro. Krankenversicherung: einhundertfünfundsiebzig Euro. Pflege: achtundvierzig Euro. Zusammen vierhundertfünfunddreißig Euro im Monat."
- },
- {
-  "dauer": 17.7,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c24",
-  "zeichen": 300,
-  "sprechtext": "Schritt zwei, aufs Jahr hochrechnen: vierundzwanzigtausend Euro. Davon gehen die beiden Pauschalen ab und die Vorsorgepauschale von viertausendachthundertsechsunddreißig Euro. Auch hier zählt die Arbeitslosenversicherung nicht mit. Bleiben siebzehntausendachthundertachtundneunzig Euro zu versteuern."
- },
- {
-  "dauer": 20.92,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c25",
-  "zeichen": 343,
-  "sprechtext": "Schritt drei, der Tarif. Von den siebzehntausendachthundertachtundneunzig Euro liegen nur rund fünftausendfünfhundertfünfzig Euro über dem Grund-Freibetrag. Auf diesen Teil steigen die Sätze von vierzehn auf vierundzwanzig Prozent. Ergebnis: eintausendachtundfünfzig Euro Steuer im Jahr. Durch zwölf sind das rund achtundachtzig Euro im Monat."
- },
- {
-  "dauer": 19.32,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c26",
-  "zeichen": 312,
-  "sprechtext": "Schritt vier, alles zusammen. Von zweitausend Euro gehen vierhundertfünfunddreißig Euro Sozialversicherung ab. Dazu rund achtundachtzig Euro Lohnsteuer. Es bleiben eintausendvierhundertsechsundsiebzig Euro dreiundachtzig. Hier ist die Steuer nur ein kleiner Teil: Die Sozialversicherung ist fast fünfmal so groß."
- },
- {
-  "dauer": 25.21,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c27",
-  "zeichen": 408,
-  "sprechtext": "So findest du das auf deiner Gehaltsabrechnung wieder. Oben steht das Gesamtbrutto. Dann das Steuer- und das Sozialversicherungs-Brutto, meist gleich, außer bei Extras wie Sachbezügen. Danach Lohnsteuer, Soli und Kirchensteuer. Dann die vier Versicherungen, jeweils nur dein Anteil. Darunter das Netto. Und ganz unten der Auszahlungsbetrag. Der kann kleiner sein, wenn zum Beispiel noch ein Jobticket abgeht."
- },
- {
-  "dauer": 14.83,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c28",
-  "zeichen": 258,
-  "sprechtext": "Zwei Zeilen stehen bei dir vermutlich auf null. Der Soli greift erst, wenn deine Lohnsteuer im Jahr über zwanzigtausenddreihundertfünfzig Euro liegt. Und die Kirchensteuer fällt nur an, wenn du Mitglied bist. In unseren Beispielen ist sie nicht eingerechnet."
- },
- {
-  "dauer": 22.52,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c29",
-  "zeichen": 368,
-  "sprechtext": "Jetzt vier Gehälter im Vergleich. Ein Azubi mit eintausendeinhundert Euro zahlt keine Lohnsteuer, das hast du eben gesehen. Ihm bleiben achthundertsiebenundsechzig Euro fünfunddreißig. Bei zweitausend Euro bleiben rund eintausendvierhundertsiebenundsiebzig. Bei dreitausend sind es zweitausendvierundfünfzig. Und bei viertausend rund zweitausendsechshundertsechs Euro."
- },
- {
-  "dauer": 13.82,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c30",
-  "zeichen": 225,
-  "sprechtext": "Die Abzugsquote steigt mit dem Gehalt. Beim Azubi sind es einundzwanzig Prozent. Bei viertausend Euro schon vierunddreißig Komma neun Prozent. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich."
- },
- {
-  "dauer": 5.57,
-  "lufs": -15.8,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c31",
-  "zeichen": 99,
-  "sprechtext": "Jetzt die andere Seite. Dein Arbeitgeber zahlt auf dein Brutto noch einmal seinen Anteil obendrauf."
- },
- {
-  "dauer": 19.49,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c32",
-  "zeichen": 306,
-  "sprechtext": "Rente zweihundertneunundsiebzig Euro, Krankenversicherung zweihundertzweiundsechzig Komma fünf null. Dazu Pflege vierundfünfzig und Arbeitslosenversicherung neununddreißig Euro. Zusammen sechshundertvierunddreißig Euro fünfzig. Ohne Umlagen und Unfallversicherung, die echten Kosten liegen also eher höher."
- },
- {
-  "dauer": 13.88,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c33",
-  "zeichen": 230,
-  "sprechtext": "Dein Arbeitsplatz kostet also mindestens dreitausendsechshundertvierunddreißig Euro fünfzig im Monat. Bei dir kommen zweitausendvierundfünfzig an. Von jedem Euro, den du kostest, landen rund siebenundfünfzig Cent auf deinem Konto."
- },
- {
-  "dauer": 1.95,
-  "lufs": -16.0,
-  "true_peak": -1.9,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c34",
-  "zeichen": 45,
-  "sprechtext": "Zwei Mythen, die du sicher schon gehört hast."
- },
- {
-  "dauer": 12.5,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c35",
-  "zeichen": 219,
-  "sprechtext": "Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von einhundert Euro mehr bleiben dir gut sechsundfünfzig Euro. Der höhere Satz gilt nur für die zusätzlichen Euros."
- },
- {
-  "dauer": 19.28,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c36",
-  "zeichen": 324,
-  "sprechtext": "Mythos zwei: Weihnachtsgeld wird höher besteuert. Halb wahr. Von eintausendfünfhundert Euro bleiben rund achthundertvierundvierzig Euro. Auf die Einmalzahlung wirkt die Progression wie auf jeden zusätzlichen Euro, hier zweiundzwanzig Prozent Lohnsteuer statt knapp zehn im Durchschnitt. Einen Sondertarif gibt es aber nicht."
- },
- {
-  "dauer": 10.32,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c37",
-  "zeichen": 197,
-  "sprechtext": "Zum Schluss: Was ändert sich ab Januar zweitausendsiebenundzwanzig? Hier trennen wir sauber zwischen beschlossen und geplant. Stand dieses Videos ist der neunte Dezember zweitausendsechsundzwanzig."
- },
- {
-  "dauer": 12.48,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c38",
-  "zeichen": 219,
-  "sprechtext": "Amtlich fest ist: Der Mindestlohn steigt auf vierzehn Euro sechzig, die Mini-Job-Grenze auf sechshundertdreiunddreißig Euro. Bei vierzig Stunden pro Woche sind das rund einhunderteinundzwanzig Euro mehr brutto im Monat."
- },
- {
-  "dauer": 21.03,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c39",
-  "zeichen": 360,
-  "sprechtext": "Laut DRV-Meldung ebenfalls beschlossen: höhere Beitrags-Bemessungs-Grenzen. In der Rente achttausendachthundertfünfzig Euro, in der Krankenversicherung sechstausenddreihundertfünfundsiebzig Euro im Monat. Das betrifft nur Gutverdiener. Wer über der Grenze liegt, zahlt beim durchschnittlichen Zusatzbeitrag bis zu neunundvierzig Euro mehr für die Krankenkasse."
- },
- {
-  "dauer": 24.52,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c40",
-  "zeichen": 407,
-  "sprechtext": "Geplant, aber noch nicht beschlossen: die Einkommensteuerreform. Der Grund-Freibetrag soll auf zwölftausendfünfhundertvierundsechzig Euro steigen. Das wären zweihundertsechzehn Euro mehr steuerfrei im Jahr. Der Arbeitnehmer-Pauschbetrag soll um zweihundert auf eintausendvierhundertdreißig Euro wachsen. Was das netto bringt, hängt am ganzen neuen Tarif. Den rechnen wir erst durch, wenn er beschlossen ist."
- },
- {
-  "dauer": 18.4,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c41",
-  "zeichen": 318,
-  "sprechtext": "Ebenfalls nur Entwurf: Der Pflegezuschlag für Kinderlose soll von null Komma sechs auf null Komma neun Prozentpunkte steigen. Bei dreitausend Euro brutto wären das neun Euro mehr Pflegebeitrag im Monat. Kommt die Reform nicht, gilt der Tarif von zweitausendsechsundzwanzig weiter, und unsere Rechnung bleibt die Basis."
- },
- {
-  "dauer": 14.74,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c42",
-  "zeichen": 248,
-  "sprechtext": "Zusammengefasst: Von dreitausend Euro brutto bleiben zweitausendvierundfünfzig. Rund siebzig Prozent der Abzüge sind Sozialversicherung, nur dreißig Prozent Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros."
- },
- {
-  "dauer": 8.15,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c43",
-  "zeichen": 160,
-  "sprechtext": "Deine eigene Zahl kannst du mit dem offiziellen Abgabenrechner des Finanzministeriums prüfen. Alle Quellen und unseren Rechenweg findest du in der Beschreibung."
- },
- {
-  "dauer": 9.57,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c44",
-  "zeichen": 183,
-  "sprechtext": "Welche Zeile auf deinem Gehaltszettel hat dich am meisten überrascht? Schreib es in die Kommentare. Im nächsten Video rechnen wir nach, was aus einhundert Euro im Monat wirklich wird."
- },
- {
-  "dauer": 0.8,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV1",
-  "szene": "c45",
-  "zeichen": 14,
-  "sprechtext": "Nachgerechnet."
- },
- {
-  "dauer": 17.43,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c00",
-  "zeichen": 289,
-  "sprechtext": "einhundert Euro im Monat machen dich reich. Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Und am Ende stehen zwei Zahlen, die beide stimmen: einhundertachtundvierzigtausendzweihundertzweiundfünfzig Euro und achtundfünfzigtausendachthundertneunundsiebzig Euro."
- },
- {
-  "dauer": 8.65,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c01",
-  "zeichen": 149,
-  "sprechtext": "Vorab: Das ist eine Modellrechnung. Keine Anlageberatung, kein Produkt, keine Garantie. Wir zeigen nur die Mathematik dahinter, mit offenen Annahmen."
- },
- {
-  "dauer": 2.3,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c02",
-  "zeichen": 37,
-  "sprechtext": "Kapitel eins: Wie Zinseszins rechnet."
- },
- {
-  "dauer": 14.84,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c03",
-  "zeichen": 244,
-  "sprechtext": "Du legst jeden Monat einhundert Euro zur Seite. Im Modell wächst das Geld mit fünf Prozent im Jahr, umgerechnet auf Monate. Nach einem Jahr hast du eintausendzweihundert Euro eingezahlt und eintausendzweihundertsiebenundzwanzig Euro Modellwert."
- },
- {
-  "dauer": 25.22,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c04",
-  "zeichen": 412,
-  "sprechtext": "Zum Mitrechnen: fünf Prozent im Jahr heißen nicht einfach ein Zwölftel davon pro Monat. Der passende Monatszins ist eins Komma null fünf hoch ein Zwölftel minus eins, rund null Komma vier null sieben Prozent. Im ersten Monat zahlst du einhundert Euro ein, Zinsen gibt es noch keine. Im zweiten Monat bringen diese einhundert Euro rund einundvierzig Cent Zinsen. Danach wächst jeder Betrag weiter, auch die Cents."
- },
- {
-  "dauer": 24.41,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c05",
-  "zeichen": 411,
-  "sprechtext": "Die Zinsen im ersten Jahr: rund siebenundzwanzig Euro. Klingt nach nichts, und das hat einen Grund. Dein Geld kommt ja erst nach und nach dazu. Jetzt spulen wir vor ins Jahr vierzig. Die Einzahlung ist dieselbe, wieder eintausendzweihundert Euro. Aber die Zinsen in diesem einen Jahr: rund siebentausendachtundzwanzig Euro. Ab Jahr fünfzehn bringen die Zinsen im Modell jedes Jahr mehr, als du selbst einzahlst."
- },
- {
-  "dauer": 15.5,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c06",
-  "zeichen": 249,
-  "sprechtext": "Zinsen auf Zinsen, Jahr für Jahr. Nach zehn Jahren stehen im Modell fünfzehntausendvierhundertsechsunddreißig Euro da. Nach vierzig Jahren einhundertachtundvierzigtausendzweihundertzweiundfünfzig Euro. Eingezahlt hast du davon achtundvierzigtausend."
- },
- {
-  "dauer": 12.63,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c07",
-  "zeichen": 201,
-  "sprechtext": "Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. In den letzten zehn Jahren kommen fast siebenundsechzigtausend Euro dazu. Davon sind nur zwölftausend Euro deine eigenen Einzahlungen."
- },
- {
-  "dauer": 19.03,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c08",
-  "zeichen": 332,
-  "sprechtext": "Eine Faustregel zum Kopfrechnen: die zweiundsiebziger-Regel. zweiundsiebzig geteilt durch den Zinssatz ergibt grob die Jahre, bis sich Geld verdoppelt. Bei drei Prozent sind das vierundzwanzig Jahre. Bei fünf Prozent gut vierzehn Jahre. Bei sieben Prozent gut zehn. Exakt gerechnet liegt die Regel jeweils nur wenige Monate daneben."
- },
- {
-  "dauer": 3.98,
-  "lufs": -15.8,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c09",
-  "zeichen": 69,
-  "sprechtext": "Kapitel zwei: Was wirkt stärker, früher anfangen oder mehr einzahlen?"
- },
- {
-  "dauer": 25.26,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c10",
-  "zeichen": 397,
-  "sprechtext": "Ein Beispiel mit fünfzig Euro im Monat, jeweils bis siebenundsechzig. Person A startet mit fünfundzwanzig und zahlt fünfundzwanzigtausendzweihundert Euro ein. Person B startet mit fünfunddreißig und zahlt neunzehntausendzweihundert Euro ein. Im fünf-Prozent-Modell hat A am Ende rund zweiundachtzigtausendneunhundertzweiundachtzig Euro. B kommt nur auf rund sechsundvierzigtausendzweihundertsechs."
- },
- {
-  "dauer": 16.86,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c11",
-  "zeichen": 271,
-  "sprechtext": "Der Unterschied beim Einzahlen: sechstausend Euro. Der Unterschied am Ende: rund sechsunddreißigtausendsiebenhundertsiebenundsiebzig Euro. Die zehn Jahre Vorsprung arbeiten also kräftig mit. Um gleichzuziehen, bräuchte B knapp neunzig Euro im Monat. Fast doppelt so viel."
- },
- {
-  "dauer": 24.27,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c12",
-  "zeichen": 360,
-  "sprechtext": "Und die Rate? Die wirkt ganz linear. Doppelte Rate, doppelter Endwert. Aus fünfundzwanzig Euro im Monat werden im Modell rund siebenunddreißigtausend Euro. Aus fünfzig Euro rund vierundsiebzigtausend. Aus einhundert Euro rund einhundertachtundvierzigtausend. Zeit wirkt also exponentiell, die Rate nur linear. Kleine Raten folgen trotzdem derselben Mathematik."
- },
- {
-  "dauer": 2.39,
-  "lufs": -17.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c13",
-  "zeichen": 44,
-  "sprechtext": "Kapitel drei: Die Annahme entscheidet alles."
- },
- {
-  "dauer": 16.37,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c14",
-  "zeichen": 271,
-  "sprechtext": "Kurz zu den Begriffen. Zins ist vorher fest vereinbart. Rendite ist das, was am Ende tatsächlich herauskommt, mit allen Gewinnen und Verlusten. Im Modell behandeln wir beides gleich: als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video."
- },
- {
-  "dauer": 22.15,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c15",
-  "zeichen": 350,
-  "sprechtext": "Niemand weiß, welcher Zins oder welche Rendite in vierzig Jahren herauskommt. Deshalb drei Szenarien. Bei drei Prozent werden daraus rund einundneunzigtausendsiebenhundertneunzehn Euro. Bei fünf Prozent einhundertachtundvierzigtausendzweihundertzweiundfünfzig. Bei sieben Prozent sogar zweihundertsiebenundvierzigtausendeinhundertvierundfünfzig Euro."
- },
- {
-  "dauer": 9.43,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c16",
-  "zeichen": 164,
-  "sprechtext": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle. Unser Modell glättet das bewusst."
- },
- {
-  "dauer": 23.8,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c17",
-  "zeichen": 395,
-  "sprechtext": "Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen null Komma fünf Prozent Zins, und zwar über die ganze Zeit. Dann werden aus achtundvierzigtausend Euro rund dreiundfünfzigtausendeinhundertzwölf Euro. In heutiger Kaufkraft sind das bei zwei Prozent Inflation nur etwa vierundzwanzigtausendvierundfünfzig Euro. Weniger Schwankung heißt hier: deutlich weniger Wachstum."
- },
- {
-  "dauer": 27.84,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c18",
-  "zeichen": 468,
-  "sprechtext": "Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir eins Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus fünf Prozent dann effektiv vier. Das kostet im Modell zweiunddreißigtausendeinhundertsechsundvierzig Euro Endwert. Rund zweiundzwanzig Prozent weniger, nur durch einen Prozentpunkt. Das sind rund zwei Drittel von allem, was du in vierzig Jahren selbst einzahlst."
- },
- {
-  "dauer": 1.79,
-  "lufs": -19.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c19",
-  "zeichen": 24,
-  "sprechtext": "Kapitel vier: Inflation."
- },
- {
-  "dauer": 15.66,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c20",
-  "zeichen": 264,
-  "sprechtext": "Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in vierzig Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten. Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen. Sondern, was du dir davon kaufen kannst."
- },
- {
-  "dauer": 16.65,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c21",
-  "zeichen": 303,
-  "sprechtext": "Diese einhundertachtundvierzigtausendzweihundertzweiundfünfzig Euro gibt es erst in vierzig Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der E-Z-B von zwei Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa siebenundsechzigtausendeinhundertzweiundvierzig Euro."
- },
- {
-  "dauer": 22.22,
-  "lufs": -16.2,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c22",
-  "zeichen": 378,
-  "sprechtext": "Was heißen zwei Prozent über vierzig Jahre? Rechne eins Komma null zwei hoch vierzig. Ergebnis: rund zwei Komma zwei. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in vierzig Jahren nur noch so viel wie heute etwa fünfundvierzig Cent. Auch die Faustregel von vorhin passt: Bei zwei Prozent halbiert sich die Kaufkraft nach rund sechsunddreißig Jahren."
- },
- {
-  "dauer": 16.13,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c23",
-  "zeichen": 307,
-  "sprechtext": "Zum Vergleich: Liegen die achtundvierzigtausend Euro einfach unverzinst herum, sind sie am Ende nur noch rund einundzwanzigtausendsiebenhundertneununddreißig Euro heutige Kaufkraft wert. Zur Erinnerung: In den fünf Jahren bis zweitausendfünfundzwanzig stiegen die Preise um einundzwanzig Komma neun Prozent."
- },
- {
-  "dauer": 1.45,
-  "lufs": -18.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c24",
-  "zeichen": 22,
-  "sprechtext": "Kapitel fünf: Steuern."
- },
- {
-  "dauer": 20.03,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c25",
-  "zeichen": 390,
-  "sprechtext": "Auf Kapitalerträge fallen in Deutschland fünfundzwanzig Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen sechsundzwanzig Komma drei sieben fünf Prozent, ohne Kirchensteuer. eintausend Euro Gewinn pro Jahr bleiben steuerfrei, der Sparer-Pauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten achtundvierzigtausend Euro stammen ja schon aus versteuertem Netto."
- },
- {
-  "dauer": 31.51,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c26",
-  "zeichen": 521,
-  "sprechtext": "Für Aktienfonds gilt zusätzlich eine Teil-Freistellung: dreißig Prozent der Gewinne bleiben steuerfrei. Der Grund: Fonds zahlen auf einen Teil ihrer Erträge schon selbst Steuern. Rechnen wir mit. Im Modell wird alles nach vierzig Jahren auf einmal verkauft. Gewinn: rund einhunderttausendzweihundertzweiundfünfzig Euro. Davon dreißig Prozent steuerfrei, das sind rund dreißigtausendsechsundsiebzig Euro. Dann noch der Sparer-Pauschbetrag. Steuerpflichtig bleiben rund neunundsechzigtausendeinhundertsiebenundsiebzig Euro."
- },
- {
-  "dauer": 12.55,
-  "lufs": -15.9,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c27",
-  "zeichen": 218,
-  "sprechtext": "Darauf sechsundzwanzig Komma drei sieben fünf Prozent: rund achtzehntausendzweihundertfünfundvierzig Euro Steuer. Das sind gut achtzehn Prozent des Gewinns. Nach Steuer bleiben rund einhundertdreißigtausendsieben Euro."
- },
- {
-  "dauer": 27.94,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c28",
-  "zeichen": 484,
-  "sprechtext": "Eine Sache haben wir vereinfacht ignoriert: die Vorab-Pauschale. Sie besteuert bei Fonds schon während der Laufzeit einen Teil der Erträge und wird beim Verkauf wieder vom Gewinn abgezogen. Sie verschiebt Steuer also eher nach vorn. Und das Tagesgeld-Szenario? Zinsen sind voll steuerpflichtig, ohne Teil-Freistellung. Im Modell bleiben sie aber jedes Jahr unter dem Sparer-Pauschbetrag, höchstens rund zweihunderteinundsechzig Euro. Vorausgesetzt, du hast sonst keine Kapitalerträge."
- },
- {
-  "dauer": 7.84,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c29",
-  "zeichen": 125,
-  "sprechtext": "Kapitel sechs: Alles zusammen. Jetzt stapeln wir Zinseszins, Steuern und Inflation aufeinander, alles im fünf-Prozent-Modell."
- },
- {
-  "dauer": 18.96,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c30",
-  "zeichen": 298,
-  "sprechtext": "Eingezahlt achtundvierzigtausend Euro. Modellwert einhundertachtundvierzigtausendzweihundertzweiundfünfzig. Nach Steuer einhundertdreißigtausendsieben. Und in heutiger Kaufkraft bei zwei Prozent Inflation: achtundfünfzigtausendachthundertneunundsiebzig Euro. Das ist die ehrlichste der vier Zahlen."
- },
- {
-  "dauer": 24.96,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c31",
-  "zeichen": 394,
-  "sprechtext": "Also: Machen einhundert Euro im Monat reich? Jein. Aus achtundvierzigtausend eingezahlten Euro werden im Modell real etwa neunundfünfzigtausend. Das ist ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real sogar weniger übrig, als du eingezahlt hast. Die Hebel, die du beeinflussen kannst, sind Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand."
- },
- {
-  "dauer": 15.64,
-  "lufs": -16.1,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c32",
-  "zeichen": 266,
-  "sprechtext": "Und noch einmal, was nicht im Modell steckt: Renditen schwanken, Verlustjahre kommen vor. Die Inflation ist nicht jedes Jahr gleich. Kosten hängen vom Produkt ab. Steuerregeln können sich in vierzig Jahren ändern. Und deine persönliche Lage kennt dieses Video nicht."
- },
- {
-  "dauer": 11.06,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c33",
-  "zeichen": 206,
-  "sprechtext": "Darum zum Schluss noch einmal klar: Das ist keine Anlageberatung und keine Empfehlung, sondern eine Rechnung zum Nachvollziehen. Alle Formeln und Quellen stehen in der Beschreibung. Rechne gern selbst nach."
- },
- {
-  "dauer": 8.35,
-  "lufs": -16.0,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c34",
-  "zeichen": 165,
-  "sprechtext": "Welche der vier Zahlen hättest du erwartet? Schreib es in die Kommentare. Und wie viel von deinem Gehalt überhaupt ankommt, haben wir im letzten Video nachgerechnet."
- },
- {
-  "dauer": 0.77,
-  "lufs": -16.3,
-  "true_peak": -1.5,
-  "pausen_ueber_0_9s": 0,
-  "folge": "LV2",
-  "szene": "c35",
-  "zeichen": 14,
-  "sprechtext": "Nachgerechnet."
- },
- {
   "dauer": 16.57,
   "lufs": -16.0,
   "true_peak": -1.5,
@@ -1338,5 +518,825 @@
   "szene": "s04",
   "zeichen": 55,
   "sprechtext": "Mini-Job, Midi-Job oder Vollzeit? Schreib, was du hast."
+ },
+ {
+  "dauer": 9.27,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c00",
+  "zeichen": 149,
+  "sprechtext": "Von dreitausend Euro brutto kommen bei dir zweitausendvierundfünfzig Euro an. Und der größte Abzug ist nicht die Steuer. Wir rechnen jeden Euro nach."
+ },
+ {
+  "dauer": 12.52,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c01",
+  "zeichen": 209,
+  "sprechtext": "Unser Beispiel: Steuerklasse eins, also ledig, kinderlos, ohne Kirchensteuer, Rechtsstand zweitausendsechsundzwanzig. Andere Klassen rechnen wir hier nicht. Alles sind Beispielrechnungen, keine Steuerberatung."
+ },
+ {
+  "dauer": 8.59,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c02",
+  "zeichen": 141,
+  "sprechtext": "Erst das Gesamtbild. Vom Brutto gehen vier Sozialversicherungen ab und die Lohnsteuer. Solidaritätszuschlag fällt bei diesem Gehalt nicht an."
+ },
+ {
+  "dauer": 12.66,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c03",
+  "zeichen": 220,
+  "sprechtext": "Zusammen sind das neunhundertsechsundvierzig Euro, also einunddreißig Komma fünf Prozent. Und wie versprochen: Der größte Block ist nicht die Steuer. Es sind die Sozialabgaben mit sechshundertzweiundfünfzig Euro fünfzig."
+ },
+ {
+  "dauer": 16.07,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c04",
+  "zeichen": 276,
+  "sprechtext": "Danach gehen wir jede Zeile einzeln durch und rechnen ein zweites Gehalt gemeinsam von Hand. Wir vergleichen Gehälter von eintausendeinhundert bis viertausend Euro. Dazu kommen die Arbeitgeberseite, zwei Mythen und was zweitausendsiebenundzwanzig fest ist und was nur geplant."
+ },
+ {
+  "dauer": 8.14,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c05",
+  "zeichen": 166,
+  "sprechtext": "Fangen wir mit der Sozialversicherung an. Das Prinzip: Für jede Versicherung gibt es einen Beitragssatz, und den teilen sich meist du und dein Arbeitgeber zur Hälfte."
+ },
+ {
+  "dauer": 16.52,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c06",
+  "zeichen": 270,
+  "sprechtext": "Rentenversicherung: achtzehn Komma sechs Prozent, davon trägst du die Hälfte. Das sind neun Komma drei Prozent, also zweihundertneunundsiebzig Euro. Arbeitslosenversicherung: zwei Komma sechs Prozent, deine Hälfte sind eins Komma drei Prozent. Macht neununddreißig Euro."
+ },
+ {
+  "dauer": 16.27,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c07",
+  "zeichen": 271,
+  "sprechtext": "Krankenversicherung: allgemeiner Satz vierzehn Komma sechs Prozent plus Zusatzbeitrag der Kasse. Im Schnitt sind das zwei Komma neun Prozent. Deine Hälfte: acht Komma sieben fünf Prozent, also zweihundertzweiundsechzig Euro fünfzig. Bei einer teureren Kasse wird es mehr."
+ },
+ {
+  "dauer": 13.32,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c08",
+  "zeichen": 233,
+  "sprechtext": "Pflegeversicherung: drei Komma sechs Prozent, deine Hälfte eins Komma acht. Ohne Kinder kommen ab dreiundzwanzig noch null Komma sechs Prozentpunkte dazu, die du allein trägst. Macht zwei Komma vier Prozent, also zweiundsiebzig Euro."
+ },
+ {
+  "dauer": 18.78,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c09",
+  "zeichen": 307,
+  "sprechtext": "Warum ab dreiundzwanzig? So steht es im Gesetz: Kinderlose zahlen den Zuschlag ab dem Monat nach ihrem dreiundzwanzigsten Geburtstag. Mit Kind fällt er weg. Bei dreitausend Euro sind das achtzehn Euro weniger Pflegebeitrag. Netto bleiben aber nur rund dreizehn Euro mehr, weil die Lohnsteuer minimal steigt."
+ },
+ {
+  "dauer": 13.64,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c10",
+  "zeichen": 239,
+  "sprechtext": "Summe Sozialversicherung: sechshundertzweiundfünfzig Euro fünfzig, das sind einundzwanzig Komma sieben fünf Prozent. Diese Quote bleibt bis zur Beitrags-Bemessungs-Grenze fast gleich, egal ob du zweitausend oder viertausend Euro verdienst."
+ },
+ {
+  "dauer": 22.14,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c11",
+  "zeichen": 390,
+  "sprechtext": "Über der Beitrags-Bemessungs-Grenze zahlst du nichts mehr. In der Kranken- und Pflegeversicherung liegt sie zweitausendsechsundzwanzig bei fünftausendachthundertzwölf Euro fünfzig im Monat. Mehr als rund fünfhundertneun Euro Krankenkassenbeitrag geht also nicht, beim durchschnittlichen Zusatzbeitrag. Deshalb sinkt die Quote bei hohen Gehältern. Die Grenze für die Rente siehst du im Bild."
+ },
+ {
+  "dauer": 6.92,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c12",
+  "zeichen": 137,
+  "sprechtext": "Und das Geld ist nicht einfach weg: Daraus entstehen Rentenpunkte, dein Krankenversicherungsschutz und ein Anspruch auf Arbeitslosengeld."
+ },
+ {
+  "dauer": 5.14,
+  "lufs": -16.3,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c13",
+  "zeichen": 99,
+  "sprechtext": "Jetzt zur Lohnsteuer. Sie ist komplizierter, weil sie nicht einfach ein Prozentsatz vom Brutto ist."
+ },
+ {
+  "dauer": 17.2,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c14",
+  "zeichen": 289,
+  "sprechtext": "Zuerst wird vom Jahresbrutto einiges abgezogen: eintausendzweihundertdreißig Euro Arbeitnehmer-Pauschbetrag und sechsunddreißig Euro Sonderausgaben-Pauschale. Dazu kommt die sogenannte Vorsorgepauschale. Sie bildet deine Sozialbeiträge ab, hier siebentausendzweihundertvierundfünfzig Euro."
+ },
+ {
+  "dauer": 27.67,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c15",
+  "zeichen": 487,
+  "sprechtext": "Wie kommt diese Zahl zustande? Der Rentenbeitrag zählt voll. Bei der Krankenversicherung wird mit einem etwas niedrigeren Satz gerechnet, dazu kommt die Pflege. Die Arbeitslosenversicherung zählt seit zweitausendsechsundzwanzig nur mit, soweit Kranken, Pflege und Arbeitslos zusammen eintausendneunhundert Euro im Jahr nicht übersteigen. Bei dreitausend Euro liegen Kranken und Pflege schon bei dreitausendneunhundertsechs Euro. Für die Arbeitslosenversicherung bleibt also nichts übrig."
+ },
+ {
+  "dauer": 11.37,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c16",
+  "zeichen": 199,
+  "sprechtext": "Auf diese siebenundzwanzigtausendvierhundertachtzig Euro wird der Einkommensteuertarif angewendet. Die ersten zwölftausenddreihundertachtundvierzig Euro sind steuerfrei, das ist der Grund-Freibetrag."
+ },
+ {
+  "dauer": 28.39,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c17",
+  "zeichen": 464,
+  "sprechtext": "Warum gerade dieser Betrag? Der Grund-Freibetrag soll das Existenzminimum steuerfrei lassen, also das, was du mindestens zum Leben brauchst. Geteilt durch zwölf sind das rund eintausendneunundzwanzig Euro im Monat. Weil vorher noch Pauschalen und Vorsorgepauschale abgehen, darf dein Brutto sogar höher liegen. Der Azubi mit eintausendeinhundert Euro kommt nur auf rund neuntausendeinhundertzweiundachtzig Euro zu versteuerndes Einkommen im Jahr. Lohnsteuer: null."
+ },
+ {
+  "dauer": 11.56,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c18",
+  "zeichen": 217,
+  "sprechtext": "Danach steigt der Steuersatz stufenlos, von vierzehn Prozent bis zweiundvierzig Prozent. Wichtig sind zwei Kurven: der Grenzsteuersatz, also die Steuer auf den nächsten Euro, und der Durchschnittssteuersatz auf alles."
+ },
+ {
+  "dauer": 13.78,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c19",
+  "zeichen": 242,
+  "sprechtext": "In unserem Beispiel liegt der Grenzsteuersatz bei siebenundzwanzig Prozent. Der Durchschnitt aber nur bei zwölf Komma acht Prozent. Das sind dreitausendfünfhundertsiebzehn Euro Steuer im Jahr, also gut zweihundertdreiundneunzig Euro im Monat."
+ },
+ {
+  "dauer": 6.44,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c20",
+  "zeichen": 132,
+  "sprechtext": "Genau diese Lücke zwischen Grenz- und Durchschnittssteuersatz erklärt gleich zwei Mythen. Aber vorher rechnest du einmal selbst mit."
+ },
+ {
+  "dauer": 8.05,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c21",
+  "zeichen": 133,
+  "sprechtext": "Stift raus, oder pausier kurz und rechne mit. Wir nehmen zweitausend Euro brutto, komplett von Hand, mit denselben Annahmen wie eben."
+ },
+ {
+  "dauer": 32.42,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c22",
+  "zeichen": 504,
+  "sprechtext": "Schritt eins, die Sozialversicherung. neun Komma drei Prozent Rente sind einhundertsechsundachtzig Euro. Arbeitslosenversicherung: sechsundzwanzig Euro. Krankenversicherung: einhundertfünfundsiebzig Euro. Pflege: achtundvierzig Euro. Zusammen vierhundertfünfunddreißig Euro im Monat. Kurzer Hinweis: Unter zweitausend Euro kann der sogenannte Übergangsbereich gelten, auch Midi-Job genannt. Dort zahlst du weniger Sozialabgaben. Unser Beispiel liegt genau auf der Grenze und rechnet mit vollen Beiträgen."
+ },
+ {
+  "dauer": 17.86,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c23",
+  "zeichen": 300,
+  "sprechtext": "Schritt zwei, aufs Jahr hochrechnen: vierundzwanzigtausend Euro. Davon gehen die beiden Pauschalen ab und die Vorsorgepauschale von viertausendachthundertsechsunddreißig Euro. Auch hier zählt die Arbeitslosenversicherung nicht mit. Bleiben siebzehntausendachthundertachtundneunzig Euro zu versteuern."
+ },
+ {
+  "dauer": 22.27,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c24",
+  "zeichen": 368,
+  "sprechtext": "Schritt drei, der Tarif. Von den siebzehntausendachthundertachtundneunzig Euro liegen nur rund fünftausendfünfhundertfünfzig Euro über dem Grund-Freibetrag. Auf diesen Teil steigen die Sätze von vierzehn auf vierundzwanzig Prozent. Ergebnis: eintausendachtundfünfzig Euro Steuer im Jahr. Durch zwölf sind das rund achtundachtzig Euro im Monat, auf den Cent abgerundet."
+ },
+ {
+  "dauer": 18.85,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c25",
+  "zeichen": 303,
+  "sprechtext": "Schritt vier, alles zusammen. Von zweitausend Euro gehen vierhundertfünfunddreißig Euro Sozialversicherung ab. Dazu rund achtundachtzig Euro Lohnsteuer. Es bleiben rund eintausendvierhundertsiebenundsiebzig Euro. Hier ist die Steuer nur ein kleiner Teil: Die Sozialversicherung ist fast fünfmal so groß."
+ },
+ {
+  "dauer": 25.19,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c26",
+  "zeichen": 408,
+  "sprechtext": "So findest du das auf deiner Gehaltsabrechnung wieder. Oben steht das Gesamtbrutto. Dann das Steuer- und das Sozialversicherungs-Brutto, meist gleich, außer bei Extras wie Sachbezügen. Danach Lohnsteuer, Soli und Kirchensteuer. Dann die vier Versicherungen, jeweils nur dein Anteil. Darunter das Netto. Und ganz unten der Auszahlungsbetrag. Der kann kleiner sein, wenn zum Beispiel noch ein Jobticket abgeht."
+ },
+ {
+  "dauer": 17.58,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c27",
+  "zeichen": 303,
+  "sprechtext": "Zwei Zeilen stehen bei dir vermutlich auf null. Der Soli greift erst, wenn deine Lohnsteuer im Jahr über zwanzigtausenddreihundertfünfzig Euro liegt. Und die Kirchensteuer fällt nur an, wenn du Mitglied bist. In unseren Beispielen ist sie nicht eingerechnet. Und wie sieht das bei anderen Gehältern aus?"
+ },
+ {
+  "dauer": 7.22,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c28",
+  "zeichen": 124,
+  "sprechtext": "Vier Gehälter, dieselben Annahmen. Ein Azubi mit eintausendeinhundert Euro zahlt keine Lohnsteuer, das hast du eben gesehen."
+ },
+ {
+  "dauer": 15.08,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c29",
+  "zeichen": 244,
+  "sprechtext": "Ihm bleiben achthundertsiebenundsechzig Euro fünfunddreißig. Bei zweitausend Euro bleiben rund eintausendvierhundertsiebenundsiebzig. Bei dreitausend sind es zweitausendvierundfünfzig. Und bei viertausend rund zweitausendsechshundertsechs Euro."
+ },
+ {
+  "dauer": 13.83,
+  "lufs": -16.3,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c30",
+  "zeichen": 225,
+  "sprechtext": "Die Abzugsquote steigt mit dem Gehalt. Beim Azubi sind es einundzwanzig Prozent. Bei viertausend Euro schon vierunddreißig Komma neun Prozent. Der Grund ist allein die Steuer, die Sozialabgaben bleiben prozentual fast gleich."
+ },
+ {
+  "dauer": 5.55,
+  "lufs": -15.8,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c31",
+  "zeichen": 99,
+  "sprechtext": "Jetzt die andere Seite. Dein Arbeitgeber zahlt auf dein Brutto noch einmal seinen Anteil obendrauf."
+ },
+ {
+  "dauer": 19.89,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c32",
+  "zeichen": 306,
+  "sprechtext": "Rente zweihundertneunundsiebzig Euro, Krankenversicherung zweihundertzweiundsechzig Komma fünf null. Dazu Pflege vierundfünfzig und Arbeitslosenversicherung neununddreißig Euro. Zusammen sechshundertvierunddreißig Euro fünfzig. Ohne Umlagen und Unfallversicherung, die echten Kosten liegen also eher höher."
+ },
+ {
+  "dauer": 11.11,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c33",
+  "zeichen": 190,
+  "sprechtext": "Dein Arbeitsplatz kostet also mindestens dreitausendsechshundertvierunddreißig Euro fünfzig im Monat. Von jedem Euro, den du kostest, landen bei dir rund siebenundfünfzig Cent auf dem Konto."
+ },
+ {
+  "dauer": 5.59,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c34",
+  "zeichen": 118,
+  "sprechtext": "Zwei Mythen, die du bestimmt schon gehört hast. Beide hängen an der Lücke zwischen Grenz- und Durchschnittssteuersatz."
+ },
+ {
+  "dauer": 12.83,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c35",
+  "zeichen": 219,
+  "sprechtext": "Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von einhundert Euro mehr bleiben dir gut sechsundfünfzig Euro. Der höhere Satz gilt nur für die zusätzlichen Euros."
+ },
+ {
+  "dauer": 19.33,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c36",
+  "zeichen": 324,
+  "sprechtext": "Mythos zwei: Weihnachtsgeld wird höher besteuert. Halb wahr. Von eintausendfünfhundert Euro bleiben rund achthundertvierundvierzig Euro. Auf die Einmalzahlung wirkt die Progression wie auf jeden zusätzlichen Euro, hier zweiundzwanzig Prozent Lohnsteuer statt knapp zehn im Durchschnitt. Einen Sondertarif gibt es aber nicht."
+ },
+ {
+  "dauer": 9.43,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c37",
+  "zeichen": 183,
+  "sprechtext": "Zum Schluss: Was ändert sich ab Januar zweitausendsiebenundzwanzig? Hier trennen wir sauber zwischen beschlossen und geplant, Stand ist der zehnte Dezember zweitausendsechsundzwanzig."
+ },
+ {
+  "dauer": 12.4,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c38",
+  "zeichen": 219,
+  "sprechtext": "Amtlich fest ist: Der Mindestlohn steigt auf vierzehn Euro sechzig, die Mini-Job-Grenze auf sechshundertdreiunddreißig Euro. Bei vierzig Stunden pro Woche sind das rund einhunderteinundzwanzig Euro mehr brutto im Monat."
+ },
+ {
+  "dauer": 20.85,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c39",
+  "zeichen": 360,
+  "sprechtext": "Laut DRV-Meldung ebenfalls beschlossen: höhere Beitrags-Bemessungs-Grenzen. In der Rente achttausendachthundertfünfzig Euro, in der Krankenversicherung sechstausenddreihundertfünfundsiebzig Euro im Monat. Das betrifft nur Gutverdiener. Wer über der Grenze liegt, zahlt beim durchschnittlichen Zusatzbeitrag bis zu neunundvierzig Euro mehr für die Krankenkasse."
+ },
+ {
+  "dauer": 30.21,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c40",
+  "zeichen": 520,
+  "sprechtext": "Geplant, aber noch nicht beschlossen: die Einkommensteuerreform. Wenn du liest, sie sei beschlossen, ist meist nur der Beschluss des Kabinetts gemeint, nicht das fertige Gesetz. Der Grund-Freibetrag soll auf zwölftausendfünfhundertvierundsechzig Euro steigen. Das wären zweihundertsechzehn Euro mehr steuerfrei im Jahr. Der Arbeitnehmer-Pauschbetrag soll um zweihundert auf eintausendvierhundertdreißig Euro wachsen. Was das netto bringt, hängt am ganzen neuen Tarif. Den rechnen wir erst durch, wenn er beschlossen ist."
+ },
+ {
+  "dauer": 20.17,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c41",
+  "zeichen": 359,
+  "sprechtext": "Ebenfalls nur Entwurf: Der Pflegezuschlag für Kinderlose soll von null Komma sechs auf null Komma neun Prozentpunkte steigen. Bei dreitausend Euro brutto wären das neun Euro mehr Pflegebeitrag im Monat. Solange keine der beiden Reformen beschlossen ist, ändern sich bei dreitausend Euro brutto Lohnsteuer und Pflegebeitrag im Januar nach heutigem Stand nicht."
+ },
+ {
+  "dauer": 14.59,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c42",
+  "zeichen": 246,
+  "sprechtext": "Zusammengefasst: Von dreitausend Euro brutto bleiben zweitausendvierundfünfzig. Gut zwei Drittel der Abzüge sind Sozialversicherung, knapp ein Drittel ist Steuer. Der Steuersatz steigt mit dem Einkommen, aber immer nur auf die zusätzlichen Euros."
+ },
+ {
+  "dauer": 6.88,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c43",
+  "zeichen": 146,
+  "sprechtext": "Deine eigene Zahl prüfst du am besten mit dem offiziellen Abgabenrechner des Finanzministeriums, Quellen und Rechenweg stehen in der Beschreibung."
+ },
+ {
+  "dauer": 9.54,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c44",
+  "zeichen": 183,
+  "sprechtext": "Welche Zeile auf deinem Gehaltszettel hat dich am meisten überrascht? Schreib es in die Kommentare. Im nächsten Video rechnen wir nach, was aus einhundert Euro im Monat wirklich wird."
+ },
+ {
+  "dauer": 0.76,
+  "lufs": -16.0,
+  "true_peak": -2.2,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV1",
+  "szene": "c45",
+  "zeichen": 14,
+  "sprechtext": "Nachgerechnet."
+ },
+ {
+  "dauer": 15.33,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c00",
+  "zeichen": 246,
+  "sprechtext": "einhundert Euro im Monat machen dich reich. Liest man ständig. Wir rechnen nach, mit Zinseszins, Inflation und Steuern. Am Ende stehen zwei Zahlen, die beide stimmen: rund einhundertachtundvierzigtausend Euro und knapp neunundfünfzigtausend Euro."
+ },
+ {
+  "dauer": 8.77,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c01",
+  "zeichen": 149,
+  "sprechtext": "Vorab: Das ist eine Modellrechnung. Keine Anlageberatung, kein Produkt, keine Garantie. Wir zeigen nur die Mathematik dahinter, mit offenen Annahmen."
+ },
+ {
+  "dauer": 9.96,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c02",
+  "zeichen": 182,
+  "sprechtext": "Du legst jeden Monat einhundert Euro zur Seite. Im Modell wächst das Geld mit fünf Prozent Rendite pro Jahr, gleichmäßig. Das gibt es so nicht, aber es macht die Mathematik sichtbar."
+ },
+ {
+  "dauer": 7.82,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c03",
+  "zeichen": 159,
+  "sprechtext": "Umgerechnet auf Monate heißt das: Nach einem Jahr hast du eintausendzweihundert Euro eingezahlt und rund eintausendzweihundertsiebenundzwanzig Euro Modellwert."
+ },
+ {
+  "dauer": 25.18,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c04",
+  "zeichen": 412,
+  "sprechtext": "Zum Mitrechnen: fünf Prozent im Jahr heißen nicht einfach ein Zwölftel davon pro Monat. Der passende Monatszins ist eins Komma null fünf hoch ein Zwölftel minus eins, rund null Komma vier null sieben Prozent. Im ersten Monat zahlst du einhundert Euro ein, Zinsen gibt es noch keine. Im zweiten Monat bringen diese einhundert Euro rund einundvierzig Cent Zinsen. Danach wächst jeder Betrag weiter, auch die Cents."
+ },
+ {
+  "dauer": 24.46,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c05",
+  "zeichen": 411,
+  "sprechtext": "Die Zinsen im ersten Jahr: rund siebenundzwanzig Euro. Klingt nach nichts, und das hat einen Grund. Dein Geld kommt ja erst nach und nach dazu. Jetzt spulen wir vor ins Jahr vierzig. Die Einzahlung ist dieselbe, wieder eintausendzweihundert Euro. Aber die Zinsen in diesem einen Jahr: rund siebentausendachtundzwanzig Euro. Ab Jahr fünfzehn bringen die Zinsen im Modell jedes Jahr mehr, als du selbst einzahlst."
+ },
+ {
+  "dauer": 15.7,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c06",
+  "zeichen": 249,
+  "sprechtext": "Zinsen auf Zinsen, Jahr für Jahr. Nach zehn Jahren stehen im Modell fünfzehntausendvierhundertsechsunddreißig Euro da. Nach vierzig Jahren einhundertachtundvierzigtausendzweihundertzweiundfünfzig Euro. Eingezahlt hast du davon achtundvierzigtausend."
+ },
+ {
+  "dauer": 12.71,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c07",
+  "zeichen": 201,
+  "sprechtext": "Achte auf die Form der Kurve. Der größte Zuwachs passiert am Ende. In den letzten zehn Jahren kommen fast siebenundsechzigtausend Euro dazu. Davon sind nur zwölftausend Euro deine eigenen Einzahlungen."
+ },
+ {
+  "dauer": 19.21,
+  "lufs": -15.8,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c08",
+  "zeichen": 332,
+  "sprechtext": "Eine Faustregel zum Kopfrechnen: die zweiundsiebziger-Regel. zweiundsiebzig geteilt durch den Zinssatz ergibt grob die Jahre, bis sich Geld verdoppelt. Bei drei Prozent sind das vierundzwanzig Jahre. Bei fünf Prozent gut vierzehn Jahre. Bei sieben Prozent gut zehn. Exakt gerechnet liegt die Regel jeweils nur wenige Monate daneben."
+ },
+ {
+  "dauer": 7.44,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c09",
+  "zeichen": 125,
+  "sprechtext": "Was wirkt stärker: früher anfangen oder mehr einzahlen? Ein Beispiel mit fünfzig Euro im Monat, jeweils bis siebenundsechzig."
+ },
+ {
+  "dauer": 20.59,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c10",
+  "zeichen": 327,
+  "sprechtext": "Person A startet mit fünfundzwanzig und zahlt fünfundzwanzigtausendzweihundert Euro ein. Person B startet mit fünfunddreißig und zahlt neunzehntausendzweihundert Euro ein. Im fünf-Prozent-Modell hat A am Ende rund zweiundachtzigtausendneunhundertzweiundachtzig Euro. B kommt nur auf rund sechsundvierzigtausendzweihundertsechs."
+ },
+ {
+  "dauer": 17.15,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c11",
+  "zeichen": 271,
+  "sprechtext": "Der Unterschied beim Einzahlen: sechstausend Euro. Der Unterschied am Ende: rund sechsunddreißigtausendsiebenhundertsiebenundsiebzig Euro. Die zehn Jahre Vorsprung arbeiten also kräftig mit. Um gleichzuziehen, bräuchte B knapp neunzig Euro im Monat. Fast doppelt so viel."
+ },
+ {
+  "dauer": 24.39,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c12",
+  "zeichen": 360,
+  "sprechtext": "Und die Rate? Die wirkt ganz linear. Doppelte Rate, doppelter Endwert. Aus fünfundzwanzig Euro im Monat werden im Modell rund siebenunddreißigtausend Euro. Aus fünfzig Euro rund vierundsiebzigtausend. Aus einhundert Euro rund einhundertachtundvierzigtausend. Zeit wirkt also exponentiell, die Rate nur linear. Kleine Raten folgen trotzdem derselben Mathematik."
+ },
+ {
+  "dauer": 7.21,
+  "lufs": -15.7,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c13",
+  "zeichen": 131,
+  "sprechtext": "Kurz zu den Begriffen: Ein Zins ist vorher fest vereinbart. Eine Rendite steht erst am Ende fest, mit allen Gewinnen und Verlusten."
+ },
+ {
+  "dauer": 6.97,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c14",
+  "zeichen": 127,
+  "sprechtext": "Im Modell behandeln wir beides gleich, als festen Prozentsatz pro Jahr. Genau das ist die größte Vereinfachung in diesem Video."
+ },
+ {
+  "dauer": 20.82,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c15",
+  "zeichen": 332,
+  "sprechtext": "Niemand weiß, welche Rendite in vierzig Jahren herauskommt. Deshalb drei Szenarien. Bei drei Prozent werden daraus rund einundneunzigtausendsiebenhundertneunzehn Euro. Bei fünf Prozent einhundertachtundvierzigtausendzweihundertzweiundfünfzig. Bei sieben Prozent sogar zweihundertsiebenundvierzigtausendeinhundertvierundfünfzig Euro."
+ },
+ {
+  "dauer": 7.19,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c16",
+  "zeichen": 130,
+  "sprechtext": "Wichtig: In der Realität kommt keine Rendite gleichmäßig. Es gibt gute und schlechte Jahre, und die Reihenfolge spielt eine Rolle."
+ },
+ {
+  "dauer": 20.07,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c17",
+  "zeichen": 356,
+  "sprechtext": "Ein Beispiel: Fällt der Wert zu Beginn des letzten Jahres um dreißig Prozent, sind auf einen Schlag rund zweiundvierzigtausend Euro weg. Danach wächst es im Modell wieder mit fünf Prozent. Trotzdem stehen am Ende nur rund einhundertviertausend statt einhundertachtundvierzigtausend Euro da. Und ein echter Einbruch kann länger dauern oder sich wiederholen."
+ },
+ {
+  "dauer": 23.6,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c18",
+  "zeichen": 418,
+  "sprechtext": "Und ohne Kursschwankungen? Nehmen wir ein Tagesgeld-Szenario mit angenommenen null Komma fünf Prozent Zins über die ganze Zeit. Dann werden aus achtundvierzigtausend Euro rund dreiundfünfzigtausend Euro. Tagesgeld schwankt nicht, wächst aber deutlich weniger. Eine schwankende Anlage kann mehr bringen, aber auch genau dann tief stehen, wenn du das Geld brauchst. Was davon zu dir passt, kann dieses Video nicht sagen."
+ },
+ {
+  "dauer": 27.92,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c19",
+  "zeichen": 468,
+  "sprechtext": "Und Kosten fehlen noch. Die wirken leise, weil sie jedes Jahr auf das gesamte angesparte Geld anfallen, nicht nur auf deine Einzahlung. Nehmen wir eins Prozentpunkt Kosten pro Jahr an. Vereinfacht wird aus fünf Prozent dann effektiv vier. Das kostet im Modell zweiunddreißigtausendeinhundertsechsundvierzig Euro Endwert. Rund zweiundzwanzig Prozent weniger, nur durch einen Prozentpunkt. Und selbst diese Zahlen sind geschönt, denn in vierzig Jahren kostet alles mehr."
+ },
+ {
+  "dauer": 7.39,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c20",
+  "zeichen": 134,
+  "sprechtext": "Warum rechnen wir überhaupt in heutiger Kaufkraft? Weil du in vierzig Jahren keine Zahlen kaufst, sondern Miete, Essen und Fahrkarten."
+ },
+ {
+  "dauer": 6.82,
+  "lufs": -15.9,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c21",
+  "zeichen": 128,
+  "sprechtext": "Und die kosten dann mehr. Die Frage ist also nicht, wie viele Euro auf dem Konto stehen, sondern was du dir davon kaufen kannst."
+ },
+ {
+  "dauer": 16.73,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c22",
+  "zeichen": 303,
+  "sprechtext": "Diese einhundertachtundvierzigtausendzweihundertzweiundfünfzig Euro gibt es erst in vierzig Jahren, und dann kaufen sie weniger als heute. Nehmen wir das Inflationsziel der E-Z-B von zwei Prozent im Jahr an, entspricht das in heutiger Kaufkraft etwa siebenundsechzigtausendeinhundertzweiundvierzig Euro."
+ },
+ {
+  "dauer": 22.22,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c23",
+  "zeichen": 378,
+  "sprechtext": "Was heißen zwei Prozent über vierzig Jahre? Rechne eins Komma null zwei hoch vierzig. Ergebnis: rund zwei Komma zwei. Die Preise haben sich dann mehr als verdoppelt. Ein Euro von heute kauft in vierzig Jahren nur noch so viel wie heute etwa fünfundvierzig Cent. Auch die Faustregel von vorhin passt: Bei zwei Prozent halbiert sich die Kaufkraft nach rund sechsunddreißig Jahren."
+ },
+ {
+  "dauer": 33.56,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c24",
+  "zeichen": 562,
+  "sprechtext": "Das gilt auch für deine Einzahlungen. Deine achtundvierzigtausend Euro sind in heutiger Kaufkraft nur rund dreiunddreißigtausend Euro wert, denn jede spätere Rate kauft schon weniger. Liegt das Geld unverzinst herum, bleiben am Ende rund einundzwanzigtausendsiebenhundertneununddreißig Euro Kaufkraft. Im Tagesgeld-Szenario sind es etwa vierundzwanzigtausendvierundfünfzig Euro, also auch weniger als eingezahlt. Und zwei Prozent sind nur eine Annahme. In den fünf Jahren bis zweitausendfünfundzwanzig stiegen die Preise im Schnitt um rund vier Prozent pro Jahr."
+ },
+ {
+  "dauer": 8.7,
+  "lufs": -16.1,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c25",
+  "zeichen": 186,
+  "sprechtext": "Auf Kapitalerträge fallen in Deutschland fünfundzwanzig Prozent Abgeltungsteuer plus Solidaritätszuschlag an, zusammen sechsundzwanzig Komma drei sieben fünf Prozent, ohne Kirchensteuer."
+ },
+ {
+  "dauer": 11.84,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c26",
+  "zeichen": 203,
+  "sprechtext": "eintausend Euro Gewinn pro Jahr bleiben steuerfrei, der Sparer-Pauschbetrag. Wichtig: Besteuert wird nur der Gewinn. Deine eingezahlten achtundvierzigtausend Euro stammen ja schon aus versteuertem Netto."
+ },
+ {
+  "dauer": 31.51,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c27",
+  "zeichen": 521,
+  "sprechtext": "Für Aktienfonds gilt zusätzlich eine Teil-Freistellung: dreißig Prozent der Gewinne bleiben steuerfrei. Der Grund: Fonds zahlen auf einen Teil ihrer Erträge schon selbst Steuern. Rechnen wir mit. Im Modell wird alles nach vierzig Jahren auf einmal verkauft. Gewinn: rund einhunderttausendzweihundertzweiundfünfzig Euro. Davon dreißig Prozent steuerfrei, das sind rund dreißigtausendsechsundsiebzig Euro. Dann noch der Sparer-Pauschbetrag. Steuerpflichtig bleiben rund neunundsechzigtausendeinhundertsiebenundsiebzig Euro."
+ },
+ {
+  "dauer": 19.95,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c28",
+  "zeichen": 340,
+  "sprechtext": "Darauf sechsundzwanzig Komma drei sieben fünf Prozent: rund achtzehntausendzweihundertfünfundvierzig Euro Steuer. Das sind gut achtzehn Prozent des Gewinns. Nach Steuer bleiben rund einhundertdreißigtausendsieben Euro. Ohne Teil-Freistellung, etwa bei Zinsprodukten, wären es rund sechsundzwanzigtausendeinhundertachtundsiebzig Euro Steuer."
+ },
+ {
+  "dauer": 6.04,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c29",
+  "zeichen": 119,
+  "sprechtext": "Die Vorab-Pauschale haben wir ignoriert. Sie verschiebt Steuer vor allem nach vorn, Details stehen in der Beschreibung."
+ },
+ {
+  "dauer": 11.16,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c30",
+  "zeichen": 190,
+  "sprechtext": "Jetzt stapeln wir alles aufeinander, im fünf-Prozent-Modell. Eingezahlt hast du achtundvierzigtausend Euro, der Modellwert liegt bei einhundertachtundvierzigtausendzweihundertzweiundfünfzig."
+ },
+ {
+  "dauer": 16.19,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c31",
+  "zeichen": 265,
+  "sprechtext": "Nach Steuer bleiben einhundertdreißigtausendsieben. Und in heutiger Kaufkraft bei zwei Prozent Inflation: achtundfünfzigtausendachthundertneunundsiebzig Euro. Das ist die ehrlichste der vier Zahlen. Mit drei Prozent Inflation wären es nur knapp vierzigtausend Euro."
+ },
+ {
+  "dauer": 30.85,
+  "lufs": -16.2,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c32",
+  "zeichen": 481,
+  "sprechtext": "Also: Machen einhundert Euro im Monat reich? Jein. Fair ist nur der Vergleich real mit real. Deine Einzahlungen sind heute rund dreiunddreißigtausend Euro Kaufkraft wert. Daraus werden im Modell real knapp neunundfünfzigtausend, also knapp das eins Komma acht-Fache. Ein Plus an Kaufkraft, aber kein Reichtum. Im Tagesgeld-Szenario wäre real weniger übrig, als du eingezahlt hast. Beeinflussen kannst du Zeit, Höhe der Rate und Kosten. Die Rendite selbst hast du nicht in der Hand."
+ },
+ {
+  "dauer": 9.44,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c33",
+  "zeichen": 197,
+  "sprechtext": "Nicht im Modell stecken echte Verlustphasen, schwankende Inflation, Produktkosten, neue Steuerregeln und deine persönliche Lage, darum ist das eine Rechnung zum Nachvollziehen und keine Empfehlung."
+ },
+ {
+  "dauer": 8.52,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c34",
+  "zeichen": 165,
+  "sprechtext": "Welche der vier Zahlen hättest du erwartet? Schreib es in die Kommentare. Und wie viel von deinem Gehalt überhaupt ankommt, haben wir im letzten Video nachgerechnet."
+ },
+ {
+  "dauer": 0.79,
+  "lufs": -16.0,
+  "true_peak": -2.0,
+  "pausen_ueber_0_9s": 0,
+  "folge": "LV2",
+  "szene": "c35",
+  "zeichen": 14,
+  "sprechtext": "Nachgerechnet."
  }
 ]
