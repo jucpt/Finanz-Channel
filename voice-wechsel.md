@@ -57,3 +57,13 @@ Eigene Stimme statt KI: Aufnahme-Skripte pro Folge liegen in `scripts/aufnahme/`
 - **Piper thorsten-high**: Basismodell mit eingeschränkter Lizenz, deshalb nicht genutzt.
 - **Piper thorsten-medium**: CC0-Kette laut Model Card. [PRÜFEN: Model Card bei Hugging Face rhasspy/piper-voices]
 - **ElevenLabs Free**: keine kommerzielle Nutzung. Erst ab Bezahl-Abo erlaubt, Stimmen aus der Voice Library haben eigene Bedingungen.
+
+## Nachbesserung 10.12.2026: undeutliche Wörter
+Rückmeldung nach dem ersten Anhören: Einzelne Wörter klingen verschluckt. Vorgehen:
+1. **Automatische Diagnose:** `scripts/voice/diagnose.py` transkribiert jede Szene mit Whisper und vergleicht Wort für Wort mit dem Sprechtext. Ergebnis: `docs/aussprache-diagnose.md`. Vorher: 205 Verdachtsfälle, viele davon nur Schreibweisen (%, €, Bindestriche).
+2. **Echte Problemwörter:** brutto („Proto“), Azubi („A zu B“), Mythen („Mütten“), Zinseszins, Jobticket, Modellwert, rutschst.
+3. **Getestete Schreibweisen** (je 4 Durchläufe, Whisper-Erkennung): Bruhtto 4/4 (statt 0/4), Atzuhbi 4/4 (statt 1/4), Mühten 4/4 (statt 1/4), Job-Ticket 4/4, Modell-Wert 4/4, Zinses-Zins 2/4 (statt 1/4). Eingetragen in `scripts/voice/aussprache.json`; die Untertitel bleiben korrekt geschrieben. „rutschst du“ → „kommst du“.
+4. **Stimmeinstellung:** noise_scale 0,5 → 0,35, noise_w 0,333 → 0,15 (gleichmäßigere Aussprache, im Test ~20 % weniger Fehlerwörter). Langsamer (length_scale 1,16) war schlechter.
+5. Offen: „Jein“ erkennt Whisper oft als „ja ein“. Bitte bei S09 (Anfang) und LV2 (Ende) selbst anhören.
+
+Neue Problemwörter: Stelle in `docs/aussprache-diagnose.md` suchen oder selbst notieren → Regel in `aussprache.json` ergänzen → `python3 scripts/voice/tts.py <Folge>` → neu rendern.

@@ -1,12 +1,153 @@
 {
- "_hinweis": "Wird vor der Sprachausgabe angewendet (Regex → Ersatz). Untertitel bleiben unverändert. Reihenfolge zählt.",
+ "_hinweis": "Wird vor der Sprachausgabe angewendet (Regex → Ersatz). Untertitel bleiben unverändert. Reihenfolge zählt. Schreibweisen wie Bruhtto/Atzuhbi/Mühten sind per Spracherkennung getestet (scripts/voice/diagnose.py, 10.12.2026).",
  "ersetzen": [
-  ["\\b23\\. Geburtstag", "dreiundzwanzigsten Geburtstag"], ["§\\s*32a", "Paragraf zweiunddreißig a"], ["§", "Paragraf"], ["\\bEStG\\b", "Einkommensteuergesetz"], ["\\bSGB\\b", "Sozialgesetzbuch"],
-  ["\\bETFs\\b", "E-T-Effs"], ["\\bETF\\b", "E-T-F"], ["\\bEZB\\b", "E-Z-B"], ["\\bVPI\\b", "Verbraucherpreisindex"], ["\\bzvE\\b", "zu versteuerndes Einkommen"],
-  ["\\bBAföG\\b", "Bafög"], ["\\bz\\. ?B\\.", "zum Beispiel"], ["\\bp\\. ?a\\.", "pro Jahr"], ["\\bca\\.", "circa"], ["\\bggf\\.", "gegebenenfalls"],
-  ["Thesaurierer", "Tesaurierer"], ["Vorabpauschale", "Vorab-Pauschale"], ["Teilfreistellung", "Teil-Freistellung"], ["Sparerpauschbetrag", "Sparer-Pauschbetrag"],
-  ["Grundfreibetrag", "Grund-Freibetrag"], ["Beitragsbemessungsgrenze", "Beitrags-Bemessungs-Grenze"], ["Minijob", "Mini-Job"], ["Midijob", "Midi-Job"],
-  ["\\+(?=\\d)", "plus "], ["−(?=\\d)", "minus "], ["–", ","], ["„|“|\"", ""], ["%", " Prozent"], ["€", " Euro"]
+  [
+   "\\b[Bb]rutto\\b",
+   "Bruhtto"
+  ],
+  [
+   "\\bAzubi",
+   "Atzuhbi"
+  ],
+  [
+   "Mythen",
+   "Mühten"
+  ],
+  [
+   "Jobticket",
+   "Job-Ticket"
+  ],
+  [
+   "Modellwert",
+   "Modell-Wert"
+  ],
+  [
+   "Zinseszins",
+   "Zinses-Zins"
+  ],
+  [
+   "\\b23\\. Geburtstag",
+   "dreiundzwanzigsten Geburtstag"
+  ],
+  [
+   "§\\s*32a",
+   "Paragraf zweiunddreißig a"
+  ],
+  [
+   "§",
+   "Paragraf"
+  ],
+  [
+   "\\bEStG\\b",
+   "Einkommensteuergesetz"
+  ],
+  [
+   "\\bSGB\\b",
+   "Sozialgesetzbuch"
+  ],
+  [
+   "\\bETFs\\b",
+   "E-T-Effs"
+  ],
+  [
+   "\\bETF\\b",
+   "E-T-F"
+  ],
+  [
+   "\\bEZB\\b",
+   "E-Z-B"
+  ],
+  [
+   "\\bVPI\\b",
+   "Verbraucherpreisindex"
+  ],
+  [
+   "\\bzvE\\b",
+   "zu versteuerndes Einkommen"
+  ],
+  [
+   "\\bBAföG\\b",
+   "Bafög"
+  ],
+  [
+   "\\bz\\. ?B\\.",
+   "zum Beispiel"
+  ],
+  [
+   "\\bp\\. ?a\\.",
+   "pro Jahr"
+  ],
+  [
+   "\\bca\\.",
+   "circa"
+  ],
+  [
+   "\\bggf\\.",
+   "gegebenenfalls"
+  ],
+  [
+   "Thesaurierer",
+   "Tesaurierer"
+  ],
+  [
+   "Vorabpauschale",
+   "Vorab-Pauschale"
+  ],
+  [
+   "Teilfreistellung",
+   "Teil-Freistellung"
+  ],
+  [
+   "Sparerpauschbetrag",
+   "Sparer-Pauschbetrag"
+  ],
+  [
+   "Grundfreibetrag",
+   "Grund-Freibetrag"
+  ],
+  [
+   "Beitragsbemessungsgrenze",
+   "Beitrags-Bemessungs-Grenze"
+  ],
+  [
+   "Minijob",
+   "Mini-Job"
+  ],
+  [
+   "Midijob",
+   "Midi-Job"
+  ],
+  [
+   "\\+(?=\\d)",
+   "plus "
+  ],
+  [
+   "−(?=\\d)",
+   "minus "
+  ],
+  [
+   "–",
+   ","
+  ],
+  [
+   "„|“|\"",
+   ""
+  ],
+  [
+   "%",
+   " Prozent"
+  ],
+  [
+   "€",
+   " Euro"
+  ]
  ],
- "begriffe_zur_info": {"ETF": "E-T-F (buchstabiert)", "Freibetrag": "Frei-betrag, Betonung auf Frei", "Thesaurierer": "Te-sau-ri-rer", "Abgeltungsteuer": "Ab-gel-tung-steuer", "Kinderlosenzuschlag": "Kinder-losen-zuschlag", "Brutto/Netto": "kurzes u / kurzes e"}
+ "begriffe_zur_info": {
+  "ETF": "E-T-F (buchstabiert)",
+  "Freibetrag": "Frei-betrag, Betonung auf Frei",
+  "Thesaurierer": "Te-sau-ri-rer",
+  "Abgeltungsteuer": "Ab-gel-tung-steuer",
+  "Kinderlosenzuschlag": "Kinder-losen-zuschlag",
+  "Brutto/Netto": "kurzes u / kurzes e"
+ }
 }

@@ -131,7 +131,7 @@ add(A, nid(A), 'Dein Arbeitsplatz kostet also mindestens 3.634,50 Euro im Monat.
 # ---- Kapitel 6: Mythen ----
 add(A, nid(A), 'Zwei Mythen, die du bestimmt schon gehört hast. Beide hängen an der Lücke zwischen Grenz- und Durchschnittssteuersatz.',
     dict(type='chapter', no=6, title='Zwei Gehalts-Mythen'), 'Kapitel 6: Zwei Mythen')
-add(A, nid(A), 'Mythos eins: Mit einer Gehaltserhöhung rutschst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir gut 56 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.',
+add(A, nid(A), 'Mythos eins: Mit einer Gehaltserhöhung kommst du in eine höhere Stufe und hast weniger Netto. Falsch. Von 100 Euro mehr bleiben dir gut 56 Euro. Der höhere Satz gilt nur für die zusätzlichen Euros.',
     dict(type='myth', no='#1', myth='Mit einer Gehaltserhöhung hast du weniger Netto.', verdict='FALSCH', fact=f"+100 € brutto = +{eur(PAP['plus_netto_3100'], 2)} netto", note='Ausnahme: wegfallende Sozialleistungen'))
 w = Z['S06']
 add(A, nid(A), 'Mythos zwei: Weihnachtsgeld wird höher besteuert. Halb wahr. Von 1.500 Euro bleiben rund 844 Euro. Auf die Einmalzahlung wirkt die Progression wie auf jeden zusätzlichen Euro, hier 22 Prozent Lohnsteuer statt knapp 10 im Durchschnitt. Einen Sondertarif gibt es aber nicht.',

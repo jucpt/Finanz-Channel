@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut upload/<Datum>_<Tag>_<ID>/ mit Video, Cover/Thumbnail, texte.md (LV: echte Kapitel-Zeitstempel)."""
+"""Baut upload/<Datum>_<Tag>_<ID>/ mit Video, Cover/Thumbnail, texte.md (LV: echte Kapitel- und Karten-Zeitstempel)."""
 import csv, json, os, re, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 U = os.path.join(ROOT, 'upload')
@@ -29,5 +29,7 @@ for r in csv.DictReader(open(os.path.join(ROOT, 'plan.csv'))):
             if 'ZEITSTEMPEL' in l and 'nach dem Rendern' in l: continue
             out.append(l)
         txt = '\n'.join(out)
+        # Info-Karten-Tabelle: Zeitpunkt der genannten Szene eintragen (+1 s, damit die Karte nach dem Szenenwechsel erscheint)
+        txt = re.sub(r'\| \[MM:SS\] \| (c\d+)', lambda m: f"| {mmss(start[m.group(1)] + 1)} | {m.group(1)}", txt)
     open(os.path.join(od, 'texte.md'), 'w').write(txt)
     print('ok', od)

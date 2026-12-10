@@ -94,7 +94,7 @@ Höchstens 4 Elemente. Die Abschlussfrage und das „=“-Stempel-Motiv nicht ve
 ## Karten (Info-Karten, max. 5)
 | Zeit | Szene | Ziel | Teaser-Text | Ab wann |
 |---|---|---|---|---|
-| [MM:SS] | c18 (Azubi, 1.100 €) | Short S05 | „Azubi: null Lohnsteuer?“ | sofort |
+| [MM:SS] | c28 (Azubi, 1.100 €) | Short S05 | „Azubi: null Lohnsteuer?“ | sofort |
 | [MM:SS] | c35 (Mythos 1) | Short S02 | „Mythos-Akte #1“ | sofort |
 | [MM:SS] | c36 (Mythos 2) | Short S06 | „Weihnachtsgeld nachgerechnet“ | sofort |
 | [MM:SS] | c38 (Mindestlohn/Minijob 2027) | Short S12 | „Minijob ab Januar“ | ab Sa 26.12.2026 nachtragen |

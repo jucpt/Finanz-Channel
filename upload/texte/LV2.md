@@ -89,7 +89,7 @@ Höchstens 4 Elemente, die Abschlussfrage nicht verdecken. Plan.csv: „Endscree
 | [MM:SS] | c08 (72er-Regel) | Short S11 | „72er-Regel bei Inflation“ |
 | [MM:SS] | c11 (Start 25 vs. 35) | Short S04 | „Start mit 25 oder 35“ |
 | [MM:SS] | c12 (25 € im Monat) | Short S09 | „Mythos: 25 € bringen nichts“ |
-| [MM:SS] | c23 (Preise bis 2025) | Short S08 | „1.000 € von 2020“ |
+| [MM:SS] | c20 (Kapitel 4: Inflation) | Short S08 | „1.000 € von 2020“ |
 
 Ob Karten auf Shorts verlinken können, in YouTube Studio prüfen [PRÜFEN]. LV1 hängt am Endscreen.
 

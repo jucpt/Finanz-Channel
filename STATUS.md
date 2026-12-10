@@ -12,7 +12,7 @@ Zuletzt aktualisiert: 10.12.2026
 - Gesamt-Review (docs/gesamt-review.md)
 
 ## Offen
-- **LV1, Kapitel 2027 (c37/c40/c41):** Gesprochen wird „Stand 10. Dezember“, der Upload ist am 20.12., nach der Bundesratssitzung am 18.12. Danach den Text in scripts/episodes/make_long.py anpassen und dann ausführen: `python3 scripts/episodes/make_long.py && python3 scripts/voice/tts.py scripts/episodes/LV1.json && python3 scripts/render_long.py LV1 && python3 scripts/make_upload_package.py`. LV1 wird dabei komplett neu gerendert (ca. 13 Min.). Achtung: make_upload_package.py überschreibt die Tagesordner-Texte; die Zeitstempel der Info-Karten (Tabelle „Karten“) danach neu eintragen.
+- **LV1, Kapitel 2027 (c37/c40/c41):** Gesprochen wird „Stand 10. Dezember“, der Upload ist am 20.12., nach der Bundesratssitzung am 18.12. Danach den Text in scripts/episodes/make_long.py anpassen und dann ausführen: `python3 scripts/episodes/make_long.py && python3 scripts/voice/tts.py scripts/episodes/LV1.json && python3 scripts/render_long.py LV1 && python3 scripts/make_upload_package.py`. LV1 wird dabei komplett neu gerendert (ca. 13 Min.).
 - Woche 3–4: Ideen aus dem Backlog (strategie.md) mit den Verbesserungen aus docs/gesamt-review.md: keine Zahl doppelt, ein eigenes Bildelement pro Short, End-Card variieren
 
 ## BLOCKIERT
