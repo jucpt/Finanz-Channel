@@ -13,7 +13,16 @@ sys.path.insert(0, os.path.join(ROOT, 'scripts', 'voice'))
 from tts import sprechtext  # gleiche Textaufbereitung wie bei der Erzeugung
 
 def norm(w):
-    return re.sub(r'[^a-zäöüß0-9]', '', w.lower())
+    w = re.sub(r'[^a-zäöüß0-9]', '', w.lower())
+    return GLEICH.get(w, w)
+
+# Lautschrift aus aussprache.json (z. B. Bruhtto) gilt als richtig erkannt, wenn Whisper das echte Wort hört
+GLEICH = {}
+for a, b in json.load(open(os.path.join(ROOT, 'scripts', 'voice', 'aussprache.json')))['ersetzen']:
+    wort = re.sub(r'\\b|\[|\]|\^|\$', '', a)
+    if re.fullmatch(r'[A-Za-zÄÖÜäöüß]+', wort or '') and re.fullmatch(r'[A-Za-zÄÖÜäöüß-]+', b):
+        GLEICH[re.sub(r'[^a-zäöüß]', '', b.lower())] = wort.lower()
+GLEICH.update({'bruhtto': 'brutto', 'bruto': 'brutto', 'jain': 'jein'})
 
 def load(path):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True, check=True).stdout

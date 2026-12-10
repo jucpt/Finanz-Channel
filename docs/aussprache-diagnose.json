@@ -1,26 +1,26 @@
 [
  {
   "folge": "LV1",
-  "szene": "c00",
-  "sek": 1.1,
-  "soll": "Euro brutto",
-  "gehoert": "Proto",
-  "sicherheit": 0.6,
-  "art": "abweichung"
+  "szene": "c02",
+  "sek": 0.0,
+  "soll": "Erst",
+  "gehoert": "erst",
+  "sicherheit": 0.23,
+  "art": "unsicher"
  },
  {
   "folge": "LV1",
-  "szene": "c00",
-  "sek": 4.2,
-  "soll": "Euro",
-  "gehoert": "",
-  "sicherheit": 0,
+  "szene": "c02",
+  "sek": 4.4,
+  "soll": "Lohnsteuer.",
+  "gehoert": "Launcetäure.",
+  "sicherheit": 0.58,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c03",
-  "sek": 4.9,
+  "sek": 4.7,
   "soll": "Prozent.",
   "gehoert": "",
   "sicherheit": 0,
@@ -29,10 +29,10 @@
  {
   "folge": "LV1",
   "szene": "c03",
-  "sek": 10.8,
+  "sek": 10.4,
   "soll": "",
   "gehoert": "Komma fünf null",
-  "sicherheit": 0.84,
+  "sicherheit": 0.81,
   "art": "abweichung"
  },
  {
@@ -46,29 +46,29 @@
  },
  {
   "folge": "LV1",
-  "szene": "c04",
-  "sek": 12.3,
-  "soll": "Mythen",
-  "gehoert": "Mütten",
-  "sicherheit": 0.84,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
   "szene": "c05",
   "sek": 6.0,
   "soll": "den teilen",
   "gehoert": "enthalten",
-  "sicherheit": 0.62,
+  "sicherheit": 0.65,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c05",
-  "sek": 6.7,
-  "soll": "du und dein",
-  "gehoert": "unter den",
-  "sicherheit": 0.26,
+  "sek": 6.5,
+  "soll": "meist du",
+  "gehoert": "meiste",
+  "sicherheit": 0.68,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c05",
+  "sek": 7.0,
+  "soll": "dein",
+  "gehoert": "an",
+  "sicherheit": 0.52,
   "art": "abweichung"
  },
  {
@@ -92,28 +92,37 @@
  {
   "folge": "LV1",
   "szene": "c08",
-  "sek": 3.0,
+  "sek": 2.4,
+  "soll": "deine",
+  "gehoert": "dann",
+  "sicherheit": 0.73,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c08",
+  "sek": 3.1,
   "soll": "",
   "gehoert": "Prozent.",
-  "sicherheit": 0.77,
+  "sicherheit": 0.83,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c08",
-  "sek": 7.6,
+  "sek": 7.5,
   "soll": "Prozentpunkte",
   "gehoert": "Punkte",
-  "sicherheit": 0.94,
+  "sicherheit": 0.95,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c08",
-  "sek": 10.0,
+  "sek": 9.8,
   "soll": "Macht",
   "gehoert": "Mach",
-  "sicherheit": 0.87,
+  "sicherheit": 0.85,
   "art": "abweichung"
  },
  {
@@ -136,11 +145,20 @@
  },
  {
   "folge": "LV1",
+  "szene": "c09",
+  "sek": 16.9,
+  "soll": "Lohnsteuer",
+  "gehoert": "Lonsteuer",
+  "sicherheit": 0.65,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
   "szene": "c10",
-  "sek": 1.2,
+  "sek": 1.1,
   "soll": "",
   "gehoert": "Komma fünf null",
-  "sicherheit": 0.91,
+  "sicherheit": 0.92,
   "art": "abweichung"
  },
  {
@@ -158,7 +176,7 @@
   "sek": 7.6,
   "soll": "",
   "gehoert": "Komma fünf null",
-  "sicherheit": 0.78,
+  "sicherheit": 0.8,
   "art": "abweichung"
  },
  {
@@ -172,110 +190,74 @@
  },
  {
   "folge": "LV1",
+  "szene": "c11",
+  "sek": 17.8,
+  "soll": "sinkt",
+  "gehoert": "sind",
+  "sicherheit": 0.89,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c13",
+  "sek": 0.0,
+  "soll": "Jetzt",
+  "gehoert": "jetzt",
+  "sicherheit": 0.16,
+  "art": "unsicher"
+ },
+ {
+  "folge": "LV1",
   "szene": "c13",
   "sek": 0.2,
   "soll": "zur",
   "gehoert": "zu",
-  "sicherheit": 0.59,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c13",
-  "sek": 4.7,
-  "soll": "Brutto",
-  "gehoert": "Proto",
-  "sicherheit": 0.53,
+  "sicherheit": 0.45,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c14",
-  "sek": 0.8,
-  "soll": "Jahresbrutto",
-  "gehoert": "Jahresbrotto",
-  "sicherheit": 0.65,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c14",
-  "sek": 13.2,
+  "sek": 12.8,
   "soll": "deine",
   "gehoert": "eine",
-  "sicherheit": 0.96,
+  "sicherheit": 0.97,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c14",
-  "sek": 14.2,
+  "sek": 13.8,
   "soll": "ab,",
   "gehoert": "-App,",
-  "sicherheit": 0.76,
+  "sicherheit": 0.7,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c15",
-  "sek": 15.1,
-  "soll": "Arbeitslos",
-  "gehoert": "Arbeitslust",
-  "sicherheit": 0.71,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c16",
-  "sek": 3.4,
-  "soll": "Einkommensteuertarif",
-  "gehoert": "einkommene Steuertarif",
-  "sicherheit": 0.81,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c17",
-  "sek": 11.2,
-  "soll": "Euro",
+  "sek": 0.0,
+  "soll": "Wie",
   "gehoert": "",
   "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
-  "szene": "c17",
-  "sek": 18.3,
-  "soll": "Azubi",
-  "gehoert": "A zu B",
-  "sicherheit": 0.38,
-  "art": "abweichung"
+  "szene": "c15",
+  "sek": 0.0,
+  "soll": "kommt",
+  "gehoert": "kommt",
+  "sicherheit": 0.04,
+  "art": "unsicher"
  },
  {
   "folge": "LV1",
   "szene": "c17",
-  "sek": 20.6,
-  "soll": "Euro",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c17",
-  "sek": 24.2,
-  "soll": "Euro",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c17",
-  "sek": 24.4,
-  "soll": "versteuerndes",
-  "gehoert": "versteuern des",
-  "sicherheit": 0.87,
+  "sek": 26.0,
+  "soll": "Lohnsteuer:",
+  "gehoert": "Lohnstoya",
+  "sicherheit": 0.47,
   "art": "abweichung"
  },
  {
@@ -289,35 +271,26 @@
  },
  {
   "folge": "LV1",
-  "szene": "c18",
-  "sek": 10.2,
-  "soll": "Durchschnittssteuersatz",
-  "gehoert": "Durchschnittsteuersatz",
-  "sicherheit": 0.94,
+  "szene": "c19",
+  "sek": 1.0,
+  "soll": "liegt",
+  "gehoert": "liebt",
+  "sicherheit": 0.78,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c20",
-  "sek": 1.8,
+  "sek": 1.9,
   "soll": "Durchschnittssteuersatz",
   "gehoert": "Durchschnittsteuersatz",
-  "sicherheit": 0.92,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c20",
-  "sek": 3.7,
-  "soll": "Mythen.",
-  "gehoert": "Mitten.",
-  "sicherheit": 0.75,
+  "sicherheit": 0.83,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c22",
-  "sek": 3.3,
+  "sek": 3.1,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -326,34 +299,16 @@
  {
   "folge": "LV1",
   "szene": "c22",
-  "sek": 24.2,
+  "sek": 24.1,
   "soll": "Midi-Job",
-  "gehoert": "mir die Job",
-  "sicherheit": 0.24,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c22",
-  "sek": 26.4,
-  "soll": "weniger",
-  "gehoert": "wenige",
-  "sicherheit": 0.88,
+  "gehoert": "mit die Job",
+  "sicherheit": 0.44,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c23",
-  "sek": 1.2,
-  "soll": "hochrechnen:",
-  "gehoert": "hoch rechnen",
-  "sicherheit": 0.73,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c23",
-  "sek": 4.3,
+  "sek": 4.1,
   "soll": "Euro.",
   "gehoert": "",
   "sicherheit": 0,
@@ -362,7 +317,7 @@
  {
   "folge": "LV1",
   "szene": "c23",
-  "sek": 11.0,
+  "sek": 10.8,
   "soll": "Euro.",
   "gehoert": "",
   "sicherheit": 0,
@@ -371,7 +326,7 @@
  {
   "folge": "LV1",
   "szene": "c23",
-  "sek": 17.2,
+  "sek": 16.9,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
@@ -380,28 +335,37 @@
  {
   "folge": "LV1",
   "szene": "c24",
-  "sek": 7.6,
+  "sek": 7.5,
   "soll": "über",
-  "gehoert": "bei",
-  "sicherheit": 0.44,
+  "gehoert": "mit",
+  "sicherheit": 0.91,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
-  "szene": "c26",
-  "sek": 3.5,
-  "soll": "Gesamtbrutto.",
-  "gehoert": "Gesamtproto.",
-  "sicherheit": 0.72,
+  "szene": "c24",
+  "sek": 7.9,
+  "soll": "Grund-Freibetrag.",
+  "gehoert": "Rundfreibetrag.",
+  "sicherheit": 0.91,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
+  "szene": "c25",
+  "sek": 0.6,
+  "soll": "alles",
+  "gehoert": "alles",
+  "sicherheit": 0.21,
+  "art": "unsicher"
+ },
+ {
+  "folge": "LV1",
   "szene": "c26",
-  "sek": 6.0,
-  "soll": "Sozialversicherungs-Brutto,",
-  "gehoert": "Sozialversicherungsproto",
-  "sicherheit": 0.97,
+  "sek": 6.1,
+  "soll": "Sozialversicherungs-Bruhtto,",
+  "gehoert": "Sozialversicherungsbrutto",
+  "sicherheit": 0.95,
   "art": "abweichung"
  },
  {
@@ -409,26 +373,17 @@
   "szene": "c26",
   "sek": 11.4,
   "soll": "Lohnsteuer,",
-  "gehoert": "lohnts Steuer,",
+  "gehoert": "lohnt es teuer",
+  "sicherheit": 0.48,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c27",
+  "sek": 11.0,
+  "soll": "Mitglied",
+  "gehoert": "mitliebt",
   "sicherheit": 0.75,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c26",
-  "sek": 24.4,
-  "soll": "Jobticket",
-  "gehoert": "Dopdicket",
-  "sicherheit": 0.56,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c28",
-  "sek": 2.7,
-  "soll": "Azubi",
-  "gehoert": "AzweiB",
-  "sicherheit": 0.65,
   "art": "abweichung"
  },
  {
@@ -437,17 +392,26 @@
   "sek": 0.0,
   "soll": "Ihm",
   "gehoert": "ihn",
-  "sicherheit": 0.28,
+  "sicherheit": 0.17,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c29",
-  "sek": 5.7,
-  "soll": "eintausendvierhundertsiebenundsiebzig.",
-  "gehoert": "eintausendvierhundertsiebenundsiebzig.",
-  "sicherheit": 0.16,
-  "art": "unsicher"
+  "sek": 9.7,
+  "soll": "zweitausendvierundfünfzig.",
+  "gehoert": "zweitausendvierhundertfünfzig.",
+  "sicherheit": 0.78,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c29",
+  "sek": 12.8,
+  "soll": "zweitausendsechshundertsechs",
+  "gehoert": "zweitausendsechshundert",
+  "sicherheit": 0.71,
+  "art": "abweichung"
  },
  {
   "folge": "LV1",
@@ -460,26 +424,8 @@
  },
  {
   "folge": "LV1",
-  "szene": "c30",
-  "sek": 2.8,
-  "soll": "Azubi",
-  "gehoert": "A zu B",
-  "sicherheit": 0.4,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c31",
-  "sek": 4.8,
-  "soll": "obendrauf.",
-  "gehoert": "oben drauf.",
-  "sicherheit": 0.76,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
   "szene": "c32",
-  "sek": 12.1,
+  "sek": 12.0,
   "soll": "",
   "gehoert": "Komma fünf null",
   "sicherheit": 0.93,
@@ -488,7 +434,7 @@
  {
   "folge": "LV1",
   "szene": "c32",
-  "sek": 15.1,
+  "sek": 15.0,
   "soll": "fünfzig.",
   "gehoert": "",
   "sicherheit": 0,
@@ -497,10 +443,10 @@
  {
   "folge": "LV1",
   "szene": "c33",
-  "sek": 2.1,
+  "sek": 2.2,
   "soll": "",
   "gehoert": "Komma fünf null",
-  "sicherheit": 0.71,
+  "sicherheit": 0.52,
   "art": "abweichung"
  },
  {
@@ -515,46 +461,55 @@
  {
   "folge": "LV1",
   "szene": "c34",
-  "sek": 4.5,
-  "soll": "Durchschnittssteuersatz.",
-  "gehoert": "Durchschnittsteuersatz.",
-  "sicherheit": 0.91,
-  "art": "abweichung"
+  "sek": 0.0,
+  "soll": "Zwei",
+  "gehoert": "zwei",
+  "sicherheit": 0.13,
+  "art": "unsicher"
  },
  {
   "folge": "LV1",
   "szene": "c35",
-  "sek": 1.2,
-  "soll": "Gehaltserhöhung rutschst",
-  "gehoert": "Gehaltserhung rückst",
-  "sicherheit": 0.75,
+  "sek": 1.1,
+  "soll": "Gehaltserhöhung",
+  "gehoert": "Gehaltserhung",
+  "sicherheit": 0.95,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c36",
-  "sek": 3.0,
+  "sek": 2.9,
   "soll": "Halb wahr.",
   "gehoert": "Halbwar.",
-  "sicherheit": 0.78,
+  "sicherheit": 0.73,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c36",
-  "sek": 14.9,
+  "sek": 10.6,
+  "soll": "wirkt",
+  "gehoert": "wird",
+  "sicherheit": 0.9,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c36",
+  "sek": 14.1,
   "soll": "Prozent",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
+  "gehoert": "Prozent",
+  "sicherheit": 0.02,
+  "art": "unsicher"
  },
  {
   "folge": "LV1",
   "szene": "c36",
-  "sek": 16.4,
+  "sek": 16.1,
   "soll": "im",
   "gehoert": "in",
-  "sicherheit": 0.48,
+  "sicherheit": 0.56,
   "art": "abweichung"
  },
  {
@@ -563,7 +518,7 @@
   "sek": 7.3,
   "soll": "zehnte",
   "gehoert": "zehn.",
-  "sicherheit": 0.97,
+  "sicherheit": 0.94,
   "art": "abweichung"
  },
  {
@@ -572,13 +527,13 @@
   "sek": 2.3,
   "soll": "",
   "gehoert": "Komma sechs null",
-  "sicherheit": 0.91,
+  "sicherheit": 0.92,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c38",
-  "sek": 3.7,
+  "sek": 3.8,
   "soll": "sechzig,",
   "gehoert": "",
   "sicherheit": 0,
@@ -586,47 +541,11 @@
  },
  {
   "folge": "LV1",
-  "szene": "c38",
-  "sek": 11.4,
-  "soll": "brutto",
-  "gehoert": "Proto",
-  "sicherheit": 0.66,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c39",
-  "sek": 0.2,
-  "soll": "DRV-Meldung",
-  "gehoert": "DRV -Meldung",
-  "sicherheit": 0.91,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
   "szene": "c40",
-  "sek": 26.0,
+  "sek": 25.8,
   "soll": "",
   "gehoert": "hängt",
   "sicherheit": 0.99,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c41",
-  "sek": 19.2,
-  "soll": "heutigem",
-  "gehoert": "heutigen",
-  "sicherheit": 0.83,
-  "art": "abweichung"
- },
- {
-  "folge": "LV1",
-  "szene": "c41",
-  "sek": 19.7,
-  "soll": "nicht.",
-  "gehoert": "nichts.",
-  "sicherheit": 0.83,
   "art": "abweichung"
  },
  {
@@ -635,58 +554,49 @@
   "sek": 0.8,
   "soll": "prüfst",
   "gehoert": "prüft",
-  "sicherheit": 0.97,
+  "sicherheit": 0.99,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV1",
+  "szene": "c43",
+  "sek": 2.5,
+  "soll": "Abgabenrechner",
+  "gehoert": "Abgabenrechne",
+  "sicherheit": 0.89,
   "art": "abweichung"
  },
  {
   "folge": "LV1",
   "szene": "c44",
-  "sek": 1.1,
-  "soll": "Gehaltszettel",
-  "gehoert": "Gehaltssettel",
-  "sicherheit": 0.88,
+  "sek": 0.8,
+  "soll": "deinem",
+  "gehoert": "dein",
+  "sicherheit": 0.73,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c00",
-  "sek": 5.6,
-  "soll": "Zinseszins,",
+  "sek": 5.5,
+  "soll": "Zinses-Zins,",
   "gehoert": "Sinsesziens,",
-  "sicherheit": 0.6,
+  "sicherheit": 0.65,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c02",
-  "sek": 5.2,
-  "soll": "Prozent",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c03",
-  "sek": 7.2,
-  "soll": "Modellwert.",
-  "gehoert": "Mode wert.",
-  "sicherheit": 0.48,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c04",
   "sek": 0.0,
-  "soll": "Zum",
-  "gehoert": "zu",
-  "sicherheit": 0.28,
+  "soll": "Du",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
-  "szene": "c04",
-  "sek": 1.7,
+  "szene": "c02",
+  "sek": 5.1,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -695,88 +605,34 @@
  {
   "folge": "LV2",
   "szene": "c04",
-  "sek": 3.0,
-  "soll": "ein Zwölftel",
-  "gehoert": "eins Komma eins zwei",
-  "sicherheit": 0.28,
+  "sek": 1.6,
+  "soll": "Prozent",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c04",
-  "sek": 8.2,
-  "soll": "ein Zwölftel minus",
-  "gehoert": "eins Komma eins zwei",
-  "sicherheit": 0.43,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c04",
-  "sek": 13.6,
-  "soll": "zahlst",
-  "gehoert": "saßt",
-  "sicherheit": 0.66,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c04",
-  "sek": 23.4,
-  "soll": "jeder",
-  "gehoert": "jeder",
-  "sicherheit": 0.16,
-  "art": "unsicher"
- },
- {
-  "folge": "LV2",
-  "szene": "c04",
-  "sek": 25.1,
+  "sek": 24.8,
   "soll": "Cents.",
   "gehoert": "Sense.",
-  "sicherheit": 0.75,
+  "sicherheit": 0.33,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c05",
-  "sek": 12.9,
-  "soll": "wieder",
-  "gehoert": "wie der",
-  "sicherheit": 0.67,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c07",
-  "sek": 11.3,
-  "soll": "deine",
-  "gehoert": "deiner",
-  "sicherheit": 0.78,
+  "sek": 23.2,
+  "soll": "Jahr fünfzehn bringen die Zinsen im Modell jedes Jahr mehr, als du",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c08",
-  "sek": 1.0,
-  "soll": "Kopfrechnen:",
-  "gehoert": "Kopf rechnen,",
-  "sicherheit": 0.96,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c08",
-  "sek": 2.1,
-  "soll": "zweiundsiebziger-Regel.",
-  "gehoert": "zweiundsiebziger Regel",
-  "sicherheit": 0.76,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c08",
-  "sek": 4.8,
+  "sek": 4.6,
   "soll": "ergibt",
   "gehoert": "erdiebt",
   "sicherheit": 0.66,
@@ -785,7 +641,7 @@
  {
   "folge": "LV2",
   "szene": "c08",
-  "sek": 8.8,
+  "sek": 8.5,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -794,7 +650,7 @@
  {
   "folge": "LV2",
   "szene": "c08",
-  "sek": 12.0,
+  "sek": 11.8,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -803,16 +659,7 @@
  {
   "folge": "LV2",
   "szene": "c08",
-  "sek": 12.3,
-  "soll": "vierzehn",
-  "gehoert": "für zehn",
-  "sicherheit": 0.52,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c08",
-  "sek": 14.5,
+  "sek": 14.3,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -820,8 +667,8 @@
  },
  {
   "folge": "LV2",
-  "szene": "c10",
-  "sek": 4.5,
+  "szene": "c09",
+  "sek": 5.1,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
@@ -830,37 +677,10 @@
  {
   "folge": "LV2",
   "szene": "c10",
-  "sek": 9.9,
-  "soll": "Euro",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c10",
-  "sek": 11.2,
+  "sek": 11.1,
   "soll": "fünf-Prozent-Modell",
-  "gehoert": "fünf -Modell",
-  "sicherheit": 0.82,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c10",
-  "sek": 17.4,
-  "soll": "Euro.",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c11",
-  "sek": 12.2,
-  "soll": "gleichzuziehen,",
-  "gehoert": "gleich zu ziehen,",
-  "sicherheit": 0.86,
+  "gehoert": "fünf Modell",
+  "sicherheit": 0.78,
   "art": "abweichung"
  },
  {
@@ -869,14 +689,23 @@
   "sek": 4.6,
   "soll": "Endwert.",
   "gehoert": "Entwert.",
-  "sicherheit": 0.9,
+  "sicherheit": 0.86,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c15",
-  "sek": 6.7,
+  "sek": 6.8,
   "soll": "Prozent",
+  "gehoert": "",
+  "sicherheit": 0,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV2",
+  "szene": "c15",
+  "sek": 11.2,
+  "soll": "Euro.",
   "gehoert": "",
   "sicherheit": 0,
   "art": "abweichung"
@@ -901,9 +730,27 @@
  },
  {
   "folge": "LV2",
+  "szene": "c15",
+  "sek": null,
+  "soll": "Euro.",
+  "gehoert": "",
+  "sicherheit": 0,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV2",
+  "szene": "c16",
+  "sek": 1.4,
+  "soll": "keine",
+  "gehoert": "keine",
+  "sicherheit": 0.15,
+  "art": "unsicher"
+ },
+ {
+  "folge": "LV2",
   "szene": "c17",
-  "sek": 6.1,
-  "soll": "Euro",
+  "sek": 0.0,
+  "soll": "Ein",
   "gehoert": "",
   "sicherheit": 0,
   "art": "abweichung"
@@ -911,43 +758,25 @@
  {
   "folge": "LV2",
   "szene": "c17",
-  "sek": 15.6,
-  "soll": "Euro",
+  "sek": 3.4,
+  "soll": "Prozent,",
   "gehoert": "",
   "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c18",
-  "sek": 0.3,
-  "soll": "Kursschwankungen?",
-  "gehoert": "Kurs Schwankungen?",
-  "sicherheit": 0.82,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c18",
-  "sek": 2.5,
-  "soll": "Tagesgeld-Szenario",
-  "gehoert": "Tagesgeld -Szenario",
-  "sicherheit": 0.82,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c18",
   "sek": 5.7,
-  "soll": "Prozent Zins",
-  "gehoert": "ziehen es",
-  "sicherheit": 0.81,
+  "soll": "Prozent",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c19",
-  "sek": 9.1,
+  "sek": 9.0,
   "soll": "Prozentpunkt",
   "gehoert": "-Punkt",
   "sicherheit": 0.88,
@@ -956,7 +785,7 @@
  {
   "folge": "LV2",
   "szene": "c19",
-  "sek": 13.1,
+  "sek": 12.9,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -965,16 +794,16 @@
  {
   "folge": "LV2",
   "szene": "c19",
-  "sek": 19.1,
-  "soll": "Endwert.",
+  "sek": 18.8,
+  "soll": "Euro Endwert.",
   "gehoert": "entwert.",
-  "sicherheit": 0.94,
+  "sicherheit": 0.78,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c19",
-  "sek": 21.7,
+  "sek": 21.4,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -983,34 +812,34 @@
  {
   "folge": "LV2",
   "szene": "c20",
-  "sek": 1.1,
-  "soll": "heutiger",
-  "gehoert": "heutige",
-  "sicherheit": 0.85,
+  "sek": 1.0,
+  "soll": "in",
+  "gehoert": "den",
+  "sicherheit": 0.92,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
-  "szene": "c20",
-  "sek": 4.2,
-  "soll": "Zahlen",
-  "gehoert": "Zahn",
-  "sicherheit": 0.72,
-  "art": "abweichung"
+  "szene": "c21",
+  "sek": 4.8,
+  "soll": "sondern",
+  "gehoert": "sondern",
+  "sicherheit": 0.24,
+  "art": "unsicher"
  },
  {
   "folge": "LV2",
   "szene": "c22",
-  "sek": 9.7,
+  "sek": 9.5,
   "soll": "E-Z-B",
   "gehoert": "AZB",
-  "sicherheit": 0.61,
+  "sicherheit": 0.6,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c22",
-  "sek": 10.9,
+  "sek": 10.8,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1028,7 +857,7 @@
  {
   "folge": "LV2",
   "szene": "c23",
-  "sek": 19.5,
+  "sek": 19.4,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1040,25 +869,16 @@
   "sek": 11.5,
   "soll": "unverzinst",
   "gehoert": "unverzins",
-  "sicherheit": 0.88,
+  "sicherheit": 0.82,
   "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c24",
-  "sek": 12.1,
-  "soll": "herum,",
-  "gehoert": "herum,",
-  "sicherheit": 0.11,
-  "art": "unsicher"
  },
  {
   "folge": "LV2",
   "szene": "c24",
   "sek": 17.8,
   "soll": "Tagesgeld-Szenario",
-  "gehoert": "Tagesgelds -Szenario",
-  "sicherheit": 0.67,
+  "gehoert": "Tagesgill -Szenario",
+  "sicherheit": 0.6,
   "art": "abweichung"
  },
  {
@@ -1073,6 +893,15 @@
  {
   "folge": "LV2",
   "szene": "c24",
+  "sek": 28.1,
+  "soll": "Jahren",
+  "gehoert": "Jahren",
+  "sicherheit": 0.16,
+  "art": "unsicher"
+ },
+ {
+  "folge": "LV2",
+  "szene": "c24",
   "sek": 32.7,
   "soll": "Prozent",
   "gehoert": "",
@@ -1082,7 +911,16 @@
  {
   "folge": "LV2",
   "szene": "c25",
-  "sek": 2.7,
+  "sek": 0.1,
+  "soll": "Kapitalerträge",
+  "gehoert": "Kapitalträge",
+  "sicherheit": 0.82,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV2",
+  "szene": "c25",
+  "sek": 2.6,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1091,34 +929,16 @@
  {
   "folge": "LV2",
   "szene": "c25",
-  "sek": 7.5,
-  "soll": "Prozent,",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c26",
-  "sek": 3.0,
-  "soll": "Sparer-Pauschbetrag.",
-  "gehoert": "Sparer Pauschbetrag.",
-  "sicherheit": 0.77,
+  "sek": 7.3,
+  "soll": "Prozent, ohne",
+  "gehoert": "Ole",
+  "sicherheit": 0.48,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c27",
-  "sek": 0.2,
-  "soll": "Aktienfonds",
-  "gehoert": "Aktien Fonds",
-  "sicherheit": 0.46,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c27",
-  "sek": 3.7,
+  "sek": 3.6,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1127,61 +947,16 @@
  {
   "folge": "LV2",
   "szene": "c27",
-  "sek": 11.6,
-  "soll": "Im",
-  "gehoert": "Ihr",
-  "sicherheit": 0.2,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c27",
-  "sek": 20.6,
+  "sek": 20.3,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c27",
-  "sek": 25.2,
-  "soll": "Sparer-Pauschbetrag.",
-  "gehoert": "Sparer -Pauschbetrag.",
-  "sicherheit": 0.77,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c28",
-  "sek": 2.0,
-  "soll": "Prozent:",
-  "gehoert": "Prozent,",
-  "sicherheit": 0.17,
-  "art": "unsicher"
- },
- {
-  "folge": "LV2",
-  "szene": "c30",
-  "sek": 2.3,
-  "soll": "fünf-Prozent-Modell.",
-  "gehoert": "fünf Modell.",
-  "sicherheit": 0.82,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c30",
-  "sek": 7.1,
-  "soll": "Euro,",
-  "gehoert": "",
-  "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c31",
-  "sek": 5.4,
+  "sek": 7.5,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1189,12 +964,21 @@
  },
  {
   "folge": "LV2",
+  "szene": "c30",
+  "sek": 2.1,
+  "soll": "fünf-Prozent-Modell.",
+  "gehoert": "fünf Modell.",
+  "sicherheit": 0.81,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV2",
   "szene": "c31",
-  "sek": 6.1,
-  "soll": "achtundfünfzigtausendachthundertneunundsiebzig",
-  "gehoert": "achtundfünfzigtausendachthundertneunundsiebzig",
-  "sicherheit": 0.2,
-  "art": "unsicher"
+  "sek": 5.6,
+  "soll": "Prozent",
+  "gehoert": "",
+  "sicherheit": 0,
+  "art": "abweichung"
  },
  {
   "folge": "LV2",
@@ -1202,13 +986,13 @@
   "sek": 10.6,
   "soll": "ehrlichste",
   "gehoert": "Ehrliste",
-  "sicherheit": 0.82,
+  "sicherheit": 0.89,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c31",
-  "sek": 13.3,
+  "sek": 13.2,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1220,31 +1004,13 @@
   "sek": 2.9,
   "soll": "Jein.",
   "gehoert": "Nein.",
-  "sicherheit": 0.9,
+  "sicherheit": 0.62,
   "art": "abweichung"
  },
  {
   "folge": "LV2",
   "szene": "c32",
-  "sek": 12.5,
-  "soll": "Modell real",
-  "gehoert": "Modellreal",
-  "sicherheit": 0.91,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c32",
-  "sek": 15.7,
-  "soll": "acht-Fache.",
-  "gehoert": "acht fache.",
-  "sicherheit": 0.69,
-  "art": "abweichung"
- },
- {
-  "folge": "LV2",
-  "szene": "c32",
-  "sek": 19.1,
+  "sek": 19.0,
   "soll": "kein",
   "gehoert": "keine",
   "sicherheit": 1.0,
@@ -1252,20 +1018,29 @@
  },
  {
   "folge": "LV2",
-  "szene": "c33",
-  "sek": 2.1,
-  "soll": "schwankende",
-  "gehoert": "schwanken der",
-  "sicherheit": 0.91,
+  "szene": "c32",
+  "sek": 20.6,
+  "soll": "Tagesgeld-Szenario",
+  "gehoert": "Tagesgel scenario",
+  "sicherheit": 0.31,
+  "art": "abweichung"
+ },
+ {
+  "folge": "LV2",
+  "szene": "c32",
+  "sek": 23.5,
+  "soll": "eingezahlt",
+  "gehoert": "einen gezahlt",
+  "sicherheit": 0.48,
   "art": "abweichung"
  },
  {
   "folge": "S01",
   "szene": "s01",
-  "sek": 1.2,
-  "soll": "brutto",
-  "gehoert": "Proto",
-  "sicherheit": 0.54,
+  "sek": 2.2,
+  "soll": "dir",
+  "gehoert": "die",
+  "sicherheit": 0.78,
   "art": "abweichung"
  },
  {
@@ -1274,43 +1049,25 @@
   "sek": 5.5,
   "soll": "Sozialversicherung,",
   "gehoert": "Sozialfessicherung",
-  "sicherheit": 0.74,
-  "art": "abweichung"
- },
- {
-  "folge": "S02",
-  "szene": "s01",
-  "sek": 0.2,
-  "soll": "Brutto,",
-  "gehoert": "Proto,",
-  "sicherheit": 0.76,
-  "art": "abweichung"
- },
- {
-  "folge": "S02",
-  "szene": "s02",
-  "sek": 3.0,
-  "soll": "brutto.",
-  "gehoert": "Proto",
-  "sicherheit": 0.76,
+  "sicherheit": 0.72,
   "art": "abweichung"
  },
  {
   "folge": "S02",
   "szene": "s04",
-  "sek": 2.1,
+  "sek": 2.2,
   "soll": "Bafög",
-  "gehoert": "bei Vögel",
-  "sicherheit": 0.53,
+  "gehoert": "bei Völk",
+  "sicherheit": 0.64,
   "art": "abweichung"
  },
  {
   "folge": "S02",
   "szene": "s04",
-  "sek": 4.1,
+  "sek": 4.0,
   "soll": "Lohn selbst verlierst",
   "gehoert": "Lohnselz zählierst",
-  "sicherheit": 0.66,
+  "sicherheit": 0.61,
   "art": "abweichung"
  },
  {
@@ -1319,25 +1076,7 @@
   "sek": 0.3,
   "soll": "Geld-Mythos",
   "gehoert": "Geldmütto",
-  "sicherheit": 0.7,
-  "art": "abweichung"
- },
- {
-  "folge": "S03",
-  "szene": "s01",
-  "sek": 0.0,
-  "soll": "Mindestlohn",
-  "gehoert": "Mindestlon",
-  "sicherheit": 0.8,
-  "art": "abweichung"
- },
- {
-  "folge": "S03",
-  "szene": "s01",
-  "sek": 3.5,
-  "soll": "plus",
-  "gehoert": "bloß",
-  "sicherheit": 0.67,
+  "sicherheit": 0.75,
   "art": "abweichung"
  },
  {
@@ -1346,13 +1085,13 @@
   "sek": 0.0,
   "soll": "Denn",
   "gehoert": "Denn",
-  "sicherheit": 0.2,
+  "sicherheit": 0.23,
   "art": "unsicher"
  },
  {
   "folge": "S03",
   "szene": "s02",
-  "sek": 5.6,
+  "sek": 5.7,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1379,10 +1118,10 @@
  {
   "folge": "S03",
   "szene": "s03",
-  "sek": 4.9,
+  "sek": 5.0,
   "soll": "rund",
   "gehoert": "rund",
-  "sicherheit": 0.21,
+  "sicherheit": 0.22,
   "art": "unsicher"
  },
  {
@@ -1409,13 +1148,13 @@
   "sek": 7.6,
   "soll": "",
   "gehoert": "Komma acht zwei",
-  "sicherheit": 0.99,
+  "sicherheit": 0.98,
   "art": "abweichung"
  },
  {
   "folge": "S03",
   "szene": "s03",
-  "sek": 9.1,
+  "sek": 9.2,
   "soll": "zweiundachtzig",
   "gehoert": "",
   "sicherheit": 0,
@@ -1433,37 +1172,28 @@
  {
   "folge": "S04",
   "szene": "s02",
-  "sek": 4.4,
+  "sek": 4.3,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
   "art": "abweichung"
  },
  {
-  "folge": "S04",
-  "szene": "s03",
-  "sek": 0.1,
-  "soll": "gleichzuziehen,",
-  "gehoert": "gleich zu ziehen,",
-  "sicherheit": 0.69,
-  "art": "abweichung"
- },
- {
-  "folge": "S05",
-  "szene": "s01",
-  "sek": 0.0,
-  "soll": "Azubi",
-  "gehoert": "Asobi",
-  "sicherheit": 0.57,
-  "art": "abweichung"
- },
- {
   "folge": "S05",
   "szene": "s01",
   "sek": 1.8,
-  "soll": "brutto: null Lohnsteuer.",
-  "gehoert": "Proto, Moulinsteuer.",
-  "sicherheit": 0.48,
+  "soll": "Euro Bruhtto:",
+  "gehoert": "Brutto,",
+  "sicherheit": 0.58,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S05",
+  "szene": "s01",
+  "sek": 6.8,
+  "soll": "Euro",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
@@ -1478,10 +1208,19 @@
  {
   "folge": "S05",
   "szene": "s02",
-  "sek": 3.0,
-  "soll": "dein",
-  "gehoert": "ein",
-  "sicherheit": 1.0,
+  "sek": 3.1,
+  "soll": "dein zu versteuerndes",
+  "gehoert": "ein Zuversteuern des",
+  "sicherheit": 0.84,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S05",
+  "szene": "s03",
+  "sek": 1.1,
+  "soll": "Sozialversicherungen,",
+  "gehoert": "Sozialfessicherungen",
+  "sicherheit": 0.8,
   "art": "abweichung"
  },
  {
@@ -1490,7 +1229,16 @@
   "sek": 2.2,
   "soll": "Halb wahr.",
   "gehoert": "Halbwar.",
-  "sicherheit": 0.69,
+  "sicherheit": 0.72,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S06",
+  "szene": "s01",
+  "sek": 5.8,
+  "soll": "dir",
+  "gehoert": "die",
+  "sicherheit": 0.86,
   "art": "abweichung"
  },
  {
@@ -1505,7 +1253,7 @@
  {
   "folge": "S06",
   "szene": "s02",
-  "sek": 5.6,
+  "sek": 5.7,
   "soll": "Euro.",
   "gehoert": "",
   "sicherheit": 0,
@@ -1514,7 +1262,7 @@
  {
   "folge": "S06",
   "szene": "s02",
-  "sek": 7.4,
+  "sek": 7.5,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
@@ -1523,47 +1271,29 @@
  {
   "folge": "S06",
   "szene": "s03",
-  "sek": 2.8,
+  "sek": 2.9,
   "soll": "Prozent Lohnsteuer,",
-  "gehoert": "Lonsteuer",
-  "sicherheit": 0.67,
+  "gehoert": "Lonstreuer",
+  "sicherheit": 0.69,
   "art": "abweichung"
  },
  {
   "folge": "S06",
   "szene": "s03",
-  "sek": 3.9,
+  "sek": 4.0,
   "soll": "dein",
-  "gehoert": "ein",
-  "sicherheit": 0.33,
-  "art": "abweichung"
- },
- {
-  "folge": "S06",
-  "szene": "s03",
-  "sek": 5.3,
-  "soll": "",
-  "gehoert": "Prozent.",
-  "sicherheit": 0.58,
+  "gehoert": "der",
+  "sicherheit": 0.92,
   "art": "abweichung"
  },
  {
   "folge": "S06",
   "szene": "s04",
-  "sek": 5.9,
+  "sek": 5.7,
   "soll": "Mythos-Akte",
   "gehoert": "Mythos Hackt",
-  "sicherheit": 0.6,
+  "sicherheit": 0.49,
   "art": "abweichung"
- },
- {
-  "folge": "S06",
-  "szene": "s04",
-  "sek": 6.6,
-  "soll": "eins.",
-  "gehoert": "eins.",
-  "sicherheit": 0.15,
-  "art": "unsicher"
  },
  {
   "folge": "S07",
@@ -1577,7 +1307,7 @@
  {
   "folge": "S07",
   "szene": "s03",
-  "sek": 7.4,
+  "sek": 7.3,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1585,26 +1315,8 @@
  },
  {
   "folge": "S08",
-  "szene": "s01",
-  "sek": 0.0,
-  "soll": "Schätz mal:",
-  "gehoert": "Schätzmal,",
-  "sicherheit": 0.68,
-  "art": "abweichung"
- },
- {
-  "folge": "S08",
   "szene": "s03",
-  "sek": 5.2,
-  "soll": "mit",
-  "gehoert": "wird",
-  "sicherheit": 0.65,
-  "art": "abweichung"
- },
- {
-  "folge": "S08",
-  "szene": "s03",
-  "sek": 8.1,
+  "sek": 8.0,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1613,10 +1325,19 @@
  {
   "folge": "S08",
   "szene": "s04",
-  "sek": 6.0,
+  "sek": 0.0,
+  "soll": "Die",
+  "gehoert": "",
+  "sicherheit": 0,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S08",
+  "szene": "s04",
+  "sek": 5.9,
   "soll": "Durchschnitts-Warenkorb, deiner",
-  "gehoert": "durchschnittswachen Korb, denn er",
-  "sicherheit": 0.57,
+  "gehoert": "durchschnittswachen Korb, dann er",
+  "sicherheit": 0.42,
   "art": "abweichung"
  },
  {
@@ -1625,16 +1346,25 @@
   "sek": 1.2,
   "soll": "Lag",
   "gehoert": "Lagt",
-  "sicherheit": 0.57,
+  "sicherheit": 0.54,
   "art": "abweichung"
  },
  {
   "folge": "S09",
   "szene": "s01",
-  "sek": 2.6,
+  "sek": 2.8,
   "soll": "Jein.",
   "gehoert": "Nein.",
-  "sicherheit": 0.69,
+  "sicherheit": 0.65,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S09",
+  "szene": "s02",
+  "sek": 0.0,
+  "soll": "Du",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
@@ -1660,14 +1390,14 @@
   "szene": "s03",
   "sek": 0.0,
   "soll": "Jetzt",
-  "gehoert": "jetzt",
-  "sicherheit": 0.15,
-  "art": "unsicher"
+  "gehoert": "",
+  "sicherheit": 0,
+  "art": "abweichung"
  },
  {
   "folge": "S09",
   "szene": "s03",
-  "sek": 1.0,
+  "sek": 0.9,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1676,16 +1406,16 @@
  {
   "folge": "S09",
   "szene": "s03",
-  "sek": 4.8,
-  "soll": "Prozent Zins hast",
-  "gehoert": "ziehst",
-  "sicherheit": 0.33,
+  "sek": 4.7,
+  "soll": "Prozent",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
   "folge": "S09",
   "szene": "s03",
-  "sek": 10.0,
+  "sek": 9.9,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1695,9 +1425,9 @@
   "folge": "S09",
   "szene": "s05",
   "sek": 0.4,
-  "soll": "vom",
-  "gehoert": "von",
-  "sicherheit": 0.97,
+  "soll": "vom Zurücklegen",
+  "gehoert": "von zurückliegen",
+  "sicherheit": 0.78,
   "art": "abweichung"
  },
  {
@@ -1712,52 +1442,25 @@
  {
   "folge": "S11",
   "szene": "s02",
-  "sek": 0.5,
-  "soll": "zweiundsiebziger-Regel:",
-  "gehoert": "zweiundsiebziger Regel,",
-  "sicherheit": 0.88,
-  "art": "abweichung"
- },
- {
-  "folge": "S11",
-  "szene": "s02",
-  "sek": 3.9,
+  "sek": 3.8,
   "soll": "ergibt",
   "gehoert": "erdiebt",
-  "sicherheit": 0.9,
+  "sicherheit": 0.71,
   "art": "abweichung"
  },
  {
   "folge": "S11",
   "szene": "s02",
-  "sek": 7.2,
+  "sek": 6.9,
   "soll": "es",
   "gehoert": "der",
-  "sicherheit": 0.61,
-  "art": "abweichung"
- },
- {
-  "folge": "S11",
-  "szene": "s02",
-  "sek": 9.6,
-  "soll": "deines",
-  "gehoert": "eines",
-  "sicherheit": 0.81,
+  "sicherheit": 0.37,
   "art": "abweichung"
  },
  {
   "folge": "S11",
   "szene": "s03",
-  "sek": 0.5,
-  "soll": "E-Z-B-Ziel",
-  "gehoert": "EZB -Ziel",
-  "sicherheit": 0.75,
-  "art": "abweichung"
- },
- {
-  "folge": "S11",
-  "szene": "s03",
-  "sek": 2.3,
+  "sek": 2.4,
   "soll": "Prozent",
   "gehoert": "",
   "sicherheit": 0,
@@ -1768,14 +1471,14 @@
   "szene": "s04",
   "sek": 0.0,
   "soll": "Merk dir",
-  "gehoert": "merkt ihr",
-  "sicherheit": 0.66,
+  "gehoert": "Merkt ihr",
+  "sicherheit": 0.68,
   "art": "abweichung"
  },
  {
   "folge": "S12",
   "szene": "s01",
-  "sek": 1.4,
+  "sek": 1.5,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
@@ -1784,7 +1487,16 @@
  {
   "folge": "S12",
   "szene": "s01",
-  "sek": 6.6,
+  "sek": 1.9,
+  "soll": "Mini-Job.",
+  "gehoert": "Minichop.",
+  "sicherheit": 0.68,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S12",
+  "szene": "s01",
+  "sek": 6.7,
   "soll": "Euro.",
   "gehoert": "",
   "sicherheit": 0,
@@ -1793,7 +1505,7 @@
  {
   "folge": "S12",
   "szene": "s01",
-  "sek": 8.7,
+  "sek": 8.8,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
@@ -1802,10 +1514,19 @@
  {
   "folge": "S12",
   "szene": "s02",
-  "sek": 1.4,
-  "soll": "Euro sechzig mal",
-  "gehoert": "Komma sechs null x",
-  "sicherheit": 0.21,
+  "sek": 1.7,
+  "soll": "Euro sechzig",
+  "gehoert": "Komma sechs null",
+  "sicherheit": 0.88,
+  "art": "abweichung"
+ },
+ {
+  "folge": "S12",
+  "szene": "s02",
+  "sek": null,
+  "soll": "Euro.",
+  "gehoert": "",
+  "sicherheit": 0,
   "art": "abweichung"
  },
  {
@@ -1820,28 +1541,10 @@
  {
   "folge": "S12",
   "szene": "s03",
-  "sek": 7.5,
+  "sek": 7.6,
   "soll": "Euro",
   "gehoert": "",
   "sicherheit": 0,
-  "art": "abweichung"
- },
- {
-  "folge": "S12",
-  "szene": "s03",
-  "sek": 7.8,
-  "soll": "brutto",
-  "gehoert": "Proto",
-  "sicherheit": 0.68,
-  "art": "abweichung"
- },
- {
-  "folge": "S12",
-  "szene": "s04",
-  "sek": 0.0,
-  "soll": "Mini-Job, Midi-Job",
-  "gehoert": "Mini -Job, Mini -Job",
-  "sicherheit": 0.37,
   "art": "abweichung"
  }
 ]
