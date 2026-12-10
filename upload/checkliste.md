@@ -10,6 +10,7 @@
 - [ ] [PRÜFEN] Inflation November 2026 endgültig = 2,6 %? (S11)
 
 ## Pro Short (6× pro Woche)
+> **Hinweis Loop:** S03, S04, S07 und S11 enden absichtlich mitten im Satz. Auf YouTube, TikTok und Instagram läuft das Video automatisch von vorn, und der Satz geht mit dem Hook weiter. Nicht nachschneiden. In der Galerie wiederholt sich das Video nicht, deshalb wirkt es dort abgeschnitten.
 - [ ] Tagesordner öffnen: Video, Cover, `texte.md`
 - [ ] **YouTube** zur YouTube-Uhrzeit:
   - [ ] Titel inkl. #shorts und Beschreibung einfügen
