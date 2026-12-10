@@ -6,13 +6,13 @@ Zuletzt aktualisiert: 10.12.2026
 - Phase 1–3: Winkel, Marke NACHGERECHNET, Content-Plan (strategie.md, plan.csv)
 - Phase 4: 12 Short-Skripte und 2 Langvideo-Skripte (scripts/episodes/*.json, lesbar in scripts/md/), Faktencheck und je 2 Kritik-Runden (kritik-log.md)
 - Phase 5: Stimme Piper thorsten-medium (CC0), austauschbare Pipeline, alle 134 Szenen vertont und geprüft (voice-wechsel.md, docs/audio-pruefung-piper.json), Aufnahme-Skripte (scripts/aufnahme/), ElevenLabs-Skript (scripts/voice/elevenlabs_alle.sh)
-- Phase 6: 12 Shorts gerendert und per Standbild geprüft (videos/shorts/). Langvideos in Chunks gerendert (videos/langvideos/)
+- Phase 6: 12 Shorts (je 27–41 s) und 2 Langvideos (LV1 11:54, LV2 10:06; je ~32 MB, −16 LUFS) gerendert und per Standbild geprüft (videos/)
 - Phase 7: Upload-Texte (upload/texte/), Cover, Thumbnails, Profilbild, Banner (covers/)
 - Phase 8: Tagesordner (upload/2026-12-14_…/ usw.), Checkliste, iPhone-Anleitung, Impressum-Vorlage, README mit Download-Weg
 - Gesamt-Review (docs/gesamt-review.md)
 
 ## Offen
-- **LV1, Kapitel 2027 (c37/c40/c41):** Gesprochen wird „Stand 10. Dezember“, der Upload ist am 20.12., nach der Bundesratssitzung am 18.12. Danach den Text in scripts/episodes/make_long.py anpassen und dann ausführen: `python3 scripts/episodes/make_long.py && python3 scripts/voice/tts.py scripts/episodes/LV1.json && python3 scripts/render_long.py LV1 && python3 scripts/make_upload_package.py`. Nur die geänderten Chunks werden neu gerendert.
+- **LV1, Kapitel 2027 (c37/c40/c41):** Gesprochen wird „Stand 10. Dezember“, der Upload ist am 20.12., nach der Bundesratssitzung am 18.12. Danach den Text in scripts/episodes/make_long.py anpassen und dann ausführen: `python3 scripts/episodes/make_long.py && python3 scripts/voice/tts.py scripts/episodes/LV1.json && python3 scripts/render_long.py LV1 && python3 scripts/make_upload_package.py`. Nur die geänderten Chunks werden neu gerendert. Achtung: make_upload_package.py überschreibt die Tagesordner-Texte; die Zeitstempel der Info-Karten (Tabelle „Karten“) danach neu eintragen.
 - Woche 3–4: Ideen aus dem Backlog (strategie.md) mit den Verbesserungen aus docs/gesamt-review.md: keine Zahl doppelt, ein eigenes Bildelement pro Short, End-Card variieren
 
 ## BLOCKIERT
