@@ -955,7 +955,7 @@
     "type": "steps",
     "title": "Schritt 1: Sozialversicherung",
     "basis": "Modell 2026 · Steuerklasse I · kinderlos · ohne Kirchensteuer · Ø-Zusatzbeitrag 2,9 %",
-    "note": "Unter 2.000 €: Übergangsbereich (Midijob), niedrigere AN-Beiträge möglich · hier volle Beiträge",
+    "note": "Ab 2.000 € volle Beiträge · darunter Midijob-Regel",
     "lines": [
      {
       "t": "RV 9,3 % von 2.000 €",

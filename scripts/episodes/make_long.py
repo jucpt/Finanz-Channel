@@ -90,7 +90,7 @@ add(A, nid(A), 'Genau diese Lücke zwischen Grenz- und Durchschnittssteuersatz e
 add(A, nid(A), 'Stift raus, oder pausier kurz und rechne mit. Wir nehmen 2.000 Euro brutto, komplett von Hand, mit denselben Annahmen wie eben.',
     dict(type='chapter', no=3, title='Zum Mitrechnen: 2.000 €'), 'Kapitel 3: Zum Mitrechnen – 2.000 €')
 add(A, nid(A), 'Schritt eins, die Sozialversicherung. 9,3 Prozent Rente sind 186 Euro. Arbeitslosenversicherung: 26 Euro. Krankenversicherung: 175 Euro. Pflege: 48 Euro. Zusammen 435 Euro im Monat. Kurzer Hinweis: Unter 2.000 Euro kann der sogenannte Übergangsbereich gelten, auch Midijob genannt. Dort zahlst du weniger Sozialabgaben. Unser Beispiel liegt genau auf der Grenze und rechnet mit vollen Beiträgen.',
-    dict(type='steps', title='Schritt 1: Sozialversicherung', basis=BASIS_GEHALT, note=f"Unter {eur(L1['midijob_obergrenze_2026'])}: Übergangsbereich (Midijob), niedrigere AN-Beiträge möglich · hier volle Beiträge", lines=[
+    dict(type='steps', title='Schritt 1: Sozialversicherung', basis=BASIS_GEHALT, note=f"Ab {eur(L1['midijob_obergrenze_2026'])} volle Beiträge · darunter Midijob-Regel", lines=[
       dict(t='RV 9,3 % von 2.000 €', v=eur(n2['sv_rv'], 2)), dict(t='AV 1,3 %', v=eur(n2['sv_av'], 2)), dict(t='KV 8,75 %', v=eur(n2['sv_kv'], 2)),
       dict(t='PV 2,4 %', v=eur(n2['sv_pv'], 2)), dict(t='= Sozialversicherung', v=eur(p2['sv_summe'], 2), total=True, tone='minus')]))
 add(A, nid(A), 'Schritt zwei, aufs Jahr hochrechnen: 24.000 Euro. Davon gehen die beiden Pauschalen ab und die Vorsorgepauschale von 4.836 Euro. Auch hier zählt die Arbeitslosenversicherung nicht mit. Bleiben 17.898 Euro zu versteuern.',

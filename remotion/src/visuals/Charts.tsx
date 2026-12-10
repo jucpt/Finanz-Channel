@@ -125,11 +125,11 @@ export const Waterfall: React.FC<VProps> = ({v, s, box, dur, series}) => {
           const total = r.kind === 'total';
           return (
             <div key={i} style={{height: rowH, opacity: t > 0 ? 1 : 0, borderTop: total ? `${4 * s}px solid ${C.ink}` : undefined, paddingTop: total ? 6 * s : 0}}>
-              <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.mono, fontWeight: total ? 700 : 500, fontSize: (v.size ?? 40) * s, color: C.ink}}>
+              <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: F.mono, fontWeight: total ? 700 : 500, fontSize: Math.min((v.size ?? 40) * s, rowH * 0.46), lineHeight: 1.15, color: C.ink}}>
                 <span>{r.label}</span>
                 <span style={{color: col, whiteSpace: 'nowrap'}}>{r.kind === 'minus' ? '− ' : r.kind === 'plus' ? '+ ' : ''}{fmt(Math.abs(r.value) * t, dec)} {unit}</span>
               </div>
-              <div style={{position: 'relative', height: rowH * 0.32, marginTop: 6 * s}}>
+              <div style={{position: 'relative', height: rowH * 0.26, marginTop: rowH * 0.04}}>
                 <div style={{position: 'absolute', left, width, top: 0, bottom: 0, background: total ? C.marker : col, border: total ? `${3 * s}px solid ${C.ink}` : undefined}} />
               </div>
             </div>
